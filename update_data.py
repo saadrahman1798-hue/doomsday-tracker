@@ -150,12 +150,13 @@ def main():
     now = datetime.now(BD)
     movies_out, state = [], {}
 
-    if BD_KEY and not old.get("emailReady"):
+    email_ready = bool(old.get("emailReady"))
+    if BD_KEY and not email_ready:
         # one-time check that the Buttondown key works (sends nothing)
         try:
             buttondown("GET", "/ping")
             print("buttondown key ok")
-            old["emailReady"] = True
+            email_ready = True
         except Exception as e:
             print("buttondown check failed:", e)
 
@@ -218,7 +219,7 @@ def main():
         )
 
     data = {"updated": now.isoformat(timespec="seconds"), "buttondownUser": BD_USER,
-            "emailReady": bool(old.get("emailReady")), "movies": movies_out, "state": state}
+            "emailReady": email_ready, "movies": movies_out, "state": state}
     same = {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in data.items() if k != "updated"}
     if same and old and now - datetime.fromisoformat(old["updated"]) < timedelta(minutes=30):
         print("no change")
