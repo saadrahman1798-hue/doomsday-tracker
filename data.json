@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-12T22:12:27+06:00",
+ "updated": "2026-12-12T22:27:00+06:00",
  "buttondownUser": "",
+ "emailReady": false,
  "movies": [
   {
    "key": "doomsday",

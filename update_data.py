@@ -159,6 +159,15 @@ def main():
     now = datetime.now(BD)
     movies_out, state = [], {}
 
+    if BD_KEY and not old.get("emailReady"):
+        # one-time check that the Buttondown key works (creates the tags; sends nothing)
+        try:
+            for cfg in MOVIES:
+                print("buttondown tag ok:", cfg["tag"], tag_id(cfg["tag"]))
+            old["emailReady"] = True
+        except Exception as e:
+            print("buttondown check failed:", e)
+
     for cfg in MOVIES:
         movie = catalog.get(cfg["slug"])
         st = dict(old_state.get(cfg["key"], {}))
@@ -217,7 +226,8 @@ def main():
             }
         )
 
-    data = {"updated": now.isoformat(timespec="seconds"), "buttondownUser": BD_USER, "movies": movies_out, "state": state}
+    data = {"updated": now.isoformat(timespec="seconds"), "buttondownUser": BD_USER,
+            "emailReady": bool(old.get("emailReady")), "movies": movies_out, "state": state}
     same = {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in data.items() if k != "updated"}
     if same and old and now - datetime.fromisoformat(old["updated"]) < timedelta(minutes=30):
         print("no change")
