@@ -1,35 +1,48 @@
-# Doomsday / Dhaka: public live tracker
+# Ticket Watch / Dhaka: public live tracker
 
-A free website anyone can open to see Avengers: Doomsday showtimes and seats left at every Star
-Cineplex branch. GitHub refreshes the data about every 5 minutes, even when your PC is off.
-Anyone can also get phone alerts through the public ntfy topic **doomsday-dhaka-q4tv5**.
+A free website anyone can open to see **Avengers: Doomsday** and **Dune: Part Three** showtimes and
+seats left at every Star Cineplex branch. GitHub refreshes the data about every 5 minutes, even
+when your PC is off.
+
+Live at https://saadrahman1798-hue.github.io/doomsday-tracker/
+(Dune tab: `…/doomsday-tracker/#dune`; sample data: `…/doomsday-tracker/?demo`).
+
+## Alerts
+
+| | Doomsday | Dune |
+|---|---|---|
+| Phone (ntfy app) | `doomsday-dhaka-q4tv5` | `dune-dhaka-ip2c7` |
+| Email (Buttondown tag) | `doomsday` | `dune` |
+
+- **Phone:** sent straight away for every batch of new shows.
+- **Email:** people sign up on the page and tick the movies they want. Buttondown sends them a
+  confirmation email first, and only confirmed addresses get alerts. Each movie gets at most one
+  email every 2 hours, so a trickle of new shows becomes one email, not ten.
+
+## Files
 
 | File | What it does |
 |---|---|
-| `index.html` | the page (reloads `data.json` every minute; `?demo` shows sample data) |
-| `data.json` | latest showtimes, rewritten by the GitHub job |
-| `demo.json` | made-up sample shows for previewing the page |
-| `update_data.py` | fetches showtimes, writes `data.json`, sends the public phone push |
+| `index.html` | the page: one tab per movie, reloads `data.json` every minute |
+| `data.json` | latest showtimes and alert bookkeeping, rewritten by the GitHub job |
+| `demo.json` | made-up sample shows for previewing (`?demo`) |
+| `update_data.py` | fetches showtimes, writes `data.json`, sends phone + email alerts |
 | `.github/workflows/update.yml` | runs `update_data.py` every 5 minutes |
 
-## Put it online (GitHub Pages, free, about 5 minutes)
+## Email setup (Buttondown)
 
-1. Sign in at github.com (or create a free account), then click **New repository**.
-   Name it e.g. `doomsday-tracker`, set it to **Public**, and create it.
-2. Click **uploading an existing file** and drag in `index.html`, `data.json`, `demo.json`,
-   `update_data.py` and `README.md`. Commit.
-3. **Add file → Create new file**, name it `.github/workflows/update.yml`, paste in the contents of
-   that file from this folder, and commit. (Windows hides folders that start with a dot, so this is
-   easier than dragging it in.)
-4. **Settings → Pages**: Source = *Deploy from a branch*, Branch = `main`, folder `/ (root)`. Save.
-5. **Settings → Actions → General → Workflow permissions**: choose *Read and write permissions*. Save.
-6. **Actions** tab: enable workflows if asked, open *Refresh ticket data*, and click **Run workflow** once.
+1. Create a free account at buttondown.com (free up to 100 subscribers).
+2. In Buttondown settings, keep **double opt-in** (subscriber confirmation) switched on, and set a
+   clear newsletter name and sender name, e.g. "Dhaka Ticket Watch".
+3. Create an API key at https://buttondown.com/keys.
+4. In a terminal in this folder (it asks for the key; paste it, it isn't shown):
+   ```
+   gh secret set BUTTONDOWN_API_KEY
+   gh variable set BUTTONDOWN_USERNAME --body YOUR-BUTTONDOWN-USERNAME
+   ```
+5. Run the workflow once (`gh workflow run update.yml`). The sign-up box on the page switches on.
 
-Your site is at `https://YOUR-USERNAME.github.io/doomsday-tracker/`. Share that link.
+## Adding another movie
 
-Notes:
-- GitHub's 5-minute timer is best effort: at busy times it can run 5–15 minutes late. The page
-  always shows when its data was last updated.
-- `data.json` is only rewritten when something changes (or every 30 minutes as a heartbeat), so
-  the repo doesn't fill up with commits.
-- To change the public alert topic, edit `NTFY_PUBLIC_TOPIC` in `update.yml`.
+Add a line to `MOVIES` in `update_data.py` (key, Star Cineplex slug, a new ntfy topic, an email tag).
+The page picks it up automatically as a new tab.

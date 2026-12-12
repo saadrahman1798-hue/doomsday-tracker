@@ -1,909 +1,1333 @@
 {
  "updated": "2026-12-15T10:05:00+06:00",
  "demo": true,
- "movie": {
-  "title": "Avengers: Doomsday",
-  "release": "2026-12-18",
-  "runtime": 149,
-  "formats": [
-   "2D",
-   "3D"
-  ],
-  "url": "https://starcineplex.com/movies/avengers-doomsday"
- },
- "publicTopic": "doomsday-dhaka-q4tv5",
- "shows": [
+ "buttondownUser": "demo",
+ "movies": [
   {
-   "id": "demo-14",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 156,
-   "total": 183,
-   "prices": [
-    500
+   "key": "doomsday",
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "release": "2026-12-18",
+   "runtime": 149,
+   "formats": [
+    "2D",
+    "3D"
    ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
+   "url": "https://starcineplex.com/movies/avengers-doomsday",
+   "publicTopic": "doomsday-dhaka-q4tv5",
+   "emailTag": "doomsday",
+   "shows": [
+    {
+     "id": "demo-0.9620190834121097",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-18",
+     "time": "10:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 30,
+     "total": 231,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.41913904357146525",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "10:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 94,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6306259157317371",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "10:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 77,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5855618635076387",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "10:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 139,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.34205580615985787",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-18",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 213,
+     "total": 231,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.30848182410193437",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 166,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5855414226403868",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 167,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.057998924774706806",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "11:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 169,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5251965038114514",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "13:15",
+     "format": "3D",
+     "status": "Selling",
+     "available": 96,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6803999731817859",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "13:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 147,
+     "total": 248,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.08594723368917168",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "15:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 29,
+     "total": 248,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5643682931333867",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 36,
+     "total": 248,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7890941714903549",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-18",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 166,
+     "total": 183,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.8212742919913083",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "18:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 1,
+     "total": 248,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.2879377648901865",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 7,
+     "total": 231,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.059110506078989156",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 6,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5816001636624663",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 1,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7798296305842437",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 11,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.398978832320273",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-19",
+     "time": "10:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 121,
+     "total": 248,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.3978976785462327",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "10:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 83,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.004093603385063926",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "10:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 92,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.44918740094933096",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 62,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.13692614301502581",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "13:15",
+     "format": "3D",
+     "status": "Selling",
+     "available": 246,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9446810951079374",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "13:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 43,
+     "total": 231,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.4004426305163489",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 182,
+     "total": 183,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6098124352569969",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 114,
+     "total": 231,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.8592019492051857",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 196,
+     "total": 231,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7166277943983036",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 92,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6585166769723302",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 79,
+     "total": 183,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.4406268683247505",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-19",
+     "time": "18:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 73,
+     "total": 183,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9406485666460938",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 25,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5798952042824922",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 147,
+     "total": 231,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9864670810011861",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 126,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.11709579448173191",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 176,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.06499997571609484",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 190,
+     "total": 231,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.15092090579110895",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 79,
+     "total": 248,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.25917436326775656",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "11:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 140,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5667836081330845",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 20,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.3556961698229455",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "11:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 62,
+     "total": 248,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.48383465641626944",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "13:15",
+     "format": "3D",
+     "status": "Selling",
+     "available": 142,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6137372629754311",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "13:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 113,
+     "total": 248,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.613228222813541",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "13:15",
+     "format": "3D",
+     "status": "Selling",
+     "available": 77,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.3377374798385304",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 70,
+     "total": 183,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6900675858793588",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 57,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.2267394900315849",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 225,
+     "total": 231,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.2052150067015407",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 25,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.11535351610881772",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 51,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.37622936180644095",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "16:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 177,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.22046232299623747",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-20",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 40,
+     "total": 231,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9785012427189728",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 96,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7790548913381772",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 158,
+     "total": 183,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7310039924754212",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 111,
+     "total": 248,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.8404355272792898",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-20",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 176,
+     "total": 231,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7496739204424309",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 46,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    }
+   ]
   },
   {
-   "id": "demo-4",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "format": "2D",
-   "status": "Selling",
-   "available": 161,
-   "total": 183,
-   "prices": [
-    550,
-    650
+   "key": "dune",
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "release": "2026-12-18",
+   "runtime": 120,
+   "formats": [
+    "2D",
+    "3D"
    ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-6",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 35,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-1",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "11:45",
-   "format": "2D",
-   "status": "Selling",
-   "available": 113,
-   "total": 248,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-17",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-18",
-   "time": "13:15",
-   "format": "3D",
-   "status": "Selling",
-   "available": 82,
-   "total": 183,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-13",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "13:15",
-   "format": "2D",
-   "status": "Selling",
-   "available": 178,
-   "total": 248,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-9",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "13:15",
-   "format": "3D",
-   "status": "Selling",
-   "available": 50,
-   "total": 183,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-12",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 36,
-   "total": 248,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-3",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 37,
-   "total": 231,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-2",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "format": "2D",
-   "status": "Selling",
-   "available": 149,
-   "total": 248,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-11",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "format": "2D",
-   "status": "Selling",
-   "available": 46,
-   "total": 248,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-8",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "18:45",
-   "format": "2D",
-   "status": "Selling",
-   "available": 0,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-0",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "18:45",
-   "format": "2D",
-   "status": "Selling",
-   "available": 1,
-   "total": 248,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-15",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 7,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-5",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "format": "2D",
-   "status": "Selling",
-   "available": 9,
-   "total": 231,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-16",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 3,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-7",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 6,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-10",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 8,
-   "total": 248,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-28",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 230,
-   "total": 248,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-34",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-19",
-   "time": "11:45",
-   "format": "2D",
-   "status": "Selling",
-   "available": 62,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-21",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 58,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-18",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 244,
-   "total": 248,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-27",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 185,
-   "total": 248,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-25",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "13:15",
-   "format": "3D",
-   "status": "Selling",
-   "available": 37,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-32",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "13:15",
-   "format": "2D",
-   "status": "Selling",
-   "available": 75,
-   "total": 231,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-20",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "13:15",
-   "format": "3D",
-   "status": "Selling",
-   "available": 38,
-   "total": 231,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-23",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "15:00",
-   "format": "2D",
-   "status": "Selling",
-   "available": 215,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-33",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-19",
-   "time": "16:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 120,
-   "total": 183,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-22",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "16:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 30,
-   "total": 231,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-19",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "16:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 134,
-   "total": 231,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-35",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-19",
-   "time": "18:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 160,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-24",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "18:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 147,
-   "total": 231,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-31",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "18:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 49,
-   "total": 183,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-29",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "18:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 203,
-   "total": 231,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-30",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 110,
-   "total": 183,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-26",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-19",
-   "time": "21:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 141,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-53",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "format": "2D",
-   "status": "Selling",
-   "available": 182,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-42",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 176,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-48",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 61,
-   "total": 183,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-45",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 121,
-   "total": 248,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-43",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 52,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-49",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 173,
-   "total": 183,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-39",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 79,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-37",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "11:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 194,
-   "total": 231,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-51",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-20",
-   "time": "13:15",
-   "format": "3D",
-   "status": "Selling",
-   "available": 26,
-   "total": 231,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-44",
-   "branch": "Bashundhara City Shopping Mall, Panthapath",
-   "branchSlug": "bashundhara-city",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 178,
-   "total": 248,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-38",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "format": "2D",
-   "status": "Selling",
-   "available": 58,
-   "total": 231,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-46",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 46,
-   "total": 231,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-52",
-   "branch": "Bali Arcade, Chattogram",
-   "branchSlug": "bali-arcade",
-   "city": "Chittagong",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "format": "2D",
-   "status": "Selling",
-   "available": 177,
-   "total": 183,
-   "prices": [
-    400
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-36",
-   "branch": "Shimanto Shambhar, Dhanmondi 2",
-   "branchSlug": "shimanto-shambhar",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 200,
-   "total": 248,
-   "prices": [
-    500,
-    550
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-47",
-   "branch": "Sony Square, Mirpur",
-   "branchSlug": "sony-square",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "18:45",
-   "format": "3D",
-   "status": "Selling",
-   "available": 122,
-   "total": 231,
-   "prices": [
-    450
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-41",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "format": "3D",
-   "status": "Selling",
-   "available": 92,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-50",
-   "branch": "Centrepoint, Uttara",
-   "branchSlug": "centrepoint-uttara",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "21:30",
-   "format": "2D",
-   "status": "Selling",
-   "available": 20,
-   "total": 183,
-   "prices": [
-    500
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
-  },
-  {
-   "id": "demo-40",
-   "branch": "SKS Tower, Mohakhali",
-   "branchSlug": "sks-tower",
-   "city": "Dhaka",
-   "date": "2026-12-20",
-   "time": "21:30",
-   "format": "3D",
-   "status": "Selling",
-   "available": 170,
-   "total": 183,
-   "prices": [
-    550,
-    650
-   ],
-   "url": "https://starcineplex.com/movies/avengers-doomsday"
+   "url": "https://starcineplex.com/movies/dune-part-three",
+   "publicTopic": "dune-dhaka-ip2c7",
+   "emailTag": "dune",
+   "shows": [
+    {
+     "id": "demo-0.027548850708832506",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 52,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.3325171998646099",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 182,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6558581899566523",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 12,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.7114929836253856",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 12,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9708901772377644",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "18:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 12,
+     "total": 183,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.4013868178677015",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 7,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.834648807798219",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 1,
+     "total": 231,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5482855597956765",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-18",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 8,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.003932481825641987",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "10:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 175,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9865494211893001",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "11:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 131,
+     "total": 248,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5318249624359338",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 53,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.25936479527021017",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 103,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.2518348113654538",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "16:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 27,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9042967745420398",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 228,
+     "total": 248,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.47349293246195634",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "20:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 56,
+     "total": 183,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.9100170563155565",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-19",
+     "time": "21:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 35,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5307263549822708",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "11:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 152,
+     "total": 183,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.3256136373618832",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "13:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 133,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.5332854375791709",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 150,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.4521759268770321",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "15:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 149,
+     "total": 183,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.05682257002960378",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "16:30",
+     "format": "2D",
+     "status": "Selling",
+     "available": 163,
+     "total": 231,
+     "prices": [
+      500,
+      550
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.4166370564820018",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "16:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 55,
+     "total": 183,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.6992178821802858",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "18:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 83,
+     "total": 231,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com"
+    },
+    {
+     "id": "demo-0.07254609965648828",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-20",
+     "time": "21:30",
+     "format": "3D",
+     "status": "Selling",
+     "available": 100,
+     "total": 231,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com"
+    }
+   ]
   }
  ],
- "knownSellingIds": []
+ "state": {}
 }

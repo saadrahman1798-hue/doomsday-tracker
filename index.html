@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Doomsday tickets in Dhaka – live tracker</title>
-<meta name="description" content="Unofficial live tracker for Avengers: Doomsday showtimes and seats at Star Cineplex branches in Bangladesh. Refreshes every few minutes.">
+<title>Dhaka ticket watch – Doomsday & Dune live tracker</title>
+<meta name="description" content="Unofficial live tracker for Avengers: Doomsday and Dune: Part Three showtimes and seats at Star Cineplex branches in Bangladesh, with free email and phone alerts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0c0d10;--panel:#15171c;--line:#262931;--ink:#f2f2f0;--mute:#9a9ca3;--red:#e8382f;--red2:#ff6a5f;--ok:#3ccf8e;--warn:#f0b43c;--bad:#e8382f}
+:root{color-scheme:dark;--bg:#0c0d10;--panel:#15171c;--line:#262931;--ink:#f2f2f0;--mute:#9a9ca3;--acc:#e8382f;--acc2:#ff6a5f;--tint:#1a0b0b;--ok:#3ccf8e;--warn:#f0b43c;--bad:#e8382f}
+body[data-movie=dune]{--acc:#d98a2b;--acc2:#f0b060;--tint:#1a130a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -16,15 +17,19 @@ a{color:inherit}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
 .brand{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:.02em}
-.brand b{color:var(--red)}
+.brand b{color:var(--acc)}
 .tag{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:2px 10px}
 header nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
 header nav a{text-decoration:none;color:var(--mute)}header nav a:hover{color:var(--ink)}
-.hero{background:linear-gradient(180deg,#1a0b0b 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;padding-top:44px;padding-bottom:40px;align-items:center}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;text-decoration:none;color:var(--mute);font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a[aria-current=page]{color:var(--ink);border-color:var(--acc)}
+.tabs a span{font-size:12px;font-weight:500;margin-left:8px;color:var(--mute)}
+.hero{background:linear-gradient(180deg,var(--tint) 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;padding-top:40px;padding-bottom:40px;align-items:center}
 h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;margin:0 0 14px;letter-spacing:.01em}
-h1 .st{display:block;color:var(--red)}
-.lede{font-size:18px;color:#cfd0d3;margin:0 0 18px;max-width:34ch}
+h1 .st{display:block;color:var(--acc)}
+.lede{font-size:18px;color:#cfd0d3;margin:0 0 18px;max-width:36ch}
 .live{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);flex-wrap:wrap}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(60,207,142,.6);animation:p 2s infinite}
 @keyframes p{70%{box-shadow:0 0 0 9px rgba(60,207,142,0)}100%{box-shadow:0 0 0 0 rgba(60,207,142,0)}}
@@ -40,16 +45,15 @@ h1 .st{display:block;color:var(--red)}
 .grid .b{color:#d8d9dc;padding:8px 6px 8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cell{border-radius:8px;padding:8px 6px;text-align:center;line-height:1.25;background:#1d2026;color:var(--mute);border:0;font:inherit;cursor:pointer;min-height:44px}
 .cell strong{display:block;color:var(--ink);font-size:15px}
-.cell.s0{background:#1d2026}.cell.s1{background:#4a1e1c}.cell.s2{background:#5a4416}.cell.s3{background:#17503a}
-.cell:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+.cell.s0{background:#1d2026;cursor:default}.cell.s1{background:#4a1e1c}.cell.s2{background:#5a4416}.cell.s3{background:#17503a}
+.cell:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 .empty-board{padding:34px 10px;text-align:center;color:var(--mute)}
 .empty-board b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;color:var(--ink);line-height:1.1}
 main .wrap{padding-top:30px;padding-bottom:30px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
 .chip{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:0 14px;min-height:40px;font:500 14px Inter,sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
 select.chip{padding-right:10px;font-size:16px}
-.sp{flex:1}
 .day{margin:26px 0 8px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.01em}
 .br{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 .br h3{margin:0;padding:12px 16px;font-size:16px;font-weight:600;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
@@ -63,35 +67,48 @@ select.chip{padding-right:10px;font-size:16px}
 .bar.lo i{background:var(--warn)}.bar.out i{background:var(--bad)}
 .seats{font-size:13px;color:var(--mute);margin-top:4px}
 .pr{font-size:14px;color:#d8d9dc}
-.book{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border-radius:9px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.book{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border-radius:9px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
 .book.off{background:#262931;color:var(--mute);pointer-events:none}
-.new{font-size:11px;font-weight:700;background:var(--red2);color:#200;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.new{font-size:11px;font-weight:700;background:var(--acc2);color:#200;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 .none{color:var(--mute);padding:30px 0}
-.alerts{background:#140c0c;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.alerts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding-top:34px;padding-bottom:34px}
-.alerts h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1.05;margin:0 0 10px}
-.alerts ol{margin:0;padding-left:20px;color:#cfd0d3}.alerts li{margin:6px 0}
-.topic{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.topic code{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:15px;overflow-wrap:anywhere}
-.btn{background:var(--ink);color:#111;border:0;border-radius:9px;min-height:44px;padding:0 16px;font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.alerts{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.alerts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding-top:34px;padding-bottom:34px}
+.alerts h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1.05;margin:0 0 16px;grid-column:1/-1}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0 0 12px;color:#cfd0d3;font-size:15px}
+.card ol{margin:0 0 12px;padding-left:20px;color:#cfd0d3;font-size:15px}.card li{margin:4px 0}
+.small{font-size:13px!important;color:var(--mute)!important}
+form{display:grid;gap:12px}
+.inrow{display:flex;gap:8px;flex-wrap:wrap}
+input[type=email]{flex:1 1 220px;min-height:46px;border-radius:10px;border:1px solid var(--line);background:#0f1115;color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
+.checks{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
+.checks label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--acc)}
+.topic{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.topic code{background:#0f1115;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:15px;overflow-wrap:anywhere}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;min-height:46px;padding:0 18px;font:600 15px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
 footer{color:var(--mute);font-size:13px}footer .wrap{padding-top:22px;padding-bottom:40px}
 .demo{background:var(--warn);color:#201500;text-align:center;font-size:14px;font-weight:600;padding:6px}
 @media(max-width:820px){.hero .wrap,.alerts .wrap{grid-template-columns:minmax(0,1fr)}header nav{display:none}}
-@media(max-width:600px){.row{grid-template-columns:auto 40px minmax(0,1fr) 72px;gap:10px;padding:10px 12px}.t{font-size:15px}.new{display:block;width:max-content;margin:2px 0 0}.row .pr{display:none}.stats b{font-size:24px}}
+@media(max-width:600px){.row{grid-template-columns:auto 40px minmax(0,1fr) 72px;gap:10px;padding:10px 12px}.row .pr{display:none}.t{font-size:15px}.new{display:block;width:max-content;margin:2px 0 0}.stats b{font-size:24px}}
 </style>
 </head>
-<body>
+<body data-movie="doomsday">
 <div class="demo" id="demoBar" hidden>Demo: made-up sample shows, to preview the page.</div>
 <header><div class="wrap">
-  <div class="brand">DOOMSDAY <b>/</b> DHAKA</div>
-  <span class="tag">Unofficial ticket tracker</span>
-  <nav><a href="#shows">Showtimes</a><a href="#alerts">Phone alerts</a><a href="https://starcineplex.com/movies/avengers-doomsday">Star Cineplex ↗</a></nav>
-</div></header>
+  <div class="brand">TICKET WATCH <b>/</b> DHAKA</div>
+  <span class="tag">Unofficial tracker for Star Cineplex showtimes</span>
+  <nav><a href="#shows" data-jump="shows">Showtimes</a><a href="#alerts" data-jump="alerts">Get alerts</a><a href="https://starcineplex.com">Star Cineplex ↗</a></nav>
+</div>
+<div class="wrap"><nav class="tabs" id="tabs" aria-label="Movies"></nav></div>
+</header>
 
 <section class="hero"><div class="wrap">
   <div>
-    <h1>Avengers: Doomsday<span class="st" id="headline">Checking…</span></h1>
+    <h1><span id="mTitle">Loading…</span><span class="st" id="headline"></span></h1>
     <p class="lede" id="lede">Live showtimes and seats left at every Star Cineplex branch.</p>
     <div class="live"><span class="dot"></span><span id="updated">Loading…</span></div>
     <div class="stats">
@@ -119,52 +136,102 @@ footer{color:var(--mute);font-size:13px}footer .wrap{padding-top:22px;padding-bo
 </div></main>
 
 <section class="alerts" id="alerts"><div class="wrap">
-  <div>
-    <h2>Get a push the moment tickets drop</h2>
+  <h2>Get told the moment tickets drop</h2>
+  <div class="card">
+    <h3>Email alerts</h3>
+    <p>One email when new shows go on sale, nothing else. Pick your movies:</p>
+    <form id="mailForm" method="post" target="_blank">
+      <div class="checks" id="mailChecks"></div>
+      <div class="inrow">
+        <input type="email" name="email" id="mailInput" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+        <input type="hidden" name="embed" value="1">
+        <button class="btn" id="mailBtn" type="submit">Notify me</button>
+      </div>
+    </form>
+    <p class="small" id="mailNote" style="margin-top:12px">You'll get a confirmation email first: click the link in it, or you won't get alerts. Can't find it? Check Spam or Promotions, mark it "Not spam", and add the sender to your contacts so alerts reach your inbox. Unsubscribe any time from any email.</p>
+  </div>
+  <div class="card">
+    <h3>Phone alerts (instant)</h3>
     <ol>
       <li>Install the free <b>ntfy</b> app (Android or iPhone).</li>
       <li>Tap <b>+</b> and subscribe to the topic below. Keep the server as <b>ntfy.sh</b>.</li>
-      <li>That's it. You'll get one alert whenever new shows go on sale.</li>
     </ol>
-  </div>
-  <div>
-    <div class="topic"><code id="topic">–</code><button class="btn" id="copy">Copy</button></div>
-    <p style="color:var(--mute);font-size:14px;margin:14px 0 10px">No app? Open the topic in a browser and allow notifications, or keep this page open:</p>
-    <div class="topic"><a class="btn ghost" id="topicLink" href="https://ntfy.sh">Open in browser ↗</a><button class="btn ghost" id="notifyMe">Alert me on this page</button></div>
+    <div class="topic"><code id="topic">–</code><button class="btn ghost" id="copy" type="button">Copy</button></div>
+    <p class="small" style="margin-top:12px">No app? <a id="topicLink" href="https://ntfy.sh">Open the topic in a browser</a> and allow notifications, or <button class="btn ghost" id="notifyMe" type="button" style="min-height:36px;padding:0 10px;font-size:13px">alert me on this page</button></p>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  Not affiliated with Star Cineplex or Marvel. Showtimes come from Star Cineplex's public listings and refresh about every 5 minutes, so seat counts can lag; the seat map on <a href="https://starcineplex.com">starcineplex.com</a> is always the final word. This page reloads its data every minute.
+  Not affiliated with Star Cineplex, Marvel or Legendary. Showtimes come from Star Cineplex's public listings and refresh about every 5 minutes, so seat counts can lag; the seat map on <a href="https://starcineplex.com">starcineplex.com</a> is always the final word. This page reloads its data every minute.
 </div></footer>
 
 <script>
 {
-const demo = /demo/.test(location.search + location.hash);
+const demo = /demo/.test(location.search);
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const short = b => String(b).split(',')[0];
 const dayName = d => new Date(d + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
 const time12 = t => { let [h, m] = t.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return `${h}:${String(m).padStart(2,'0')} ${ap}`; };
 const st = {branch:'', day:'', fmt:'', price:false, avail:false};
-let data = null, prev = null, alertOn = false;  // prev: show ids known before this load (null = first visit)
-try { const s = localStorage.getItem(demo ? 'seenDemo' : 'seenShows'); if (s) prev = new Set(JSON.parse(s)); } catch (e) {}
+let data = null, key = 'doomsday', prev = {}, alertOn = false;
 if (demo) $('demoBar').hidden = false;
+const store = k => (demo ? 'demo-' : '') + 'seen-' + k;
+const loadSeen = k => { try { const s = localStorage.getItem(store(k)); return s ? new Set(JSON.parse(s)) : null; } catch (e) { return null; } };
 
-function filtered() {
-  return data.shows.filter(s => s.status === 'Selling'
+function pickFromHash() {
+  const h = location.hash.slice(1);
+  if (data && data.movies.some(m => m.key === h)) return h;
+  return data ? data.movies[0].key : 'doomsday';
+}
+const movie = () => data.movies.find(m => m.key === key) || data.movies[0];
+
+function filtered(m) {
+  return m.shows.filter(s => s.status === 'Selling'
     && (!st.branch || s.branchSlug === st.branch) && (!st.day || s.date === st.day)
     && (!st.fmt || s.format === st.fmt)
     && (!st.price || s.prices.some(p => p >= 400 && p <= 600))
     && (!st.avail || s.available > 0));
 }
 
+function renderTabs() {
+  $('tabs').innerHTML = data.movies.map(m => {
+    const n = m.shows.filter(s => s.status === 'Selling').length;
+    return `<a href="#${esc(m.key)}" ${m.key === key ? 'aria-current="page"' : ''}>${esc(m.title)}<span>${n ? n + ' shows' : 'not on sale'}</span></a>`;
+  }).join('');
+}
+
+function renderAlerts() {
+  const m = movie();
+  $('topic').textContent = m.publicTopic || 'Not set up yet';
+  $('topicLink').href = 'https://ntfy.sh/' + encodeURIComponent(m.publicTopic || '');
+  const user = data.buttondownUser;
+  const form = $('mailForm');
+  const checked = new Set([...form.querySelectorAll('input[name=tag]:checked')].map(i => i.value));
+  if (!checked.size) checked.add(m.emailTag);
+  $('mailChecks').innerHTML = data.movies.map(x => `<label><input type="checkbox" name="tag" value="${esc(x.emailTag)}" ${checked.has(x.emailTag) ? 'checked' : ''}>${esc(x.title)}</label>`).join('');
+  if (user && !demo) {
+    form.action = 'https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(user);
+    $('mailBtn').disabled = false; $('mailInput').disabled = false;
+  } else {
+    form.removeAttribute('action');
+    $('mailBtn').disabled = true; $('mailInput').disabled = !demo;
+    if (!user) $('mailBtn').textContent = 'Coming soon';
+  }
+}
+
 function render() {
-  const sell = data.shows.filter(s => s.status === 'Selling');
+  document.body.dataset.movie = key;
+  const m = movie();
+  document.title = `${m.title} tickets in Dhaka – live tracker`;
+  renderTabs();
+  renderAlerts();
+  const sell = m.shows.filter(s => s.status === 'Selling');
   const branches = [...new Set(sell.map(s => s.branchSlug))];
-  const rel = data.movie.release;
+  const rel = m.release;
   const today = new Date(); today.setHours(0,0,0,0);
   const daysTo = Math.round((new Date(rel + 'T00:00:00') - today) / 864e5);
+  $('mTitle').textContent = m.title;
   if (sell.length) {
     $('headline').textContent = 'Tickets on sale';
     $('lede').textContent = `${sell.length} shows across ${branches.length} branch${branches.length > 1 ? 'es' : ''}. Pick a show below and book on Star Cineplex.`;
@@ -179,7 +246,6 @@ function render() {
   const upd = new Date(data.updated);
   $('updated').textContent = `Data as of ${upd.toLocaleTimeString([], {hour:'numeric', minute:'2-digit'})}, ${upd.toLocaleDateString('en-GB', {day:'numeric', month:'short'})} · checking again every minute`;
 
-  // branch x day board
   const days = [...new Set(sell.map(s => s.date))].sort();
   const bNames = {}; sell.forEach(s => bNames[s.branchSlug] = s.branch);
   if (!sell.length) {
@@ -193,33 +259,32 @@ function render() {
         const ss = sell.filter(s => s.branchSlug === b && s.date === d);
         if (!ss.length) return `<div class="cell s0">–</div>`;
         const left = ss.reduce((a, s) => a + s.available, 0), tot = ss.reduce((a, s) => a + s.total, 0);
-        const r = left / tot, cls = left === 0 ? 's1' : r < .2 ? 's1' : r < .5 ? 's2' : 's3';
+        const r = left / tot, cls = r < .2 ? 's1' : r < .5 ? 's2' : 's3';
         return `<button class="cell ${cls}" data-b="${esc(b)}" data-d="${esc(d)}"><strong>${left}</strong>${ss.length} show${ss.length > 1 ? 's' : ''}</button>`;
       }).join('');
     }
     $('board').innerHTML = h + '</div>';
   }
 
-  // filter controls
   const sel = $('fBranch'), cur = st.branch;
   sel.innerHTML = '<option value="">All branches</option>' + branches.map(b => `<option value="${esc(b)}">${esc(short(bNames[b]))}</option>`).join('');
-  sel.value = cur;
+  sel.value = branches.includes(cur) ? cur : '';
   $('fDays').innerHTML = days.map(d => `<button class="chip" data-day="${esc(d)}" aria-pressed="${st.day === d}">${esc(dayName(d))}</button>`).join(' ');
 
-  // list
-  const rows = filtered();
-  if (!sell.length) { $('list').innerHTML = '<p class="none">No showtimes yet. Leave this page open or turn on phone alerts below.</p>'; return; }
+  const rows = filtered(m);
+  if (!sell.length) { $('list').innerHTML = '<p class="none">No showtimes yet. Sign up for an email or phone alert below.</p>'; return; }
   if (!rows.length) { $('list').innerHTML = '<p class="none">No shows match these filters.</p>'; return; }
+  const seenBefore = prev[key];
   let out = '', lastDay = '';
   const groups = {};
   rows.forEach(s => (groups[s.date + '|' + s.branchSlug] ??= []).push(s));
-  for (const key of Object.keys(groups).sort()) {
-    const g = groups[key], d = g[0].date;
+  for (const gk of Object.keys(groups).sort()) {
+    const g = groups[gk], d = g[0].date;
     if (d !== lastDay) { out += `<h2 class="day">${esc(new Date(d + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long'}))}</h2>`; lastDay = d; }
     out += `<div class="br"><h3>${esc(short(g[0].branch))}<small>${esc(g[0].branch.split(',').slice(1).join(',').trim() || g[0].city)}</small></h3>`;
     out += g.sort((a, b) => a.time.localeCompare(b.time)).map(s => {
       const r = s.total ? s.available / s.total : 0, cls = s.available === 0 ? 'out' : r < .2 ? 'lo' : '';
-      const isNew = prev && !prev.has(s.id);
+      const isNew = seenBefore && !seenBefore.has(s.id);
       return `<div class="row"><div class="t">${esc(time12(s.time))}${isNew ? '<span class="new">NEW</span>' : ''}</div>
         <div class="fmt">${esc(s.format)}</div>
         <div><div class="bar ${cls}"><i style="width:${Math.round(r * 100)}%"></i></div><div class="seats">${s.available === 0 ? 'Sold out' : `${s.available} of ${s.total} seats left`}</div></div>
@@ -235,24 +300,35 @@ async function load() {
   try {
     const r = await fetch((demo ? 'demo.json' : 'data.json') + '?t=' + Date.now(), {cache: 'no-store'});
     const next = await r.json();
-    const before = data ? new Set(data.shows.filter(s => s.status === 'Selling').map(s => s.id)) : null;
-    if (data) prev = new Set(data.shows.map(s => s.id));
-    data = next;
-    const topic = data.publicTopic || '';
-    $('topic').textContent = topic || 'Not set up yet';
-    $('topicLink').href = 'https://ntfy.sh/' + encodeURIComponent(topic);
-    if (before && alertOn) {
-      const fresh = data.shows.filter(s => s.status === 'Selling' && !before.has(s.id));
-      if (fresh.length) try { new Notification('Doomsday tickets on sale', {body: `${fresh.length} new shows: ${[...new Set(fresh.map(s => short(s.branch)))].join(', ')}`}); } catch (e) {}
+    if (data) {
+      for (const m of data.movies) prev[m.key] = new Set(m.shows.map(s => s.id));
+      if (alertOn) for (const m of next.movies) {
+        const before = prev[m.key] || new Set();
+        const fresh = m.shows.filter(s => s.status === 'Selling' && !before.has(s.id));
+        if (fresh.length) try { new Notification(`${m.title} tickets on sale`, {body: `${fresh.length} new shows: ${[...new Set(fresh.map(s => short(s.branch)))].join(', ')}`}); } catch (e) {}
+      }
+    } else {
+      for (const m of next.movies) prev[m.key] = loadSeen(m.key);
     }
+    data = next;
+    key = pickFromHash();
     render();
-    try { localStorage.setItem(demo ? 'seenDemo' : 'seenShows', JSON.stringify(data.shows.map(s => s.id))); } catch (e) {}
+    try { for (const m of data.movies) localStorage.setItem(store(m.key), JSON.stringify(m.shows.map(s => s.id))); } catch (e) {}
   } catch (e) {
     $('updated').textContent = 'Could not reach the data, retrying in a minute…';
   }
 }
 
+window.addEventListener('hashchange', () => {
+  if (!data) return;
+  const h = location.hash.slice(1);
+  if (h === 'shows' || h === 'alerts') return;
+  const k = pickFromHash();
+  if (k !== key) { key = k; Object.assign(st, {branch:'', day:''}); render(); scrollTo({top: 0}); }
+});
 document.addEventListener('click', e => {
+  const j = e.target.closest('[data-jump]');
+  if (j) { e.preventDefault(); $(j.dataset.jump).scrollIntoView({behavior: 'smooth'}); return; }
   const c = e.target.closest('.cell[data-b]');
   if (c) { st.branch = c.dataset.b; st.day = c.dataset.d; render(); $('shows').scrollIntoView({behavior: 'smooth'}); return; }
   const d = e.target.closest('[data-day]');
@@ -264,6 +340,11 @@ for (const [id, f] of [['f2d', '2D'], ['f3d', '3D']]) $(id).addEventListener('cl
 });
 $('fPrice').addEventListener('click', e => { st.price = !st.price; e.currentTarget.setAttribute('aria-pressed', st.price); render(); });
 $('fAvail').addEventListener('click', e => { st.avail = !st.avail; e.currentTarget.setAttribute('aria-pressed', st.avail); render(); });
+$('mailForm').addEventListener('submit', e => {
+  if (!$('mailForm').querySelector('input[name=tag]:checked')) { e.preventDefault(); $('mailNote').textContent = 'Tick at least one movie first.'; return; }
+  if (!$('mailForm').getAttribute('action')) { e.preventDefault(); return; }
+  setTimeout(() => { $('mailNote').textContent = 'Almost done: check your inbox (and Spam / Promotions) for the confirmation email and click the link in it.'; $('mailInput').value = ''; }, 300);
+});
 $('copy').addEventListener('click', async e => {
   try { await navigator.clipboard.writeText($('topic').textContent); e.target.textContent = 'Copied'; } catch (err) { e.target.textContent = 'Select & copy'; }
   setTimeout(() => e.target.textContent = 'Copy', 2000);
@@ -272,8 +353,8 @@ $('notifyMe').addEventListener('click', async e => {
   try {
     const p = await Notification.requestPermission();
     alertOn = p === 'granted';
-    e.target.textContent = alertOn ? 'On: keep this tab open' : 'Notifications blocked';
-  } catch (err) { e.target.textContent = 'Not supported here'; }
+    e.target.textContent = alertOn ? 'on: keep this tab open' : 'notifications blocked';
+  } catch (err) { e.target.textContent = 'not supported here'; }
 });
 
 load();

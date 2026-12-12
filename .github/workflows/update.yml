@@ -22,7 +22,8 @@ jobs:
           python-version: "3.12"
       - name: Fetch latest shows
         env:
-          NTFY_PUBLIC_TOPIC: doomsday-dhaka-q4tv5
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
         run: python update_data.py
       - name: Commit if changed
         run: |

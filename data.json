@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-12T21:54:01+06:00",
- "movie": {
-  "title": "Avengers: Doomsday",
-  "release": "2026-12-18",
-  "runtime": 149,
-  "formats": [
-   "2D",
-   "3D"
-  ],
-  "url": "https://starcineplex.com/movies/avengers-doomsday"
- },
- "publicTopic": "doomsday-dhaka-q4tv5",
- "shows": [],
- "knownSellingIds": []
+ "updated": "2026-12-12T22:12:27+06:00",
+ "buttondownUser": "",
+ "movies": [
+  {
+   "key": "doomsday",
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "release": "2026-12-18",
+   "runtime": 149,
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday",
+   "publicTopic": "doomsday-dhaka-q4tv5",
+   "emailTag": "doomsday",
+   "shows": []
+  },
+  {
+   "key": "dune",
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "release": "2026-12-18",
+   "runtime": 120,
+   "formats": [
+    "2D",
+    "3D"
+   ],
+   "url": "https://starcineplex.com/movies/dune-part-three",
+   "publicTopic": "dune-dhaka-ip2c7",
+   "emailTag": "dune",
+   "shows": []
+  }
+ ],
+ "state": {
+  "doomsday": {
+   "pushedIds": [],
+   "emailedIds": []
+  },
+  "dune": {
+   "pushedIds": [],
+   "emailedIds": []
+  }
+ }
 }
