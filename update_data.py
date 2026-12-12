@@ -61,7 +61,8 @@ def buttondown(method, path, payload=None, extra_headers=None):
 
 def tag_id(name):
     """Create the tag if needed (upsert) and return its id."""
-    res = buttondown("POST", "/tags", {"name": name}, {"X-Buttondown-Collision-Behavior": "overwrite"})
+    color = {"doomsday": "#e8382f", "dune": "#d98a2b"}.get(name, "#888888")
+    res = buttondown("POST", "/tags", {"name": name, "color": color}, {"X-Buttondown-Collision-Behavior": "overwrite"})
     return res["id"]
 
 
