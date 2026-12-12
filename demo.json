@@ -1,0 +1,909 @@
+{
+ "updated": "2026-12-15T10:05:00+06:00",
+ "demo": true,
+ "movie": {
+  "title": "Avengers: Doomsday",
+  "release": "2026-12-18",
+  "runtime": 149,
+  "formats": [
+   "2D",
+   "3D"
+  ],
+  "url": "https://starcineplex.com/movies/avengers-doomsday"
+ },
+ "publicTopic": "doomsday-dhaka-q4tv5",
+ "shows": [
+  {
+   "id": "demo-14",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "10:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 156,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-4",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "10:30",
+   "format": "2D",
+   "status": "Selling",
+   "available": 161,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-6",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 35,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-1",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "11:45",
+   "format": "2D",
+   "status": "Selling",
+   "available": 113,
+   "total": 248,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-17",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-18",
+   "time": "13:15",
+   "format": "3D",
+   "status": "Selling",
+   "available": 82,
+   "total": 183,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-13",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "13:15",
+   "format": "2D",
+   "status": "Selling",
+   "available": 178,
+   "total": 248,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-9",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "13:15",
+   "format": "3D",
+   "status": "Selling",
+   "available": 50,
+   "total": 183,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-12",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 36,
+   "total": 248,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-3",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 37,
+   "total": 231,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-2",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "format": "2D",
+   "status": "Selling",
+   "available": 149,
+   "total": 248,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-11",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "format": "2D",
+   "status": "Selling",
+   "available": 46,
+   "total": 248,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-8",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "18:45",
+   "format": "2D",
+   "status": "Selling",
+   "available": 0,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-0",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "18:45",
+   "format": "2D",
+   "status": "Selling",
+   "available": 1,
+   "total": 248,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-15",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 7,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-5",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "format": "2D",
+   "status": "Selling",
+   "available": 9,
+   "total": 231,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-16",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 3,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-7",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 6,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-10",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 8,
+   "total": 248,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-28",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 230,
+   "total": 248,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-34",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-19",
+   "time": "11:45",
+   "format": "2D",
+   "status": "Selling",
+   "available": 62,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-21",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 58,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-18",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 244,
+   "total": 248,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-27",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 185,
+   "total": 248,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-25",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "13:15",
+   "format": "3D",
+   "status": "Selling",
+   "available": 37,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-32",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "13:15",
+   "format": "2D",
+   "status": "Selling",
+   "available": 75,
+   "total": 231,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-20",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "13:15",
+   "format": "3D",
+   "status": "Selling",
+   "available": 38,
+   "total": 231,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-23",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "format": "2D",
+   "status": "Selling",
+   "available": 215,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-33",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-19",
+   "time": "16:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 120,
+   "total": 183,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-22",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "16:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 30,
+   "total": 231,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-19",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "16:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 134,
+   "total": 231,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-35",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 160,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-24",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 147,
+   "total": 231,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-31",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 49,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-29",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 203,
+   "total": 231,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-30",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 110,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-26",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-19",
+   "time": "21:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 141,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-53",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "format": "2D",
+   "status": "Selling",
+   "available": 182,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-42",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 176,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-48",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 61,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-45",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 121,
+   "total": 248,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-43",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 52,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-49",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 173,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-39",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 79,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-37",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "11:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 194,
+   "total": 231,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-51",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-20",
+   "time": "13:15",
+   "format": "3D",
+   "status": "Selling",
+   "available": 26,
+   "total": 231,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-44",
+   "branch": "Bashundhara City Shopping Mall, Panthapath",
+   "branchSlug": "bashundhara-city",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 178,
+   "total": 248,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-38",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "format": "2D",
+   "status": "Selling",
+   "available": 58,
+   "total": 231,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-46",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 46,
+   "total": 231,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-52",
+   "branch": "Bali Arcade, Chattogram",
+   "branchSlug": "bali-arcade",
+   "city": "Chittagong",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "format": "2D",
+   "status": "Selling",
+   "available": 177,
+   "total": 183,
+   "prices": [
+    400
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-36",
+   "branch": "Shimanto Shambhar, Dhanmondi 2",
+   "branchSlug": "shimanto-shambhar",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 200,
+   "total": 248,
+   "prices": [
+    500,
+    550
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-47",
+   "branch": "Sony Square, Mirpur",
+   "branchSlug": "sony-square",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "18:45",
+   "format": "3D",
+   "status": "Selling",
+   "available": 122,
+   "total": 231,
+   "prices": [
+    450
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-41",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "format": "3D",
+   "status": "Selling",
+   "available": 92,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-50",
+   "branch": "Centrepoint, Uttara",
+   "branchSlug": "centrepoint-uttara",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "21:30",
+   "format": "2D",
+   "status": "Selling",
+   "available": 20,
+   "total": 183,
+   "prices": [
+    500
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  },
+  {
+   "id": "demo-40",
+   "branch": "SKS Tower, Mohakhali",
+   "branchSlug": "sks-tower",
+   "city": "Dhaka",
+   "date": "2026-12-20",
+   "time": "21:30",
+   "format": "3D",
+   "status": "Selling",
+   "available": 170,
+   "total": 183,
+   "prices": [
+    550,
+    650
+   ],
+   "url": "https://starcineplex.com/movies/avengers-doomsday"
+  }
+ ],
+ "knownSellingIds": []
+}

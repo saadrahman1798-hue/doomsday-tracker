@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doomsday tickets in Dhaka – live tracker</title>
+<meta name="description" content="Unofficial live tracker for Avengers: Doomsday showtimes and seats at Star Cineplex branches in Bangladesh. Refreshes every few minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0d10;--panel:#15171c;--line:#262931;--ink:#f2f2f0;--mute:#9a9ca3;--red:#e8382f;--red2:#ff6a5f;--ok:#3ccf8e;--warn:#f0b43c;--bad:#e8382f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.brand{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:.02em}
+.brand b{color:var(--red)}
+.tag{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:2px 10px}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+header nav a{text-decoration:none;color:var(--mute)}header nav a:hover{color:var(--ink)}
+.hero{background:linear-gradient(180deg,#1a0b0b 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;padding-top:44px;padding-bottom:40px;align-items:center}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,7vw,76px);line-height:1;margin:0 0 14px;letter-spacing:.01em}
+h1 .st{display:block;color:var(--red)}
+.lede{font-size:18px;color:#cfd0d3;margin:0 0 18px;max-width:34ch}
+.live{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(60,207,142,.6);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 9px rgba(60,207,142,0)}100%{box-shadow:0 0 0 0 rgba(60,207,142,0)}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.1}
+.stat span{font-size:13px;color:var(--mute)}
+.board{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;overflow-x:auto}
+.board h2{font-size:14px;font-weight:600;color:var(--mute);margin:0 0 10px}
+.grid{display:grid;gap:6px;font-size:13px}
+.grid .h{color:var(--mute);font-weight:600;text-align:center;padding:4px 0}
+.grid .b{color:#d8d9dc;padding:8px 6px 8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell{border-radius:8px;padding:8px 6px;text-align:center;line-height:1.25;background:#1d2026;color:var(--mute);border:0;font:inherit;cursor:pointer;min-height:44px}
+.cell strong{display:block;color:var(--ink);font-size:15px}
+.cell.s0{background:#1d2026}.cell.s1{background:#4a1e1c}.cell.s2{background:#5a4416}.cell.s3{background:#17503a}
+.cell:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+.empty-board{padding:34px 10px;text-align:center;color:var(--mute)}
+.empty-board b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;color:var(--ink);line-height:1.1}
+main .wrap{padding-top:30px;padding-bottom:30px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:0 14px;min-height:40px;font:500 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+select.chip{padding-right:10px;font-size:16px}
+.sp{flex:1}
+.day{margin:26px 0 8px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.01em}
+.br{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.br h3{margin:0;padding:12px 16px;font-size:16px;font-weight:600;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.br h3 small{color:var(--mute);font-weight:400;font-size:13px}
+.row{display:grid;grid-template-columns:90px 52px minmax(0,1fr) 120px 96px;gap:14px;align-items:center;padding:10px 16px;border-top:1px solid #1e2127}
+.row:first-of-type{border-top:0}
+.t{font-weight:700;font-size:17px;white-space:nowrap}
+.fmt{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:6px;text-align:center;padding:2px 0}
+.bar{height:8px;border-radius:9px;background:#262931;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok)}
+.bar.lo i{background:var(--warn)}.bar.out i{background:var(--bad)}
+.seats{font-size:13px;color:var(--mute);margin-top:4px}
+.pr{font-size:14px;color:#d8d9dc}
+.book{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border-radius:9px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.book.off{background:#262931;color:var(--mute);pointer-events:none}
+.new{font-size:11px;font-weight:700;background:var(--red2);color:#200;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.none{color:var(--mute);padding:30px 0}
+.alerts{background:#140c0c;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.alerts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding-top:34px;padding-bottom:34px}
+.alerts h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1.05;margin:0 0 10px}
+.alerts ol{margin:0;padding-left:20px;color:#cfd0d3}.alerts li{margin:6px 0}
+.topic{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.topic code{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:15px;overflow-wrap:anywhere}
+.btn{background:var(--ink);color:#111;border:0;border-radius:9px;min-height:44px;padding:0 16px;font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+footer{color:var(--mute);font-size:13px}footer .wrap{padding-top:22px;padding-bottom:40px}
+.demo{background:var(--warn);color:#201500;text-align:center;font-size:14px;font-weight:600;padding:6px}
+@media(max-width:820px){.hero .wrap,.alerts .wrap{grid-template-columns:minmax(0,1fr)}header nav{display:none}}
+@media(max-width:600px){.row{grid-template-columns:auto 40px minmax(0,1fr) 72px;gap:10px;padding:10px 12px}.t{font-size:15px}.new{display:block;width:max-content;margin:2px 0 0}.row .pr{display:none}.stats b{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="demo" id="demoBar" hidden>Demo: made-up sample shows, to preview the page.</div>
+<header><div class="wrap">
+  <div class="brand">DOOMSDAY <b>/</b> DHAKA</div>
+  <span class="tag">Unofficial ticket tracker</span>
+  <nav><a href="#shows">Showtimes</a><a href="#alerts">Phone alerts</a><a href="https://starcineplex.com/movies/avengers-doomsday">Star Cineplex ↗</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Avengers: Doomsday<span class="st" id="headline">Checking…</span></h1>
+    <p class="lede" id="lede">Live showtimes and seats left at every Star Cineplex branch.</p>
+    <div class="live"><span class="dot"></span><span id="updated">Loading…</span></div>
+    <div class="stats">
+      <div class="stat"><b id="sShows">–</b><span>shows on sale</span></div>
+      <div class="stat"><b id="sBranches">–</b><span>branches</span></div>
+      <div class="stat"><b id="sSeats">–</b><span>seats left</span></div>
+    </div>
+  </div>
+  <div class="board" aria-label="Seats left by branch and day">
+    <h2>Seats left by branch and day (tap to filter)</h2>
+    <div id="board"></div>
+  </div>
+</div></section>
+
+<main id="shows"><div class="wrap">
+  <div class="filters">
+    <select class="chip" id="fBranch" aria-label="Branch"><option value="">All branches</option></select>
+    <span id="fDays"></span>
+    <button class="chip" id="f2d" aria-pressed="false">2D</button>
+    <button class="chip" id="f3d" aria-pressed="false">3D</button>
+    <button class="chip" id="fPrice" aria-pressed="false">Tk 400–600</button>
+    <button class="chip" id="fAvail" aria-pressed="false">Seats left</button>
+  </div>
+  <div id="list"></div>
+</div></main>
+
+<section class="alerts" id="alerts"><div class="wrap">
+  <div>
+    <h2>Get a push the moment tickets drop</h2>
+    <ol>
+      <li>Install the free <b>ntfy</b> app (Android or iPhone).</li>
+      <li>Tap <b>+</b> and subscribe to the topic below. Keep the server as <b>ntfy.sh</b>.</li>
+      <li>That's it. You'll get one alert whenever new shows go on sale.</li>
+    </ol>
+  </div>
+  <div>
+    <div class="topic"><code id="topic">–</code><button class="btn" id="copy">Copy</button></div>
+    <p style="color:var(--mute);font-size:14px;margin:14px 0 10px">No app? Open the topic in a browser and allow notifications, or keep this page open:</p>
+    <div class="topic"><a class="btn ghost" id="topicLink" href="https://ntfy.sh">Open in browser ↗</a><button class="btn ghost" id="notifyMe">Alert me on this page</button></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  Not affiliated with Star Cineplex or Marvel. Showtimes come from Star Cineplex's public listings and refresh about every 5 minutes, so seat counts can lag; the seat map on <a href="https://starcineplex.com">starcineplex.com</a> is always the final word. This page reloads its data every minute.
+</div></footer>
+
+<script>
+{
+const demo = /demo/.test(location.search + location.hash);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short = b => String(b).split(',')[0];
+const dayName = d => new Date(d + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
+const time12 = t => { let [h, m] = t.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return `${h}:${String(m).padStart(2,'0')} ${ap}`; };
+const st = {branch:'', day:'', fmt:'', price:false, avail:false};
+let data = null, prev = null, alertOn = false;  // prev: show ids known before this load (null = first visit)
+try { const s = localStorage.getItem(demo ? 'seenDemo' : 'seenShows'); if (s) prev = new Set(JSON.parse(s)); } catch (e) {}
+if (demo) $('demoBar').hidden = false;
+
+function filtered() {
+  return data.shows.filter(s => s.status === 'Selling'
+    && (!st.branch || s.branchSlug === st.branch) && (!st.day || s.date === st.day)
+    && (!st.fmt || s.format === st.fmt)
+    && (!st.price || s.prices.some(p => p >= 400 && p <= 600))
+    && (!st.avail || s.available > 0));
+}
+
+function render() {
+  const sell = data.shows.filter(s => s.status === 'Selling');
+  const branches = [...new Set(sell.map(s => s.branchSlug))];
+  const rel = data.movie.release;
+  const today = new Date(); today.setHours(0,0,0,0);
+  const daysTo = Math.round((new Date(rel + 'T00:00:00') - today) / 864e5);
+  if (sell.length) {
+    $('headline').textContent = 'Tickets on sale';
+    $('lede').textContent = `${sell.length} shows across ${branches.length} branch${branches.length > 1 ? 'es' : ''}. Pick a show below and book on Star Cineplex.`;
+  } else {
+    $('headline').textContent = 'Not on sale yet';
+    $('lede').textContent = daysTo > 0 ? `Opens in Bangladesh on ${dayName(rel)}, ${daysTo} day${daysTo > 1 ? 's' : ''} from now. This page lights up as soon as shows are listed.`
+      : 'No shows listed right now. This page lights up as soon as they are.';
+  }
+  $('sShows').textContent = sell.length;
+  $('sBranches').textContent = branches.length;
+  $('sSeats').textContent = sell.reduce((a, s) => a + s.available, 0).toLocaleString();
+  const upd = new Date(data.updated);
+  $('updated').textContent = `Data as of ${upd.toLocaleTimeString([], {hour:'numeric', minute:'2-digit'})}, ${upd.toLocaleDateString('en-GB', {day:'numeric', month:'short'})} · checking again every minute`;
+
+  // branch x day board
+  const days = [...new Set(sell.map(s => s.date))].sort();
+  const bNames = {}; sell.forEach(s => bNames[s.branchSlug] = s.branch);
+  if (!sell.length) {
+    $('board').innerHTML = `<div class="empty-board"><b>${daysTo > 0 ? daysTo + ' day' + (daysTo > 1 ? 's' : '') : '…'}</b>until opening day · ${esc(dayName(rel))}</div>`;
+  } else {
+    let h = `<div class="grid" style="grid-template-columns:minmax(110px,1.4fr) repeat(${days.length},minmax(64px,1fr))"><div></div>`;
+    h += days.map(d => `<div class="h">${esc(dayName(d))}</div>`).join('');
+    for (const b of branches) {
+      h += `<div class="b" title="${esc(bNames[b])}">${esc(short(bNames[b]))}</div>`;
+      h += days.map(d => {
+        const ss = sell.filter(s => s.branchSlug === b && s.date === d);
+        if (!ss.length) return `<div class="cell s0">–</div>`;
+        const left = ss.reduce((a, s) => a + s.available, 0), tot = ss.reduce((a, s) => a + s.total, 0);
+        const r = left / tot, cls = left === 0 ? 's1' : r < .2 ? 's1' : r < .5 ? 's2' : 's3';
+        return `<button class="cell ${cls}" data-b="${esc(b)}" data-d="${esc(d)}"><strong>${left}</strong>${ss.length} show${ss.length > 1 ? 's' : ''}</button>`;
+      }).join('');
+    }
+    $('board').innerHTML = h + '</div>';
+  }
+
+  // filter controls
+  const sel = $('fBranch'), cur = st.branch;
+  sel.innerHTML = '<option value="">All branches</option>' + branches.map(b => `<option value="${esc(b)}">${esc(short(bNames[b]))}</option>`).join('');
+  sel.value = cur;
+  $('fDays').innerHTML = days.map(d => `<button class="chip" data-day="${esc(d)}" aria-pressed="${st.day === d}">${esc(dayName(d))}</button>`).join(' ');
+
+  // list
+  const rows = filtered();
+  if (!sell.length) { $('list').innerHTML = '<p class="none">No showtimes yet. Leave this page open or turn on phone alerts below.</p>'; return; }
+  if (!rows.length) { $('list').innerHTML = '<p class="none">No shows match these filters.</p>'; return; }
+  let out = '', lastDay = '';
+  const groups = {};
+  rows.forEach(s => (groups[s.date + '|' + s.branchSlug] ??= []).push(s));
+  for (const key of Object.keys(groups).sort()) {
+    const g = groups[key], d = g[0].date;
+    if (d !== lastDay) { out += `<h2 class="day">${esc(new Date(d + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long'}))}</h2>`; lastDay = d; }
+    out += `<div class="br"><h3>${esc(short(g[0].branch))}<small>${esc(g[0].branch.split(',').slice(1).join(',').trim() || g[0].city)}</small></h3>`;
+    out += g.sort((a, b) => a.time.localeCompare(b.time)).map(s => {
+      const r = s.total ? s.available / s.total : 0, cls = s.available === 0 ? 'out' : r < .2 ? 'lo' : '';
+      const isNew = prev && !prev.has(s.id);
+      return `<div class="row"><div class="t">${esc(time12(s.time))}${isNew ? '<span class="new">NEW</span>' : ''}</div>
+        <div class="fmt">${esc(s.format)}</div>
+        <div><div class="bar ${cls}"><i style="width:${Math.round(r * 100)}%"></i></div><div class="seats">${s.available === 0 ? 'Sold out' : `${s.available} of ${s.total} seats left`}</div></div>
+        <div class="pr">Tk ${esc(s.prices.join(' / '))}</div>
+        <a class="book ${s.available === 0 ? 'off' : ''}" href="${esc(s.url)}" rel="noopener">Book ↗</a></div>`;
+    }).join('');
+    out += '</div>';
+  }
+  $('list').innerHTML = out;
+}
+
+async function load() {
+  try {
+    const r = await fetch((demo ? 'demo.json' : 'data.json') + '?t=' + Date.now(), {cache: 'no-store'});
+    const next = await r.json();
+    const before = data ? new Set(data.shows.filter(s => s.status === 'Selling').map(s => s.id)) : null;
+    if (data) prev = new Set(data.shows.map(s => s.id));
+    data = next;
+    const topic = data.publicTopic || '';
+    $('topic').textContent = topic || 'Not set up yet';
+    $('topicLink').href = 'https://ntfy.sh/' + encodeURIComponent(topic);
+    if (before && alertOn) {
+      const fresh = data.shows.filter(s => s.status === 'Selling' && !before.has(s.id));
+      if (fresh.length) try { new Notification('Doomsday tickets on sale', {body: `${fresh.length} new shows: ${[...new Set(fresh.map(s => short(s.branch)))].join(', ')}`}); } catch (e) {}
+    }
+    render();
+    try { localStorage.setItem(demo ? 'seenDemo' : 'seenShows', JSON.stringify(data.shows.map(s => s.id))); } catch (e) {}
+  } catch (e) {
+    $('updated').textContent = 'Could not reach the data, retrying in a minute…';
+  }
+}
+
+document.addEventListener('click', e => {
+  const c = e.target.closest('.cell[data-b]');
+  if (c) { st.branch = c.dataset.b; st.day = c.dataset.d; render(); $('shows').scrollIntoView({behavior: 'smooth'}); return; }
+  const d = e.target.closest('[data-day]');
+  if (d) { st.day = st.day === d.dataset.day ? '' : d.dataset.day; render(); }
+});
+$('fBranch').addEventListener('change', e => { st.branch = e.target.value; render(); });
+for (const [id, f] of [['f2d', '2D'], ['f3d', '3D']]) $(id).addEventListener('click', () => {
+  st.fmt = st.fmt === f ? '' : f; $('f2d').setAttribute('aria-pressed', st.fmt === '2D'); $('f3d').setAttribute('aria-pressed', st.fmt === '3D'); render();
+});
+$('fPrice').addEventListener('click', e => { st.price = !st.price; e.currentTarget.setAttribute('aria-pressed', st.price); render(); });
+$('fAvail').addEventListener('click', e => { st.avail = !st.avail; e.currentTarget.setAttribute('aria-pressed', st.avail); render(); });
+$('copy').addEventListener('click', async e => {
+  try { await navigator.clipboard.writeText($('topic').textContent); e.target.textContent = 'Copied'; } catch (err) { e.target.textContent = 'Select & copy'; }
+  setTimeout(() => e.target.textContent = 'Copy', 2000);
+});
+$('notifyMe').addEventListener('click', async e => {
+  try {
+    const p = await Notification.requestPermission();
+    alertOn = p === 'granted';
+    e.target.textContent = alertOn ? 'On: keep this tab open' : 'Notifications blocked';
+  } catch (err) { e.target.textContent = 'Not supported here'; }
+});
+
+load();
+setInterval(load, 60000);
+}
+</script>
+</body>
+</html>
