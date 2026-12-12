@@ -139,9 +139,8 @@ footer{color:var(--mute);font-size:13px}footer .wrap{padding-top:22px;padding-bo
   <h2>Get told the moment tickets drop</h2>
   <div class="card">
     <h3>Email alerts</h3>
-    <p>One email when new shows go on sale, nothing else. Pick your movies:</p>
+    <p>One email when new shows go on sale for <b>Avengers: Doomsday</b> or <b>Dune: Part Three</b>, nothing else. (Want just one movie? Use the phone alert for that movie.)</p>
     <form id="mailForm" method="post" target="_blank">
-      <div class="checks" id="mailChecks"></div>
       <div class="inrow">
         <input type="email" name="email" id="mailInput" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
         <input type="hidden" name="embed" value="1">
@@ -207,9 +206,6 @@ function renderAlerts() {
   $('topicLink').href = 'https://ntfy.sh/' + encodeURIComponent(m.publicTopic || '');
   const user = data.buttondownUser;
   const form = $('mailForm');
-  const checked = new Set([...form.querySelectorAll('input[name=tag]:checked')].map(i => i.value));
-  if (!checked.size) checked.add(m.emailTag);
-  $('mailChecks').innerHTML = data.movies.map(x => `<label><input type="checkbox" name="tag" value="${esc(x.emailTag)}" ${checked.has(x.emailTag) ? 'checked' : ''}>${esc(x.title)}</label>`).join('');
   if (user && !demo) {
     form.action = 'https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(user);
     $('mailBtn').disabled = false; $('mailInput').disabled = false;
@@ -341,7 +337,6 @@ for (const [id, f] of [['f2d', '2D'], ['f3d', '3D']]) $(id).addEventListener('cl
 $('fPrice').addEventListener('click', e => { st.price = !st.price; e.currentTarget.setAttribute('aria-pressed', st.price); render(); });
 $('fAvail').addEventListener('click', e => { st.avail = !st.avail; e.currentTarget.setAttribute('aria-pressed', st.avail); render(); });
 $('mailForm').addEventListener('submit', e => {
-  if (!$('mailForm').querySelector('input[name=tag]:checked')) { e.preventDefault(); $('mailNote').textContent = 'Tick at least one movie first.'; return; }
   if (!$('mailForm').getAttribute('action')) { e.preventDefault(); return; }
   setTimeout(() => { $('mailNote').textContent = 'Almost done: check your inbox (and Spam / Promotions) for the confirmation email and click the link in it.'; $('mailInput').value = ''; }, 300);
 });

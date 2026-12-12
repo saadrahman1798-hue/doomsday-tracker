@@ -59,11 +59,6 @@ def buttondown(method, path, payload=None, extra_headers=None):
         raise RuntimeError(f"Buttondown {method} {path}: {e.code} {e.read().decode('utf-8', 'ignore')[:300]}")
 
 
-def tag_id(name):
-    """Create the tag if needed (upsert) and return its id."""
-    color = {"doomsday": "#e8382f", "dune": "#d98a2b"}.get(name, "#888888")
-    res = buttondown("POST", "/tags", {"name": name, "color": color}, {"X-Buttondown-Collision-Behavior": "overwrite"})
-    return res["id"]
 
 
 def fmt_time(t):
@@ -97,14 +92,14 @@ def email_body(title, shows, page_url):
         "",
         "Popular shows sell fast, so book soon.",
         "",
-        "_You're getting this because you signed up for ticket alerts on the unofficial Dhaka ticket tracker. "
+        "_You're getting this because you signed up for Doomsday and Dune ticket alerts on the unofficial Dhaka ticket tracker. "
         "It isn't affiliated with Star Cineplex._",
     ]
     return "\n".join(lines)
 
 
 def send_email(movie_cfg, title, shows):
-    tid = tag_id(movie_cfg["tag"])
+    """Emails the whole list (per-movie targeting needs tags, a paid Buttondown feature)."""
     page_url = f"{SITE_URL}#{movie_cfg['key']}"
     branches = sorted({s["branch"].split(",")[0] for s in shows})
     where = branches[0] if len(branches) == 1 else f"{len(branches)} branches"
@@ -112,11 +107,6 @@ def send_email(movie_cfg, title, shows):
         "subject": f"{title} tickets on sale at Star Cineplex ({where})",
         "body": email_body(title, shows, page_url),
         "status": "about_to_send",
-        "filters": {
-            "filters": [{"field": "subscriber.tags", "operator": "contains", "value": tid}],
-            "groups": [],
-            "predicate": "and",
-        },
     }
     # Buttondown asks for this header to confirm that an API-created email should really go out
     buttondown("POST", "/emails", payload, {"X-Buttondown-Live-Dangerously": "true"})
@@ -161,10 +151,10 @@ def main():
     movies_out, state = [], {}
 
     if BD_KEY and not old.get("emailReady"):
-        # one-time check that the Buttondown key works (creates the tags; sends nothing)
+        # one-time check that the Buttondown key works (sends nothing)
         try:
-            for cfg in MOVIES:
-                print("buttondown tag ok:", cfg["tag"], tag_id(cfg["tag"]))
+            buttondown("GET", "/ping")
+            print("buttondown key ok")
             old["emailReady"] = True
         except Exception as e:
             print("buttondown check failed:", e)

@@ -12,11 +12,12 @@ Live at https://saadrahman1798-hue.github.io/doomsday-tracker/
 | | Doomsday | Dune |
 |---|---|---|
 | Phone (ntfy app) | `doomsday-dhaka-q4tv5` | `dune-dhaka-ip2c7` |
-| Email (Buttondown tag) | `doomsday` | `dune` |
+| Email (Buttondown) | one list for both movies | (same) |
 
 - **Phone:** sent straight away for every batch of new shows.
-- **Email:** people sign up on the page and tick the movies they want. Buttondown sends them a
-  confirmation email first, and only confirmed addresses get alerts. Each movie gets at most one
+- **Email:** people sign up on the page and get alerts for both movies (choosing one movie would need
+  Buttondown tags, which are on the paid plan). Buttondown sends a confirmation email first, and
+  only confirmed addresses get alerts. Each movie gets at most one
   email every 2 hours, so a trickle of new shows becomes one email, not ten.
 
 ## Files
