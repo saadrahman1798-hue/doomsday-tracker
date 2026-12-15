@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:04:59+06:00",
+ "updated": "2026-12-15T12:39:15+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -23,7 +23,7 @@
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
    "release": "2026-12-18",
-   "runtime": 120,
+   "runtime": 150,
    "formats": [
     "2D",
     "3D"
