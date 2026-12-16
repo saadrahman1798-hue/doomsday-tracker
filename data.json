@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:46:59+06:00",
+ "updated": "2026-12-16T10:28:02+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -40,7 +40,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 150,
+     "available": 147,
      "total": 183,
      "prices": [
       350
@@ -89,7 +89,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 157,
+     "available": 156,
      "total": 332,
      "prices": [
       550,
@@ -138,7 +138,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 109,
+     "available": 108,
      "total": 177,
      "prices": [
       300
@@ -154,7 +154,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 310,
+     "available": 308,
      "total": 408,
      "prices": [
       450
@@ -170,7 +170,7 @@
      "time": "11:45",
      "format": "2D",
      "status": "Selling",
-     "available": 127,
+     "available": 130,
      "total": 231,
      "prices": [
       600
@@ -186,7 +186,7 @@
      "time": "11:45",
      "format": "2D",
      "status": "Selling",
-     "available": 152,
+     "available": 151,
      "total": 253,
      "prices": [
       500
@@ -218,7 +218,7 @@
      "time": "13:00",
      "format": "2D",
      "status": "Selling",
-     "available": 85,
+     "available": 84,
      "total": 125,
      "prices": [
       400
@@ -234,7 +234,7 @@
      "time": "13:00",
      "format": "2D",
      "status": "Selling",
-     "available": 177,
+     "available": 176,
      "total": 225,
      "prices": [
       450
@@ -300,7 +300,7 @@
      "time": "13:15",
      "format": "2D",
      "status": "Selling",
-     "available": 118,
+     "available": 116,
      "total": 177,
      "prices": [
       300
@@ -349,7 +349,7 @@
      "time": "15:00",
      "format": "2D",
      "status": "Selling",
-     "available": 215,
+     "available": 220,
      "total": 332,
      "prices": [
       700,
@@ -414,7 +414,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 329,
+     "available": 330,
      "total": 408,
      "prices": [
       600
@@ -430,7 +430,7 @@
      "time": "15:30",
      "format": "2D",
      "status": "Selling",
-     "available": 125,
+     "available": 124,
      "total": 196,
      "prices": [
       550
@@ -510,7 +510,7 @@
      "time": "16:15",
      "format": "2D",
      "status": "Selling",
-     "available": 183,
+     "available": 186,
      "total": 248,
      "prices": [
       600,
@@ -576,7 +576,7 @@
      "time": "16:15",
      "format": "2D",
      "status": "Selling",
-     "available": 211,
+     "available": 209,
      "total": 225,
      "prices": [
       600
@@ -592,7 +592,7 @@
      "time": "16:40",
      "format": "2D",
      "status": "Selling",
-     "available": 175,
+     "available": 172,
      "total": 183,
      "prices": [
       500
@@ -608,7 +608,7 @@
      "time": "16:40",
      "format": "2D",
      "status": "Selling",
-     "available": 164,
+     "available": 160,
      "total": 264,
      "prices": [
       700,
@@ -641,7 +641,7 @@
      "time": "18:45",
      "format": "2D",
      "status": "Selling",
-     "available": 198,
+     "available": 193,
      "total": 332,
      "prices": [
       700,
@@ -722,7 +722,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 179,
+     "available": 180,
      "total": 253,
      "prices": [
       700
@@ -738,7 +738,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 314,
+     "available": 315,
      "total": 408,
      "prices": [
       600
@@ -787,7 +787,7 @@
      "time": "19:15",
      "format": "2D",
      "status": "Selling",
-     "available": 27,
+     "available": 24,
      "total": 48,
      "prices": [
       1800
@@ -819,7 +819,7 @@
      "time": "19:15",
      "format": "2D",
      "status": "Selling",
-     "available": 179,
+     "available": 184,
      "total": 263,
      "prices": [
       550,
