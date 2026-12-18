@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:18:55+06:00",
+ "updated": "2026-12-19T04:51:27+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -399,7 +399,7 @@
      "time": "13:50",
      "format": "2D",
      "status": "Selling",
-     "available": 3,
+     "available": 2,
      "total": 225,
      "prices": [
       600
@@ -431,7 +431,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 0,
+     "available": 1,
      "total": 264,
      "prices": [
       700,
@@ -513,7 +513,7 @@
      "time": "14:05",
      "format": "3D",
      "status": "Selling",
-     "available": 3,
+     "available": 2,
      "total": 231,
      "prices": [
       800
@@ -645,7 +645,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 131,
+     "available": 130,
      "total": 177,
      "prices": [
       550
@@ -1149,7 +1149,7 @@
      "time": "13:40",
      "format": "3D",
      "status": "Selling",
-     "available": 55,
+     "available": 53,
      "total": 177,
      "prices": [
       300
@@ -1393,7 +1393,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 3,
+     "available": 2,
      "total": 177,
      "prices": [
       450
@@ -2254,7 +2254,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 39,
+     "available": 38,
      "total": 177,
      "prices": [
       450
@@ -2674,7 +2674,7 @@
      "time": "10:45",
      "format": "2D",
      "status": "Selling",
-     "available": 98,
+     "available": 94,
      "total": 264,
      "prices": [
       600,
@@ -2838,7 +2838,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 25,
+     "available": 22,
      "total": 83,
      "prices": [
       1200
@@ -3525,7 +3525,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 55,
+     "available": 57,
      "total": 85,
      "prices": [
       550
