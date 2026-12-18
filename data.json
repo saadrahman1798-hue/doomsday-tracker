@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:00:22+06:00",
+ "updated": "2026-12-18T07:48:19+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -211,13 +211,13 @@
      "url": "https://starcineplex.com/shows/c24f0303-d95c-4e4c-80c6-e8e2858d686f/seats"
     },
     {
-     "id": "bd7df4e2-5f85-45c0-b47d-f0feb68bb216",
+     "id": "14c94da8-356a-45de-8e31-79418cede3e3",
      "branch": "Bashundhara City Shopping Mall, Panthapath",
      "branchSlug": "bashundhara-city",
      "city": "Dhaka",
      "date": "2026-12-18",
-     "time": "11:20",
-     "format": "2D",
+     "time": "11:45",
+     "format": "3D",
      "status": "Selling",
      "available": 0,
      "total": 248,
@@ -225,7 +225,7 @@
       600,
       700
      ],
-     "url": "https://starcineplex.com/shows/bd7df4e2-5f85-45c0-b47d-f0feb68bb216/seats"
+     "url": "https://starcineplex.com/shows/14c94da8-356a-45de-8e31-79418cede3e3/seats"
     },
     {
      "id": "35ec4772-8cfa-4e0a-b1e4-7306dbd9d0f6",
@@ -2460,7 +2460,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 20,
+     "available": 19,
      "total": 85,
      "prices": [
       550
@@ -2621,7 +2621,7 @@
      "time": "19:55",
      "format": "2D",
      "status": "Selling",
-     "available": 44,
+     "available": 43,
      "total": 221,
      "prices": [
       550,
@@ -2671,7 +2671,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 112,
+     "available": 114,
      "total": 221,
      "prices": [
       550,
@@ -2769,7 +2769,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 117,
+     "available": 116,
      "total": 248,
      "prices": [
       600,
@@ -2867,7 +2867,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 153,
+     "available": 151,
      "total": 248,
      "prices": [
       600,
@@ -3302,6 +3302,7 @@
     "10712fd9-da20-4ddd-adb2-ee912f1aff39",
     "10748636-5122-41cb-99a1-5ccdead2ebd1",
     "116d5504-2308-43e0-a2ce-691a17aebcb3",
+    "14c94da8-356a-45de-8e31-79418cede3e3",
     "15f5ca4b-8a16-4ca6-84b6-628826a80efa",
     "16110dab-deab-40ca-846a-0a9e55703345",
     "192d27cb-1a5f-43c1-8ae8-22b22ec7af95",
@@ -3461,6 +3462,7 @@
     "10712fd9-da20-4ddd-adb2-ee912f1aff39",
     "10748636-5122-41cb-99a1-5ccdead2ebd1",
     "116d5504-2308-43e0-a2ce-691a17aebcb3",
+    "14c94da8-356a-45de-8e31-79418cede3e3",
     "15f5ca4b-8a16-4ca6-84b6-628826a80efa",
     "16110dab-deab-40ca-846a-0a9e55703345",
     "192d27cb-1a5f-43c1-8ae8-22b22ec7af95",
@@ -3606,7 +3608,7 @@
     "fd9e514c-ecb0-4a2c-a21d-b5d8d73e1375",
     "fe687dc4-89de-4b83-a5c5-e59d1581a68d"
    ],
-   "lastEmailAt": "2026-12-17T18:23:39+06:00"
+   "lastEmailAt": "2026-12-18T07:48:19+06:00"
   },
   "dune": {
    "pushedIds": [
