@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:59:16+06:00",
+ "updated": "2026-12-20T00:28:31+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -43,7 +43,7 @@
      "time": "10:40",
      "format": "2D",
      "status": "Selling",
-     "available": 30,
+     "available": 23,
      "total": 263,
      "prices": [
       400,
@@ -92,7 +92,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 16,
+     "available": 6,
      "total": 175,
      "prices": [
       550
@@ -156,7 +156,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 6,
+     "available": 5,
      "total": 113,
      "prices": [
       650
@@ -188,7 +188,7 @@
      "time": "11:00",
      "format": "3D",
      "status": "Selling",
-     "available": 33,
+     "available": 27,
      "total": 264,
      "prices": [
       500,
@@ -205,7 +205,7 @@
      "time": "11:00",
      "format": "3D",
      "status": "Selling",
-     "available": 82,
+     "available": 80,
      "total": 136,
      "prices": [
       450
@@ -237,7 +237,7 @@
      "time": "11:10",
      "format": "3D",
      "status": "Selling",
-     "available": 27,
+     "available": 9,
      "total": 231,
      "prices": [
       600
@@ -253,7 +253,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 12,
+     "available": 4,
      "total": 248,
      "prices": [
       400,
@@ -319,7 +319,7 @@
      "time": "13:45",
      "format": "2D",
      "status": "Selling",
-     "available": 1,
+     "available": 0,
      "total": 183,
      "prices": [
       350
@@ -367,7 +367,7 @@
      "time": "13:50",
      "format": "3D",
      "status": "Selling",
-     "available": 17,
+     "available": 8,
      "total": 253,
      "prices": [
       500
@@ -383,7 +383,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 35,
+     "available": 22,
      "total": 113,
      "prices": [
       650
@@ -399,7 +399,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 6,
+     "available": 5,
      "total": 72,
      "prices": [
       350
@@ -415,7 +415,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 33,
+     "available": 27,
      "total": 264,
      "prices": [
       500,
@@ -432,7 +432,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 23,
+     "available": 20,
      "total": 75,
      "prices": [
       300
@@ -448,7 +448,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 20,
+     "available": 19,
      "total": 136,
      "prices": [
       450
@@ -480,7 +480,7 @@
      "time": "14:05",
      "format": "3D",
      "status": "Selling",
-     "available": 7,
+     "available": 5,
      "total": 231,
      "prices": [
       600
@@ -496,7 +496,7 @@
      "time": "16:00",
      "format": "2D",
      "status": "Selling",
-     "available": 8,
+     "available": 6,
      "total": 48,
      "prices": [
       1800
@@ -545,7 +545,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 3,
+     "available": 0,
      "total": 183,
      "prices": [
       500
@@ -561,7 +561,7 @@
      "time": "16:45",
      "format": "3D",
      "status": "Selling",
-     "available": 13,
+     "available": 3,
      "total": 175,
      "prices": [
       700
@@ -577,7 +577,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 171,
+     "available": 164,
      "total": 264,
      "prices": [
       600,
@@ -610,7 +610,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 24,
+     "available": 17,
      "total": 113,
      "prices": [
       900
@@ -642,7 +642,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 103,
+     "available": 100,
      "total": 177,
      "prices": [
       450
@@ -658,7 +658,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 1,
+     "available": 2,
      "total": 125,
      "prices": [
       550
@@ -674,7 +674,7 @@
      "time": "17:00",
      "format": "3D",
      "status": "Selling",
-     "available": 51,
+     "available": 38,
      "total": 231,
      "prices": [
       800
@@ -706,7 +706,7 @@
      "time": "19:15",
      "format": "2D",
      "status": "Selling",
-     "available": 6,
+     "available": 4,
      "total": 48,
      "prices": [
       1800
@@ -722,7 +722,7 @@
      "time": "19:40",
      "format": "3D",
      "status": "Selling",
-     "available": 3,
+     "available": 0,
      "total": 175,
      "prices": [
       700
@@ -738,7 +738,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 2,
+     "available": 1,
      "total": 263,
      "prices": [
       550,
@@ -755,7 +755,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 4,
+     "available": 0,
      "total": 183,
      "prices": [
       500
@@ -771,7 +771,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 22,
+     "available": 16,
      "total": 113,
      "prices": [
       900
@@ -884,7 +884,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 82,
+     "available": 84,
      "total": 332,
      "prices": [
       550,
@@ -998,7 +998,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 150,
+     "available": 147,
      "total": 225,
      "prices": [
       450
@@ -1111,7 +1111,7 @@
      "time": "11:10",
      "format": "3D",
      "status": "Selling",
-     "available": 4,
+     "available": 3,
      "total": 231,
      "prices": [
       600
@@ -1127,7 +1127,7 @@
      "time": "11:45",
      "format": "3D",
      "status": "Selling",
-     "available": 14,
+     "available": 12,
      "total": 248,
      "prices": [
       400,
@@ -1177,7 +1177,7 @@
      "time": "13:40",
      "format": "3D",
      "status": "Selling",
-     "available": 28,
+     "available": 30,
      "total": 177,
      "prices": [
       300
@@ -1257,7 +1257,7 @@
      "time": "13:50",
      "format": "2D",
      "status": "Selling",
-     "available": 81,
+     "available": 79,
      "total": 225,
      "prices": [
       450
@@ -1273,7 +1273,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 19,
+     "available": 15,
      "total": 85,
      "prices": [
       400
@@ -1305,7 +1305,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 6,
+     "available": 8,
      "total": 72,
      "prices": [
       350
@@ -1321,7 +1321,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 85,
+     "available": 76,
      "total": 264,
      "prices": [
       500,
@@ -1338,7 +1338,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 45,
+     "available": 46,
      "total": 221,
      "prices": [
       400,
@@ -1387,7 +1387,7 @@
      "time": "15:45",
      "format": "3D",
      "status": "Selling",
-     "available": 67,
+     "available": 66,
      "total": 248,
      "prices": [
       600,
@@ -1421,7 +1421,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 22,
+     "available": 23,
      "total": 177,
      "prices": [
       450
@@ -1485,7 +1485,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 127,
+     "available": 125,
      "total": 225,
      "prices": [
       600
@@ -1549,7 +1549,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 81,
+     "available": 79,
      "total": 177,
      "prices": [
       450
@@ -1565,7 +1565,7 @@
      "time": "17:00",
      "format": "3D",
      "status": "Selling",
-     "available": 69,
+     "available": 71,
      "total": 231,
      "prices": [
       800
@@ -1630,7 +1630,7 @@
      "time": "19:30",
      "format": "3D",
      "status": "Selling",
-     "available": 30,
+     "available": 27,
      "total": 248,
      "prices": [
       600,
@@ -1647,7 +1647,7 @@
      "time": "19:40",
      "format": "3D",
      "status": "Selling",
-     "available": 20,
+     "available": 16,
      "total": 175,
      "prices": [
       700
@@ -1680,7 +1680,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 110,
+     "available": 106,
      "total": 225,
      "prices": [
       600
@@ -1728,7 +1728,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 58,
+     "available": 61,
      "total": 264,
      "prices": [
       600,
@@ -1843,7 +1843,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 93,
+     "available": 91,
      "total": 177,
      "prices": [
       300
@@ -1859,7 +1859,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 224,
+     "available": 220,
      "total": 408,
      "prices": [
       450
@@ -1875,7 +1875,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 36,
+     "available": 38,
      "total": 196,
      "prices": [
       400
@@ -1891,7 +1891,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 81,
+     "available": 82,
      "total": 183,
      "prices": [
       350
@@ -1907,7 +1907,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 58,
+     "available": 53,
      "total": 175,
      "prices": [
       550
@@ -1939,7 +1939,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 69,
+     "available": 64,
      "total": 253,
      "prices": [
       500
@@ -2003,7 +2003,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 24,
+     "available": 21,
      "total": 85,
      "prices": [
       400
@@ -2019,7 +2019,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 24,
+     "available": 25,
      "total": 113,
      "prices": [
       650
@@ -2100,7 +2100,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 48,
+     "available": 49,
      "total": 248,
      "prices": [
       400,
@@ -2133,7 +2133,7 @@
      "time": "13:40",
      "format": "2D",
      "status": "Selling",
-     "available": 50,
+     "available": 49,
      "total": 263,
      "prices": [
       400,
@@ -2150,7 +2150,7 @@
      "time": "13:40",
      "format": "3D",
      "status": "Selling",
-     "available": 74,
+     "available": 76,
      "total": 177,
      "prices": [
       300
@@ -2231,7 +2231,7 @@
      "time": "13:50",
      "format": "3D",
      "status": "Selling",
-     "available": 25,
+     "available": 32,
      "total": 196,
      "prices": [
       400
@@ -2247,7 +2247,7 @@
      "time": "13:50",
      "format": "3D",
      "status": "Selling",
-     "available": 54,
+     "available": 52,
      "total": 253,
      "prices": [
       500
@@ -2311,7 +2311,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 118,
+     "available": 117,
      "total": 264,
      "prices": [
       500,
@@ -2360,7 +2360,7 @@
      "time": "14:05",
      "format": "3D",
      "status": "Selling",
-     "available": 9,
+     "available": 7,
      "total": 231,
      "prices": [
       600
@@ -2426,7 +2426,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 86,
+     "available": 87,
      "total": 177,
      "prices": [
       450
@@ -2442,7 +2442,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 24,
+     "available": 22,
      "total": 85,
      "prices": [
       550
@@ -2474,7 +2474,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 43,
+     "available": 41,
      "total": 113,
      "prices": [
       900
@@ -2490,7 +2490,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 39,
+     "available": 35,
      "total": 332,
      "prices": [
       700,
@@ -2555,7 +2555,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 144,
+     "available": 137,
      "total": 408,
      "prices": [
       600
@@ -2571,7 +2571,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 30,
+     "available": 20,
      "total": 125,
      "prices": [
       550
@@ -2603,7 +2603,7 @@
      "time": "18:45",
      "format": "2D",
      "status": "Selling",
-     "available": 20,
+     "available": 18,
      "total": 248,
      "prices": [
       600,
@@ -2684,7 +2684,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 101,
+     "available": 98,
      "total": 264,
      "prices": [
       600,
@@ -2765,7 +2765,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 39,
+     "available": 40,
      "total": 231,
      "prices": [
       800
@@ -2781,7 +2781,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 25,
+     "available": 23,
      "total": 332,
      "prices": [
       700,
@@ -2814,12 +2814,985 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 92,
+     "available": 90,
      "total": 408,
      "prices": [
       600
      ],
      "url": "https://starcineplex.com/shows/7f356215-b1df-42c4-9386-bbcb1a247e1f/seats"
+    },
+    {
+     "id": "6c3e9e9d-c7d1-4dbc-84bc-2df832f8cbd4",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 249,
+     "total": 332,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com/shows/6c3e9e9d-c7d1-4dbc-84bc-2df832f8cbd4/seats"
+    },
+    {
+     "id": "056322a3-1cdf-445c-9093-14f6e94bdc49",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:40",
+     "format": "2D",
+     "status": "Selling",
+     "available": 175,
+     "total": 263,
+     "prices": [
+      400,
+      450
+     ],
+     "url": "https://starcineplex.com/shows/056322a3-1cdf-445c-9093-14f6e94bdc49/seats"
+    },
+    {
+     "id": "3576ff2c-3a81-4ba1-9cac-1480710a221d",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "10:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 149,
+     "total": 177,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/3576ff2c-3a81-4ba1-9cac-1480710a221d/seats"
+    },
+    {
+     "id": "db189e22-5d78-4070-b42a-2bd852617bf0",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 303,
+     "total": 408,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/db189e22-5d78-4070-b42a-2bd852617bf0/seats"
+    },
+    {
+     "id": "ce958209-1361-46f4-b1cd-ef76bf66717a",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 172,
+     "total": 196,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com/shows/ce958209-1361-46f4-b1cd-ef76bf66717a/seats"
+    },
+    {
+     "id": "8a026269-b6f4-4a79-b7ee-a0321e8efb1f",
+     "branch": "Bangladesh Military Museum, Bijoy Shoroni",
+     "branchSlug": "bangladesh-military-museum",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 153,
+     "total": 183,
+     "prices": [
+      350
+     ],
+     "url": "https://starcineplex.com/shows/8a026269-b6f4-4a79-b7ee-a0321e8efb1f/seats"
+    },
+    {
+     "id": "6f311a0f-1218-4584-813a-d158206d7611",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 145,
+     "total": 175,
+     "prices": [
+      550
+     ],
+     "url": "https://starcineplex.com/shows/6f311a0f-1218-4584-813a-d158206d7611/seats"
+    },
+    {
+     "id": "e3323339-1f6b-434e-b4df-4016e4267771",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 175,
+     "total": 253,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com/shows/e3323339-1f6b-434e-b4df-4016e4267771/seats"
+    },
+    {
+     "id": "4baac096-dfa0-4403-a178-32010f0dd0df",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 138,
+     "total": 177,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/4baac096-dfa0-4403-a178-32010f0dd0df/seats"
+    },
+    {
+     "id": "3df6b8d4-1594-49f0-ad24-6751ba124a37",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 208,
+     "total": 225,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/3df6b8d4-1594-49f0-ad24-6751ba124a37/seats"
+    },
+    {
+     "id": "60407355-ecd2-4559-9f32-ea352b88aa59",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:55",
+     "format": "3D",
+     "status": "Selling",
+     "available": 12,
+     "total": 38,
+     "prices": [
+      1200
+     ],
+     "url": "https://starcineplex.com/shows/60407355-ecd2-4559-9f32-ea352b88aa59/seats"
+    },
+    {
+     "id": "b784bd6a-a97d-44fd-8382-2920e9b97950",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 69,
+     "total": 85,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com/shows/b784bd6a-a97d-44fd-8382-2920e9b97950/seats"
+    },
+    {
+     "id": "a6b9e75b-5744-4780-be4f-13011658c654",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 72,
+     "total": 72,
+     "prices": [
+      350
+     ],
+     "url": "https://starcineplex.com/shows/a6b9e75b-5744-4780-be4f-13011658c654/seats"
+    },
+    {
+     "id": "626edc3f-b993-436e-a131-758b2b600564",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 177,
+     "total": 264,
+     "prices": [
+      500,
+      600
+     ],
+     "url": "https://starcineplex.com/shows/626edc3f-b993-436e-a131-758b2b600564/seats"
+    },
+    {
+     "id": "7c73630a-d5fc-4464-8757-ddea10cae84e",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "11:10",
+     "format": "2D",
+     "status": "Selling",
+     "available": 91,
+     "total": 125,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com/shows/7c73630a-d5fc-4464-8757-ddea10cae84e/seats"
+    },
+    {
+     "id": "728a27aa-45f4-4264-9e09-4951cd93ab7e",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "12:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 21,
+     "total": 48,
+     "prices": [
+      1400
+     ],
+     "url": "https://starcineplex.com/shows/728a27aa-45f4-4264-9e09-4951cd93ab7e/seats"
+    },
+    {
+     "id": "cd51e9de-de33-4c17-93b1-4495e5d67112",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:40",
+     "format": "2D",
+     "status": "Selling",
+     "available": 144,
+     "total": 263,
+     "prices": [
+      400,
+      450
+     ],
+     "url": "https://starcineplex.com/shows/cd51e9de-de33-4c17-93b1-4495e5d67112/seats"
+    },
+    {
+     "id": "cd80be71-42d4-491d-b21f-a177e7e23290",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "13:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 161,
+     "total": 177,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/cd80be71-42d4-491d-b21f-a177e7e23290/seats"
+    },
+    {
+     "id": "007dba4a-4f9e-4f79-aa77-30037b7f4465",
+     "branch": "Bangladesh Military Museum, Bijoy Shoroni",
+     "branchSlug": "bangladesh-military-museum",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 137,
+     "total": 183,
+     "prices": [
+      350
+     ],
+     "url": "https://starcineplex.com/shows/007dba4a-4f9e-4f79-aa77-30037b7f4465/seats"
+    },
+    {
+     "id": "ad54cdff-1e06-4214-898b-fb1bce0661cf",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 195,
+     "total": 332,
+     "prices": [
+      550,
+      650
+     ],
+     "url": "https://starcineplex.com/shows/ad54cdff-1e06-4214-898b-fb1bce0661cf/seats"
+    },
+    {
+     "id": "e73131a1-e761-4b9b-935a-5fe1de441571",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "13:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 18,
+     "total": 18,
+     "prices": [
+      1000
+     ],
+     "url": "https://starcineplex.com/shows/e73131a1-e761-4b9b-935a-5fe1de441571/seats"
+    },
+    {
+     "id": "c0ab3324-aff5-4797-91b2-3e3ec41eb75e",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 170,
+     "total": 264,
+     "prices": [
+      400,
+      500
+     ],
+     "url": "https://starcineplex.com/shows/c0ab3324-aff5-4797-91b2-3e3ec41eb75e/seats"
+    },
+    {
+     "id": "af61d5d6-4794-4237-a5a6-57bd192fe375",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:45",
+     "format": "3D",
+     "status": "Selling",
+     "available": 293,
+     "total": 408,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/af61d5d6-4794-4237-a5a6-57bd192fe375/seats"
+    },
+    {
+     "id": "7c72d1cb-1e2c-4a60-91cc-54b80e8684fe",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "13:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 119,
+     "total": 196,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com/shows/7c72d1cb-1e2c-4a60-91cc-54b80e8684fe/seats"
+    },
+    {
+     "id": "9cc63eb4-1cdd-41f9-b8ff-15c44a51769f",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 135,
+     "total": 253,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com/shows/9cc63eb4-1cdd-41f9-b8ff-15c44a51769f/seats"
+    },
+    {
+     "id": "50e0e75b-110c-454d-9517-427a731cd791",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "13:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 140,
+     "total": 177,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/50e0e75b-110c-454d-9517-427a731cd791/seats"
+    },
+    {
+     "id": "8ea5de56-a394-4c6e-bca7-b199309180f6",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:55",
+     "format": "2D",
+     "status": "Selling",
+     "available": 65,
+     "total": 113,
+     "prices": [
+      650
+     ],
+     "url": "https://starcineplex.com/shows/8ea5de56-a394-4c6e-bca7-b199309180f6/seats"
+    },
+    {
+     "id": "4e973e0f-d110-4603-84a3-cca8a0d499c7",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "14:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 72,
+     "total": 72,
+     "prices": [
+      350
+     ],
+     "url": "https://starcineplex.com/shows/4e973e0f-d110-4603-84a3-cca8a0d499c7/seats"
+    },
+    {
+     "id": "40a11548-4051-4b76-85de-af8e4bc98565",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "14:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 69,
+     "total": 75,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/40a11548-4051-4b76-85de-af8e4bc98565/seats"
+    },
+    {
+     "id": "419d5770-eb83-40dd-b519-b62f20d6b661",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "14:05",
+     "format": "2D",
+     "status": "Selling",
+     "available": 92,
+     "total": 125,
+     "prices": [
+      400
+     ],
+     "url": "https://starcineplex.com/shows/419d5770-eb83-40dd-b519-b62f20d6b661/seats"
+    },
+    {
+     "id": "2e1d4e66-6def-4926-9684-e4f02709e448",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "14:05",
+     "format": "3D",
+     "status": "Selling",
+     "available": 112,
+     "total": 231,
+     "prices": [
+      600
+     ],
+     "url": "https://starcineplex.com/shows/2e1d4e66-6def-4926-9684-e4f02709e448/seats"
+    },
+    {
+     "id": "43f6805d-a339-404e-a7d3-1d6f5df807a0",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "15:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 152,
+     "total": 248,
+     "prices": [
+      600,
+      700
+     ],
+     "url": "https://starcineplex.com/shows/43f6805d-a339-404e-a7d3-1d6f5df807a0/seats"
+    },
+    {
+     "id": "d90c37db-2d28-42be-9198-5f7d57052142",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 26,
+     "total": 48,
+     "prices": [
+      1800
+     ],
+     "url": "https://starcineplex.com/shows/d90c37db-2d28-42be-9198-5f7d57052142/seats"
+    },
+    {
+     "id": "ea0a7c24-187d-42b8-9c88-dc515a765375",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:40",
+     "format": "2D",
+     "status": "Selling",
+     "available": 151,
+     "total": 263,
+     "prices": [
+      550,
+      600
+     ],
+     "url": "https://starcineplex.com/shows/ea0a7c24-187d-42b8-9c88-dc515a765375/seats"
+    },
+    {
+     "id": "f22e44e0-830a-45a6-951c-e3fb842e68c3",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "16:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 144,
+     "total": 177,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/f22e44e0-830a-45a6-951c-e3fb842e68c3/seats"
+    },
+    {
+     "id": "071d1280-2ce3-457c-b3f8-a222e3bafc40",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "16:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 58,
+     "total": 85,
+     "prices": [
+      550
+     ],
+     "url": "https://starcineplex.com/shows/071d1280-2ce3-457c-b3f8-a222e3bafc40/seats"
+    },
+    {
+     "id": "a7ba8cfc-b3f5-4d19-8ac2-c7dc1d327478",
+     "branch": "Bangladesh Military Museum, Bijoy Shoroni",
+     "branchSlug": "bangladesh-military-museum",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 160,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com/shows/a7ba8cfc-b3f5-4d19-8ac2-c7dc1d327478/seats"
+    },
+    {
+     "id": "eea0acac-bd88-487a-be3e-740e4c0741cf",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 62,
+     "total": 113,
+     "prices": [
+      900
+     ],
+     "url": "https://starcineplex.com/shows/eea0acac-bd88-487a-be3e-740e4c0741cf/seats"
+    },
+    {
+     "id": "1ca287ba-3d3e-44ea-9178-5a7d800c5530",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 210,
+     "total": 332,
+     "prices": [
+      700,
+      800
+     ],
+     "url": "https://starcineplex.com/shows/1ca287ba-3d3e-44ea-9178-5a7d800c5530/seats"
+    },
+    {
+     "id": "a591a6e1-40c0-43c1-bd14-0143297d98a6",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 11,
+     "total": 38,
+     "prices": [
+      1600
+     ],
+     "url": "https://starcineplex.com/shows/a591a6e1-40c0-43c1-bd14-0143297d98a6/seats"
+    },
+    {
+     "id": "5e487ad7-031b-4ce2-8966-82588cb4560a",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 142,
+     "total": 253,
+     "prices": [
+      700
+     ],
+     "url": "https://starcineplex.com/shows/5e487ad7-031b-4ce2-8966-82588cb4560a/seats"
+    },
+    {
+     "id": "26cc42a5-c3e5-418e-8b55-b6bb3a85bd0f",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 177,
+     "total": 177,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/26cc42a5-c3e5-418e-8b55-b6bb3a85bd0f/seats"
+    },
+    {
+     "id": "64abd62d-9be0-43c8-8b93-98c134457447",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "16:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 309,
+     "total": 408,
+     "prices": [
+      600
+     ],
+     "url": "https://starcineplex.com/shows/64abd62d-9be0-43c8-8b93-98c134457447/seats"
+    },
+    {
+     "id": "ccdbc013-7b9c-43d6-a355-637630250dfa",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 89,
+     "total": 125,
+     "prices": [
+      550
+     ],
+     "url": "https://starcineplex.com/shows/ccdbc013-7b9c-43d6-a355-637630250dfa/seats"
+    },
+    {
+     "id": "30897740-f76d-4554-91b1-0f7ddb894d13",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 72,
+     "total": 72,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/30897740-f76d-4554-91b1-0f7ddb894d13/seats"
+    },
+    {
+     "id": "73bbed50-d5ab-4a35-9a82-13eb7761dd40",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 172,
+     "total": 264,
+     "prices": [
+      700,
+      800
+     ],
+     "url": "https://starcineplex.com/shows/73bbed50-d5ab-4a35-9a82-13eb7761dd40/seats"
+    },
+    {
+     "id": "a42f3aad-1f6b-416d-b458-e3ccdff55460",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "18:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 157,
+     "total": 248,
+     "prices": [
+      600,
+      700
+     ],
+     "url": "https://starcineplex.com/shows/a42f3aad-1f6b-416d-b458-e3ccdff55460/seats"
+    },
+    {
+     "id": "447698cb-951c-4565-8f8e-fd927d8a3c91",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 25,
+     "total": 48,
+     "prices": [
+      1800
+     ],
+     "url": "https://starcineplex.com/shows/447698cb-951c-4565-8f8e-fd927d8a3c91/seats"
+    },
+    {
+     "id": "34ed79f1-fcb2-4dfe-8a8d-53d45088dcfe",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "19:40",
+     "format": "3D",
+     "status": "Selling",
+     "available": 138,
+     "total": 177,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/34ed79f1-fcb2-4dfe-8a8d-53d45088dcfe/seats"
+    },
+    {
+     "id": "a82797f1-3fc9-4002-ae4c-f0ab1f03c419",
+     "branch": "Bangladesh Military Museum, Bijoy Shoroni",
+     "branchSlug": "bangladesh-military-museum",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 159,
+     "total": 183,
+     "prices": [
+      500
+     ],
+     "url": "https://starcineplex.com/shows/a82797f1-3fc9-4002-ae4c-f0ab1f03c419/seats"
+    },
+    {
+     "id": "e5e8770e-b703-41ab-89b0-55a721a71ffc",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 63,
+     "total": 113,
+     "prices": [
+      900
+     ],
+     "url": "https://starcineplex.com/shows/e5e8770e-b703-41ab-89b0-55a721a71ffc/seats"
+    },
+    {
+     "id": "54ed9346-c9bc-4e7f-9d79-811091021946",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "19:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 145,
+     "total": 196,
+     "prices": [
+      550
+     ],
+     "url": "https://starcineplex.com/shows/54ed9346-c9bc-4e7f-9d79-811091021946/seats"
+    },
+    {
+     "id": "d48466ea-1d56-4545-acf4-da791aac6bc0",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:50",
+     "format": "3D",
+     "status": "Selling",
+     "available": 153,
+     "total": 253,
+     "prices": [
+      700
+     ],
+     "url": "https://starcineplex.com/shows/d48466ea-1d56-4545-acf4-da791aac6bc0/seats"
+    },
+    {
+     "id": "dc14734b-d6d2-4322-b47b-8cc391175064",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "19:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 144,
+     "total": 177,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/dc14734b-d6d2-4322-b47b-8cc391175064/seats"
+    },
+    {
+     "id": "34e7712a-3092-465d-a51f-fe2b2d04bf05",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "19:55",
+     "format": "2D",
+     "status": "Selling",
+     "available": 69,
+     "total": 75,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/34e7712a-3092-465d-a51f-fe2b2d04bf05/seats"
+    },
+    {
+     "id": "e1189b07-e079-45b0-a91b-99c237c60c3d",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 133,
+     "total": 231,
+     "prices": [
+      800
+     ],
+     "url": "https://starcineplex.com/shows/e1189b07-e079-45b0-a91b-99c237c60c3d/seats"
+    },
+    {
+     "id": "72071b91-5e05-406b-93de-3d4eac5403db",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 211,
+     "total": 332,
+     "prices": [
+      700,
+      800
+     ],
+     "url": "https://starcineplex.com/shows/72071b91-5e05-406b-93de-3d4eac5403db/seats"
+    },
+    {
+     "id": "357003db-f78a-4a8e-8b54-e3e1a6fd0c2c",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "20:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 64,
+     "total": 72,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/357003db-f78a-4a8e-8b54-e3e1a6fd0c2c/seats"
+    },
+    {
+     "id": "c02e0a64-d509-4cd0-813f-b7be6dd69a12",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 166,
+     "total": 264,
+     "prices": [
+      700,
+      800
+     ],
+     "url": "https://starcineplex.com/shows/c02e0a64-d509-4cd0-813f-b7be6dd69a12/seats"
+    },
+    {
+     "id": "056f90a3-c1dc-49e4-9b67-661132bf5e0f",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "20:00",
+     "format": "3D",
+     "status": "Selling",
+     "available": 312,
+     "total": 408,
+     "prices": [
+      600
+     ],
+     "url": "https://starcineplex.com/shows/056f90a3-c1dc-49e4-9b67-661132bf5e0f/seats"
     }
    ]
   },
@@ -2911,7 +3884,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 70,
+     "available": 69,
      "total": 248,
      "prices": [
       400,
@@ -2944,7 +3917,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 16,
+     "available": 15,
      "total": 85,
      "prices": [
       400
@@ -2960,7 +3933,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 19,
+     "available": 17,
      "total": 83,
      "prices": [
       900
@@ -3009,7 +3982,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 49,
+     "available": 41,
      "total": 83,
      "prices": [
       1200
@@ -3074,7 +4047,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 150,
+     "available": 148,
      "total": 248,
      "prices": [
       600,
@@ -3091,7 +4064,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 30,
+     "available": 24,
      "total": 85,
      "prices": [
       550
@@ -3139,7 +4112,7 @@
      "time": "19:55",
      "format": "2D",
      "status": "Selling",
-     "available": 137,
+     "available": 133,
      "total": 221,
      "prices": [
       550,
@@ -3189,7 +4162,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 137,
+     "available": 138,
      "total": 221,
      "prices": [
       400,
@@ -3222,7 +4195,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 218,
+     "available": 213,
      "total": 248,
      "prices": [
       400,
@@ -3271,7 +4244,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 197,
+     "available": 196,
      "total": 248,
      "prices": [
       600,
@@ -3517,7 +4490,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 213,
+     "available": 212,
      "total": 248,
      "prices": [
       400,
@@ -3583,7 +4556,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 16,
+     "available": 15,
      "total": 18,
      "prices": [
       1200
@@ -3648,7 +4621,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 125,
+     "available": 123,
      "total": 136,
      "prices": [
       600
@@ -3681,7 +4654,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 62,
+     "available": 63,
      "total": 85,
      "prices": [
       550
@@ -3736,6 +4709,284 @@
       600
      ],
      "url": "https://starcineplex.com/shows/9e1e73d0-eac8-41d8-8cfd-a18a0fe15924/seats"
+    },
+    {
+     "id": "31b40c10-8da9-4fe0-999a-2033db7f12c6",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "10:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 192,
+     "total": 264,
+     "prices": [
+      400,
+      500
+     ],
+     "url": "https://starcineplex.com/shows/31b40c10-8da9-4fe0-999a-2033db7f12c6/seats"
+    },
+    {
+     "id": "82d6b79b-78b7-4386-8eec-647997ea867e",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 83,
+     "total": 83,
+     "prices": [
+      900
+     ],
+     "url": "https://starcineplex.com/shows/82d6b79b-78b7-4386-8eec-647997ea867e/seats"
+    },
+    {
+     "id": "5488ca4f-c14f-4b57-a51c-685c160bea5e",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 203,
+     "total": 221,
+     "prices": [
+      400,
+      450
+     ],
+     "url": "https://starcineplex.com/shows/5488ca4f-c14f-4b57-a51c-685c160bea5e/seats"
+    },
+    {
+     "id": "a1c55148-536a-425e-afb6-71d9aa6bf6d7",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "11:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 63,
+     "total": 75,
+     "prices": [
+      300
+     ],
+     "url": "https://starcineplex.com/shows/a1c55148-536a-425e-afb6-71d9aa6bf6d7/seats"
+    },
+    {
+     "id": "861bf497-ce82-4e33-8531-3095cd2e7337",
+     "branch": "SKS Tower, Mohakhali",
+     "branchSlug": "sks-tower",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "13:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 20,
+     "total": 38,
+     "prices": [
+      1200
+     ],
+     "url": "https://starcineplex.com/shows/861bf497-ce82-4e33-8531-3095cd2e7337/seats"
+    },
+    {
+     "id": "0be314ca-6004-4a62-8520-4dd6968e9341",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "14:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 74,
+     "total": 83,
+     "prices": [
+      900
+     ],
+     "url": "https://starcineplex.com/shows/0be314ca-6004-4a62-8520-4dd6968e9341/seats"
+    },
+    {
+     "id": "ac7558f9-7f24-498b-8612-bc9d33bd75a9",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "15:15",
+     "format": "2D",
+     "status": "Selling",
+     "available": 239,
+     "total": 248,
+     "prices": [
+      600,
+      700
+     ],
+     "url": "https://starcineplex.com/shows/ac7558f9-7f24-498b-8612-bc9d33bd75a9/seats"
+    },
+    {
+     "id": "0c2c05a5-6ce2-4a3d-9614-caa8a721e1de",
+     "branch": "Finlay Square, Chattogram",
+     "branchSlug": "finlay-square-chattogram",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "16:45",
+     "format": "2D",
+     "status": "Selling",
+     "available": 18,
+     "total": 18,
+     "prices": [
+      1200
+     ],
+     "url": "https://starcineplex.com/shows/0c2c05a5-6ce2-4a3d-9614-caa8a721e1de/seats"
+    },
+    {
+     "id": "a43f04a9-1c1e-491d-a4d4-ab31b1e01efb",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 72,
+     "total": 83,
+     "prices": [
+      1200
+     ],
+     "url": "https://starcineplex.com/shows/a43f04a9-1c1e-491d-a4d4-ab31b1e01efb/seats"
+    },
+    {
+     "id": "e82cd9db-32e6-4c89-a9c5-88164b00368d",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 207,
+     "total": 221,
+     "prices": [
+      550,
+      600
+     ],
+     "url": "https://starcineplex.com/shows/e82cd9db-32e6-4c89-a9c5-88164b00368d/seats"
+    },
+    {
+     "id": "70326cca-e85c-4a61-aa35-ea98b608e6d4",
+     "branch": "Shimanto Tower, Narayanganj",
+     "branchSlug": "shimanto-tower-narayanganj",
+     "city": "Narayanganj",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 63,
+     "total": 75,
+     "prices": [
+      450
+     ],
+     "url": "https://starcineplex.com/shows/70326cca-e85c-4a61-aa35-ea98b608e6d4/seats"
+    },
+    {
+     "id": "da1f0340-3435-40c0-88b4-0536873cdcf5",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "17:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 135,
+     "total": 136,
+     "prices": [
+      600
+     ],
+     "url": "https://starcineplex.com/shows/da1f0340-3435-40c0-88b4-0536873cdcf5/seats"
+    },
+    {
+     "id": "815b992e-2317-4929-ad28-01fb16b12ae2",
+     "branch": "Bashundhara City Shopping Mall, Panthapath",
+     "branchSlug": "bashundhara-city",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:00",
+     "format": "2D",
+     "status": "Selling",
+     "available": 248,
+     "total": 248,
+     "prices": [
+      600,
+      700
+     ],
+     "url": "https://starcineplex.com/shows/815b992e-2317-4929-ad28-01fb16b12ae2/seats"
+    },
+    {
+     "id": "4ff3d9ec-975b-4e08-b1cb-9f0cd5a13b57",
+     "branch": "Bali Arcade, Chattogram",
+     "branchSlug": "bali-arcade",
+     "city": "Chittagong",
+     "date": "2026-12-23",
+     "time": "19:40",
+     "format": "2D",
+     "status": "Selling",
+     "available": 63,
+     "total": 85,
+     "prices": [
+      550
+     ],
+     "url": "https://starcineplex.com/shows/4ff3d9ec-975b-4e08-b1cb-9f0cd5a13b57/seats"
+    },
+    {
+     "id": "5f59ec52-e455-452d-b78b-740db37162f3",
+     "branch": "Centrepoint, Uttara",
+     "branchSlug": "centrepoint-uttara",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 74,
+     "total": 83,
+     "prices": [
+      1200
+     ],
+     "url": "https://starcineplex.com/shows/5f59ec52-e455-452d-b78b-740db37162f3/seats"
+    },
+    {
+     "id": "eca7f739-957d-45b9-8ba3-8e1cbd5879cd",
+     "branch": "Sony Square, Mirpur",
+     "branchSlug": "sony-square",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:50",
+     "format": "2D",
+     "status": "Selling",
+     "available": 134,
+     "total": 136,
+     "prices": [
+      600
+     ],
+     "url": "https://starcineplex.com/shows/eca7f739-957d-45b9-8ba3-8e1cbd5879cd/seats"
+    },
+    {
+     "id": "23003dfa-557c-4c21-8dca-07fa9cd6aa10",
+     "branch": "Shimanto Shambhar, Dhanmondi 2",
+     "branchSlug": "shimanto-shambhar",
+     "city": "Dhaka",
+     "date": "2026-12-23",
+     "time": "19:55",
+     "format": "2D",
+     "status": "Selling",
+     "available": 209,
+     "total": 221,
+     "prices": [
+      550,
+      600
+     ],
+     "url": "https://starcineplex.com/shows/23003dfa-557c-4c21-8dca-07fa9cd6aa10/seats"
     }
    ]
   }
@@ -3744,16 +4995,20 @@
   "doomsday": {
    "pushedIds": [
     "0075c4f0-54b3-4192-9a99-d09b288625cb",
+    "007dba4a-4f9e-4f79-aa77-30037b7f4465",
     "00fc5460-9a19-4898-878a-bbe186d7a30c",
     "025c2a4c-72f0-43fb-b8b0-dbb3bf016e74",
     "02bdae6b-1591-4389-91c9-51cde7b9d021",
     "0477e48a-0046-427a-b2a6-7350323215e6",
+    "056322a3-1cdf-445c-9093-14f6e94bdc49",
+    "056f90a3-c1dc-49e4-9b67-661132bf5e0f",
     "058f6b85-da65-412a-9388-4cf91f36b726",
     "05b1aff6-58e0-4f47-b745-a3216eb6c776",
     "0602cdbc-0b38-426e-b106-7900c7f824a7",
     "0641c1f9-66e0-4c48-b381-752dbcd0e80c",
     "066ff437-5a87-497e-a50a-a75620bc6c83",
     "0693caa8-8b48-4233-a660-9fda211ca26a",
+    "071d1280-2ce3-457c-b3f8-a222e3bafc40",
     "07454d0d-7053-4e7c-881a-5a35e6e6537e",
     "07a74ec2-302d-4a5f-b2b9-852776009d63",
     "08540182-13af-4fa1-b226-458add7999c2",
@@ -3792,6 +5047,7 @@
     "1accbc4c-dfe3-48da-82a7-5d95608829fc",
     "1b09a3ce-0b1b-46e6-bb6c-b49e8bcd9c7f",
     "1c906b6d-505f-4d0a-b6ba-379149bdd7c0",
+    "1ca287ba-3d3e-44ea-9178-5a7d800c5530",
     "1d677139-745c-4074-aabf-3abf5ddb1548",
     "1d71c7d5-60b4-4140-856f-496ad94cb127",
     "1edb9a93-cfc8-4e89-9907-0d3f8f4d37b4",
@@ -3812,6 +5068,7 @@
     "244b19c5-f7af-4c17-b516-be0ffe0b4302",
     "24b830ce-eb40-4aab-be99-a82bdc48fabb",
     "269e4ac9-8882-47ae-bfe0-1e5378d90303",
+    "26cc42a5-c3e5-418e-8b55-b6bb3a85bd0f",
     "2a041ddb-e9c2-404d-b6ca-7c53a070d524",
     "2b91a47c-d005-4611-8517-61e2e4c8ab34",
     "2c327e19-cffd-46c4-bf08-f8daede2b885",
@@ -3820,14 +5077,20 @@
     "2d4202c1-e433-415e-a76b-41f7c8556274",
     "2d6224bf-6574-49d2-88d1-7a268dd616ad",
     "2dd58244-f7b1-4999-81dd-df3485b0deb2",
+    "2e1d4e66-6def-4926-9684-e4f02709e448",
     "2f50afb4-24bc-426b-8744-8c268efd3a20",
     "30763533-b828-4621-8e95-5a4d716fea62",
+    "30897740-f76d-4554-91b1-0f7ddb894d13",
     "309abd47-6c21-486f-877c-347d6cdecacb",
     "310799f1-1e94-44fb-a28c-7a9ab2b4a2b3",
     "3165787c-3108-4426-8727-c730446b7e2a",
     "3181dccd-35f2-409b-a8c6-fb86a792a0c0",
     "3386a0d0-8b33-4e16-876d-10a3db3a6f9f",
+    "34e7712a-3092-465d-a51f-fe2b2d04bf05",
+    "34ed79f1-fcb2-4dfe-8a8d-53d45088dcfe",
     "35283a80-754e-4c2e-8c27-775031a66136",
+    "357003db-f78a-4a8e-8b54-e3e1a6fd0c2c",
+    "3576ff2c-3a81-4ba1-9cac-1480710a221d",
     "35ec4772-8cfa-4e0a-b1e4-7306dbd9d0f6",
     "36c3e0ff-f9a6-42b6-a1a3-50100472b6d9",
     "36f1577d-8abe-468d-9069-f3f1434c7c72",
@@ -3840,29 +5103,37 @@
     "3c5b12e6-8041-4656-baf7-4d81c82514fe",
     "3ca0a486-20fd-47af-afb5-a70da0c4c075",
     "3d153b1c-7c97-4658-b3cf-83cb7164198e",
+    "3df6b8d4-1594-49f0-ad24-6751ba124a37",
     "3e6ab78a-7cfa-4939-aa6b-677656a67dbf",
     "3f48f4cf-39cc-44d9-9db5-f967732a31fb",
     "3f724033-104a-483e-bd61-142afb40849d",
     "3f9d9924-7729-49d6-af83-cf9dfb0dbb21",
     "4095eb2f-4607-4f27-ba61-49093b7083be",
+    "40a11548-4051-4b76-85de-af8e4bc98565",
+    "419d5770-eb83-40dd-b519-b62f20d6b661",
     "4260ba98-0de1-4c15-9d44-26f7c5aa8a73",
     "42bdc8ce-4ee8-4020-b2d3-47076852fda1",
     "42c65f47-0bf8-4f93-b6bb-b90a779e36af",
     "4352c53b-0a08-47e0-b0e6-a36c63566576",
+    "43f6805d-a339-404e-a7d3-1d6f5df807a0",
+    "447698cb-951c-4565-8f8e-fd927d8a3c91",
     "46ace878-4999-40da-82ec-9b92711b013f",
     "46e612ae-ea85-40f3-bb7e-94c58bed907e",
     "47ae9a0f-0a9b-4ef6-b0a6-533011aaac2e",
     "48b6eb98-0374-4f62-96b7-14dffba84bc7",
     "4a31e486-20ba-4491-a016-dfc9b250bf5d",
+    "4baac096-dfa0-4403-a178-32010f0dd0df",
     "4bdfde06-62aa-4566-959b-7d9a3c669c98",
     "4be428d0-15c5-4506-bd5c-bb4dcf88174b",
     "4c3b6664-3b6a-45d9-be22-8a9222496471",
     "4d062860-10a8-497f-b391-20c51d404ac4",
     "4d7a8abc-e188-46d3-9134-ec19fbe4bf7a",
     "4dd93ae2-efa1-40d7-a89e-dddef6078057",
+    "4e973e0f-d110-4603-84a3-cca8a0d499c7",
     "4eb99473-ff52-4569-823a-a1a01e4bd71c",
     "4f2362aa-69c5-4c52-a97a-e44d5be321ec",
     "500cdab0-eb32-4519-ae42-5168be9fad3c",
+    "50e0e75b-110c-454d-9517-427a731cd791",
     "51b89520-48f9-4c87-a76b-6328a9eaa686",
     "51e482ba-3110-4d0d-877d-e8c89656de02",
     "5248f514-8440-412c-942a-e97942ce74b3",
@@ -3871,6 +5142,7 @@
     "54b4231e-64f3-4857-bff2-be7e2f71bc0f",
     "54db07d2-b53a-4c26-af50-c347ea7a3fb7",
     "54df5553-fd7a-4566-80f9-d209cf6b3241",
+    "54ed9346-c9bc-4e7f-9d79-811091021946",
     "550cdaf3-8f66-403d-9bc2-b4162c3cb6be",
     "552272ec-a66e-43b1-beee-eb5c861ffbfe",
     "55ba8493-3496-4ae5-853a-d29770c65ead",
@@ -3892,14 +5164,18 @@
     "5c7c6949-ecf0-4c7d-b269-cf91719286d0",
     "5ccf2492-de41-40ed-8f55-c9d1d2017f9e",
     "5dbad329-1d60-4c1b-9918-f6f5bf534bb5",
+    "5e487ad7-031b-4ce2-8966-82588cb4560a",
     "5edb8f2f-748f-4c13-bd51-6623348034d1",
     "5f2981c8-862f-42ee-bd75-1371956802f1",
     "6033fd9f-1938-4172-afa7-aebced5f7faf",
+    "60407355-ecd2-4559-9f32-ea352b88aa59",
     "60c9db76-f251-413b-b8fb-9e56d99ecff4",
     "61421552-70d2-41fd-97cf-cdbce426d0ba",
     "6253a1f0-e925-45e5-a08c-70f2783b502c",
+    "626edc3f-b993-436e-a131-758b2b600564",
     "6272e27f-b452-48bf-ab36-6d0f06f38957",
     "63cff57b-dd27-4c54-b067-5ba970a01998",
+    "64abd62d-9be0-43c8-8b93-98c134457447",
     "656f55c6-ec67-48c1-aac4-000d8267040c",
     "6740558d-28c1-4199-aaa5-f81e77a02d44",
     "67c0b59b-abf7-465d-bb25-5aab27257685",
@@ -3909,11 +5185,16 @@
     "69f1623a-5d43-4941-8af7-76a9448b5c22",
     "6a4a389b-4df6-4db2-ad30-f957cdf41281",
     "6b471951-71f8-4092-8241-1efe96ae9fbf",
+    "6c3e9e9d-c7d1-4dbc-84bc-2df832f8cbd4",
     "6d62696e-20d4-4dc7-b500-85039f354032",
     "6ec679ee-2b7e-46c8-b2c7-7639614399c3",
+    "6f311a0f-1218-4584-813a-d158206d7611",
     "704fd4e4-9040-4be2-b85c-f40c6dd7ec6e",
+    "72071b91-5e05-406b-93de-3d4eac5403db",
     "7218d114-6296-4ee9-9b34-53c9565e9cdf",
+    "728a27aa-45f4-4264-9e09-4951cd93ab7e",
     "73a16b73-5fff-4702-862a-d6b31cc7afa2",
+    "73bbed50-d5ab-4a35-9a82-13eb7761dd40",
     "7534d99a-2381-4978-9f30-790cbe0c0a2a",
     "77513538-dcd7-4574-a1a0-ed8927e644bf",
     "7767cf38-be34-4978-902d-f3971013c04b",
@@ -3928,6 +5209,8 @@
     "79eadd88-7a9d-4768-bbe7-81699dcfc9db",
     "7a9636f5-35e6-409b-ac5d-fda97b9f8fa9",
     "7bbc6b99-d345-4cb4-9df6-aa6472f498a3",
+    "7c72d1cb-1e2c-4a60-91cc-54b80e8684fe",
+    "7c73630a-d5fc-4464-8757-ddea10cae84e",
     "7c9bacbe-da05-49f4-a483-c7bcb770abf9",
     "7ca4c98a-3484-4763-9e0b-61af3dfdb614",
     "7d6f8cc3-05ac-41b3-a4fc-5c899f3964c8",
@@ -3952,9 +5235,11 @@
     "888e1f06-2c1c-4d19-8ae3-bfdb1a28729d",
     "8939bc5f-e1cb-492a-90a2-f27d05e23d31",
     "89b54ea1-7fa5-470f-aebe-5384edae473f",
+    "8a026269-b6f4-4a79-b7ee-a0321e8efb1f",
     "8c78d3ab-747d-487b-b59f-d593b821de4a",
     "8c7baff9-f6c1-45fe-a6f2-6d57c9283598",
     "8d3eece0-611f-459e-9d9d-0ce211010392",
+    "8ea5de56-a394-4c6e-bca7-b199309180f6",
     "8f59952e-3e3c-4ca1-b206-de8a958f515a",
     "8f61f170-9261-4040-a7a4-0904cac8c44c",
     "90c0b558-cc86-4d55-9d17-54bcc88365e4",
@@ -3978,6 +5263,7 @@
     "996523ca-7c22-4358-a1a8-894274e46ae5",
     "9c06fda6-7592-4b8c-85c0-4904bebaf102",
     "9c2740ff-14d2-4c2d-898e-1a0098b9127d",
+    "9cc63eb4-1cdd-41f9-b8ff-15c44a51769f",
     "9d3f1918-4a4e-476e-b3f2-4f612ff1c5a9",
     "9e5006c3-6aba-49a3-83a0-d7543aee0d21",
     "9e7e287e-8b33-4e24-b90d-fb5fa4ef4b34",
@@ -3989,20 +5275,27 @@
     "a21081fe-1225-4380-836e-aec10f389e53",
     "a3154af4-ec2e-4e8e-b6c2-dc1ca1c5e761",
     "a3255134-77cd-4ae3-a352-f26b6a98652e",
+    "a42f3aad-1f6b-416d-b458-e3ccdff55460",
     "a45b7bd1-0d7d-461b-b2bd-97442b877b90",
     "a4d13322-eee3-4abf-9b0e-c2a78f383db4",
     "a52e990d-33af-44c2-9ee5-52a040e3e940",
     "a56e1356-e632-409a-82b4-44b7c1ebc8f5",
+    "a591a6e1-40c0-43c1-bd14-0143297d98a6",
+    "a6b9e75b-5744-4780-be4f-13011658c654",
     "a72ff2dc-e248-48b8-a7c2-b7b137b8fd8b",
+    "a7ba8cfc-b3f5-4d19-8ac2-c7dc1d327478",
+    "a82797f1-3fc9-4002-ae4c-f0ab1f03c419",
     "a8909dbf-3e0c-4465-8f27-ab03414f308d",
     "a935cfd7-0849-4961-a711-087b26f3c1e2",
     "aab2a8e8-af0d-4c8e-9060-b8b0f0dff6c0",
     "ac254648-7938-43f0-9423-eff29693b982",
+    "ad54cdff-1e06-4214-898b-fb1bce0661cf",
     "ad78654a-621d-4265-94a0-580f8d977155",
     "ad78d301-c383-4bfc-9787-44a955e1ac62",
     "ad868636-326d-4511-a565-c754ee0be92c",
     "ae4a0a12-3c4e-400a-8eb1-5817ba8e425c",
     "ae83dbb4-d1ed-4581-bab2-06952d844621",
+    "af61d5d6-4794-4237-a5a6-57bd192fe375",
     "b0fff453-4357-4b4d-9f49-657429e39786",
     "b12710a8-d964-45b4-8206-f3ca12b0c671",
     "b2e31f8d-a8b5-4087-91f2-9ff51c5e1f3b",
@@ -4017,6 +5310,7 @@
     "b6f61334-d02d-4b8b-a55b-7e5622a19305",
     "b71068e1-cb39-4027-a9b5-f51cdf91e8fa",
     "b739638c-55d6-495a-a067-183f19bd1868",
+    "b784bd6a-a97d-44fd-8382-2920e9b97950",
     "b8a101d9-cef1-424f-8f0a-55c5dc85994e",
     "b8f70f5c-ce1c-48c7-ac07-c924c2bb1d21",
     "bb313468-e248-4600-9d89-2ac1757418f4",
@@ -4027,6 +5321,8 @@
     "bd7df4e2-5f85-45c0-b47d-f0feb68bb216",
     "beba857f-d153-4ef0-b42a-f2c4e93e8d40",
     "bfdacbb5-bba8-4053-915f-90a7d18fb631",
+    "c02e0a64-d509-4cd0-813f-b7be6dd69a12",
+    "c0ab3324-aff5-4797-91b2-3e3ec41eb75e",
     "c24f0303-d95c-4e4c-80c6-e8e2858d686f",
     "c26107f4-c823-4156-8dd2-26a54233d64f",
     "c26d7348-1b64-4ea3-bf79-cb7e3c990669",
@@ -4045,7 +5341,11 @@
     "cc2fd3a6-250c-48b9-b5c7-0096c64c167b",
     "cc7051f9-77aa-417f-bb99-86bf4030f20a",
     "cca189a5-7ea4-41e3-b5a2-644f2b53efe4",
+    "ccdbc013-7b9c-43d6-a355-637630250dfa",
+    "cd51e9de-de33-4c17-93b1-4495e5d67112",
+    "cd80be71-42d4-491d-b21f-a177e7e23290",
     "ce4c6b9f-872b-4b3a-92d7-32b4fec79961",
+    "ce958209-1361-46f4-b1cd-ef76bf66717a",
     "cf01e182-9509-4ffa-8c06-6e183c4903d4",
     "d01648ef-a5ce-4666-b05a-9dbf515c6d3e",
     "d0b8163b-23b0-4181-9cda-7a95a8dfdfd3",
@@ -4055,6 +5355,7 @@
     "d33fb8c9-4c97-42c3-8bb3-c93719e6d353",
     "d3771218-92f2-4487-8c6d-88a83b9f989b",
     "d37ca34a-87f8-4fe8-b366-b8c1125024c0",
+    "d48466ea-1d56-4545-acf4-da791aac6bc0",
     "d4a52be7-76cd-43e0-97d5-ed08a9820615",
     "d522c4d0-253e-4dc7-b40d-d0ae40fc07a6",
     "d532e784-253d-432e-96e5-26ab331b01c6",
@@ -4063,28 +5364,36 @@
     "d74040b6-d16f-4769-8a2a-dd7dd4beaef0",
     "d78f8f2e-675b-44ca-baa0-81665890d15b",
     "d8740090-a7f7-477c-92a4-83d69b5e36f4",
+    "d90c37db-2d28-42be-9198-5f7d57052142",
     "d9535211-c2ce-4c20-ad15-a84af081870b",
     "d993aec6-82d1-459d-9e11-2e000dabf93c",
     "dad56da3-97d7-4075-9e8a-1862b6903c2c",
     "dad64ab8-2676-4f52-9d3c-7a12dc49d646",
     "dae9f508-0a19-4407-a295-b4c4461ea41b",
+    "db189e22-5d78-4070-b42a-2bd852617bf0",
     "db27cfcc-d346-463e-842e-988da5c59033",
     "dbbfc27f-9fa3-4a21-a34d-a5306de45cfe",
     "dbfe7fa1-b2e7-4704-be0e-7351fb4da2f5",
+    "dc14734b-d6d2-4322-b47b-8cc391175064",
     "dd2a60ed-3216-4881-94fe-9a0b6bd4bd62",
     "dd8ec45d-de8f-4420-a290-a6edf14b62ca",
     "dd9a7cba-8fea-4327-916a-9bb8b2c88547",
     "de1ddb7f-b311-4e95-9e59-132ee3f72193",
+    "e1189b07-e079-45b0-a91b-99c237c60c3d",
+    "e3323339-1f6b-434e-b4df-4016e4267771",
     "e46ad216-ea66-40a5-9cf7-628fca4a2182",
     "e48a796c-e94c-4029-a96f-fa4661d8c2ad",
     "e54989cb-d1bc-4c5f-914d-ed42ce738adb",
+    "e5e8770e-b703-41ab-89b0-55a721a71ffc",
     "e6904e76-2294-42e6-8dc9-901c78f5dbeb",
     "e6d2c48e-b9d0-40d5-baed-01602105f49c",
+    "e73131a1-e761-4b9b-935a-5fe1de441571",
     "e764a14c-ebfc-4e15-bfa9-5db181ea4001",
     "e84b8cf6-b483-4992-a437-c1c1f6cfa9f8",
     "e86865cf-ba01-4cef-8ac4-bb5c889c83ca",
     "e8d0a142-9c29-4eac-b5d1-335ade482252",
     "e9be53b0-01be-4e6d-b7a7-2a1ff3f74983",
+    "ea0a7c24-187d-42b8-9c88-dc515a765375",
     "ea210c65-dab1-46ab-819a-5e0fff34d0d7",
     "ea853749-ae63-4cf0-84e2-0d2c6a24c548",
     "eb0ed32f-fe68-4958-91de-dd2c31e4a675",
@@ -4095,9 +5404,11 @@
     "ed67029e-e420-4a26-beba-bfacb2ed85f8",
     "ed6cdab0-87c4-4bbc-b0a5-04482af93785",
     "ee738f40-0cd9-4369-835f-e3c899f9de77",
+    "eea0acac-bd88-487a-be3e-740e4c0741cf",
     "f06011f7-e5e6-4747-aeea-18b6768e3769",
     "f0852d30-32a0-4c7e-afd3-091d5d0a5d4a",
     "f0fe0a8e-838b-418f-acac-227ea04ceffb",
+    "f22e44e0-830a-45a6-951c-e3fb842e68c3",
     "f29ca83d-cf50-4bc2-bf07-e86e682bd8ce",
     "f4c793c0-8324-4d8a-b5d6-b9d59b45212f",
     "f4d859e5-6882-44c8-8f58-6cca4d65cb11",
@@ -4121,16 +5432,20 @@
    ],
    "emailedIds": [
     "0075c4f0-54b3-4192-9a99-d09b288625cb",
+    "007dba4a-4f9e-4f79-aa77-30037b7f4465",
     "00fc5460-9a19-4898-878a-bbe186d7a30c",
     "025c2a4c-72f0-43fb-b8b0-dbb3bf016e74",
     "02bdae6b-1591-4389-91c9-51cde7b9d021",
     "0477e48a-0046-427a-b2a6-7350323215e6",
+    "056322a3-1cdf-445c-9093-14f6e94bdc49",
+    "056f90a3-c1dc-49e4-9b67-661132bf5e0f",
     "058f6b85-da65-412a-9388-4cf91f36b726",
     "05b1aff6-58e0-4f47-b745-a3216eb6c776",
     "0602cdbc-0b38-426e-b106-7900c7f824a7",
     "0641c1f9-66e0-4c48-b381-752dbcd0e80c",
     "066ff437-5a87-497e-a50a-a75620bc6c83",
     "0693caa8-8b48-4233-a660-9fda211ca26a",
+    "071d1280-2ce3-457c-b3f8-a222e3bafc40",
     "07454d0d-7053-4e7c-881a-5a35e6e6537e",
     "07a74ec2-302d-4a5f-b2b9-852776009d63",
     "08540182-13af-4fa1-b226-458add7999c2",
@@ -4169,6 +5484,7 @@
     "1accbc4c-dfe3-48da-82a7-5d95608829fc",
     "1b09a3ce-0b1b-46e6-bb6c-b49e8bcd9c7f",
     "1c906b6d-505f-4d0a-b6ba-379149bdd7c0",
+    "1ca287ba-3d3e-44ea-9178-5a7d800c5530",
     "1d677139-745c-4074-aabf-3abf5ddb1548",
     "1d71c7d5-60b4-4140-856f-496ad94cb127",
     "1edb9a93-cfc8-4e89-9907-0d3f8f4d37b4",
@@ -4188,6 +5504,7 @@
     "244b19c5-f7af-4c17-b516-be0ffe0b4302",
     "24b830ce-eb40-4aab-be99-a82bdc48fabb",
     "269e4ac9-8882-47ae-bfe0-1e5378d90303",
+    "26cc42a5-c3e5-418e-8b55-b6bb3a85bd0f",
     "2a041ddb-e9c2-404d-b6ca-7c53a070d524",
     "2b91a47c-d005-4611-8517-61e2e4c8ab34",
     "2c327e19-cffd-46c4-bf08-f8daede2b885",
@@ -4196,14 +5513,20 @@
     "2d4202c1-e433-415e-a76b-41f7c8556274",
     "2d6224bf-6574-49d2-88d1-7a268dd616ad",
     "2dd58244-f7b1-4999-81dd-df3485b0deb2",
+    "2e1d4e66-6def-4926-9684-e4f02709e448",
     "2f50afb4-24bc-426b-8744-8c268efd3a20",
     "30763533-b828-4621-8e95-5a4d716fea62",
+    "30897740-f76d-4554-91b1-0f7ddb894d13",
     "309abd47-6c21-486f-877c-347d6cdecacb",
     "310799f1-1e94-44fb-a28c-7a9ab2b4a2b3",
     "3165787c-3108-4426-8727-c730446b7e2a",
     "3181dccd-35f2-409b-a8c6-fb86a792a0c0",
     "3386a0d0-8b33-4e16-876d-10a3db3a6f9f",
+    "34e7712a-3092-465d-a51f-fe2b2d04bf05",
+    "34ed79f1-fcb2-4dfe-8a8d-53d45088dcfe",
     "35283a80-754e-4c2e-8c27-775031a66136",
+    "357003db-f78a-4a8e-8b54-e3e1a6fd0c2c",
+    "3576ff2c-3a81-4ba1-9cac-1480710a221d",
     "35ec4772-8cfa-4e0a-b1e4-7306dbd9d0f6",
     "36c3e0ff-f9a6-42b6-a1a3-50100472b6d9",
     "36f1577d-8abe-468d-9069-f3f1434c7c72",
@@ -4216,29 +5539,37 @@
     "3c5b12e6-8041-4656-baf7-4d81c82514fe",
     "3ca0a486-20fd-47af-afb5-a70da0c4c075",
     "3d153b1c-7c97-4658-b3cf-83cb7164198e",
+    "3df6b8d4-1594-49f0-ad24-6751ba124a37",
     "3e6ab78a-7cfa-4939-aa6b-677656a67dbf",
     "3f48f4cf-39cc-44d9-9db5-f967732a31fb",
     "3f724033-104a-483e-bd61-142afb40849d",
     "3f9d9924-7729-49d6-af83-cf9dfb0dbb21",
     "4095eb2f-4607-4f27-ba61-49093b7083be",
+    "40a11548-4051-4b76-85de-af8e4bc98565",
+    "419d5770-eb83-40dd-b519-b62f20d6b661",
     "4260ba98-0de1-4c15-9d44-26f7c5aa8a73",
     "42bdc8ce-4ee8-4020-b2d3-47076852fda1",
     "42c65f47-0bf8-4f93-b6bb-b90a779e36af",
     "4352c53b-0a08-47e0-b0e6-a36c63566576",
+    "43f6805d-a339-404e-a7d3-1d6f5df807a0",
+    "447698cb-951c-4565-8f8e-fd927d8a3c91",
     "46ace878-4999-40da-82ec-9b92711b013f",
     "46e612ae-ea85-40f3-bb7e-94c58bed907e",
     "47ae9a0f-0a9b-4ef6-b0a6-533011aaac2e",
     "48b6eb98-0374-4f62-96b7-14dffba84bc7",
     "4a31e486-20ba-4491-a016-dfc9b250bf5d",
+    "4baac096-dfa0-4403-a178-32010f0dd0df",
     "4bdfde06-62aa-4566-959b-7d9a3c669c98",
     "4be428d0-15c5-4506-bd5c-bb4dcf88174b",
     "4c3b6664-3b6a-45d9-be22-8a9222496471",
     "4d062860-10a8-497f-b391-20c51d404ac4",
     "4d7a8abc-e188-46d3-9134-ec19fbe4bf7a",
     "4dd93ae2-efa1-40d7-a89e-dddef6078057",
+    "4e973e0f-d110-4603-84a3-cca8a0d499c7",
     "4eb99473-ff52-4569-823a-a1a01e4bd71c",
     "4f2362aa-69c5-4c52-a97a-e44d5be321ec",
     "500cdab0-eb32-4519-ae42-5168be9fad3c",
+    "50e0e75b-110c-454d-9517-427a731cd791",
     "51b89520-48f9-4c87-a76b-6328a9eaa686",
     "51e482ba-3110-4d0d-877d-e8c89656de02",
     "5248f514-8440-412c-942a-e97942ce74b3",
@@ -4247,6 +5578,7 @@
     "54b4231e-64f3-4857-bff2-be7e2f71bc0f",
     "54db07d2-b53a-4c26-af50-c347ea7a3fb7",
     "54df5553-fd7a-4566-80f9-d209cf6b3241",
+    "54ed9346-c9bc-4e7f-9d79-811091021946",
     "552272ec-a66e-43b1-beee-eb5c861ffbfe",
     "55ba8493-3496-4ae5-853a-d29770c65ead",
     "565990b6-9d1b-48e0-b085-0d7678b07dd3",
@@ -4267,14 +5599,18 @@
     "5c7c6949-ecf0-4c7d-b269-cf91719286d0",
     "5ccf2492-de41-40ed-8f55-c9d1d2017f9e",
     "5dbad329-1d60-4c1b-9918-f6f5bf534bb5",
+    "5e487ad7-031b-4ce2-8966-82588cb4560a",
     "5edb8f2f-748f-4c13-bd51-6623348034d1",
     "5f2981c8-862f-42ee-bd75-1371956802f1",
     "6033fd9f-1938-4172-afa7-aebced5f7faf",
+    "60407355-ecd2-4559-9f32-ea352b88aa59",
     "60c9db76-f251-413b-b8fb-9e56d99ecff4",
     "61421552-70d2-41fd-97cf-cdbce426d0ba",
     "6253a1f0-e925-45e5-a08c-70f2783b502c",
+    "626edc3f-b993-436e-a131-758b2b600564",
     "6272e27f-b452-48bf-ab36-6d0f06f38957",
     "63cff57b-dd27-4c54-b067-5ba970a01998",
+    "64abd62d-9be0-43c8-8b93-98c134457447",
     "656f55c6-ec67-48c1-aac4-000d8267040c",
     "6740558d-28c1-4199-aaa5-f81e77a02d44",
     "67c0b59b-abf7-465d-bb25-5aab27257685",
@@ -4284,11 +5620,16 @@
     "69f1623a-5d43-4941-8af7-76a9448b5c22",
     "6a4a389b-4df6-4db2-ad30-f957cdf41281",
     "6b471951-71f8-4092-8241-1efe96ae9fbf",
+    "6c3e9e9d-c7d1-4dbc-84bc-2df832f8cbd4",
     "6d62696e-20d4-4dc7-b500-85039f354032",
     "6ec679ee-2b7e-46c8-b2c7-7639614399c3",
+    "6f311a0f-1218-4584-813a-d158206d7611",
     "704fd4e4-9040-4be2-b85c-f40c6dd7ec6e",
+    "72071b91-5e05-406b-93de-3d4eac5403db",
     "7218d114-6296-4ee9-9b34-53c9565e9cdf",
+    "728a27aa-45f4-4264-9e09-4951cd93ab7e",
     "73a16b73-5fff-4702-862a-d6b31cc7afa2",
+    "73bbed50-d5ab-4a35-9a82-13eb7761dd40",
     "7534d99a-2381-4978-9f30-790cbe0c0a2a",
     "77513538-dcd7-4574-a1a0-ed8927e644bf",
     "7767cf38-be34-4978-902d-f3971013c04b",
@@ -4303,6 +5644,8 @@
     "79eadd88-7a9d-4768-bbe7-81699dcfc9db",
     "7a9636f5-35e6-409b-ac5d-fda97b9f8fa9",
     "7bbc6b99-d345-4cb4-9df6-aa6472f498a3",
+    "7c72d1cb-1e2c-4a60-91cc-54b80e8684fe",
+    "7c73630a-d5fc-4464-8757-ddea10cae84e",
     "7c9bacbe-da05-49f4-a483-c7bcb770abf9",
     "7ca4c98a-3484-4763-9e0b-61af3dfdb614",
     "7d6f8cc3-05ac-41b3-a4fc-5c899f3964c8",
@@ -4327,9 +5670,11 @@
     "888e1f06-2c1c-4d19-8ae3-bfdb1a28729d",
     "8939bc5f-e1cb-492a-90a2-f27d05e23d31",
     "89b54ea1-7fa5-470f-aebe-5384edae473f",
+    "8a026269-b6f4-4a79-b7ee-a0321e8efb1f",
     "8c78d3ab-747d-487b-b59f-d593b821de4a",
     "8c7baff9-f6c1-45fe-a6f2-6d57c9283598",
     "8d3eece0-611f-459e-9d9d-0ce211010392",
+    "8ea5de56-a394-4c6e-bca7-b199309180f6",
     "8f59952e-3e3c-4ca1-b206-de8a958f515a",
     "8f61f170-9261-4040-a7a4-0904cac8c44c",
     "90c0b558-cc86-4d55-9d17-54bcc88365e4",
@@ -4353,6 +5698,7 @@
     "996523ca-7c22-4358-a1a8-894274e46ae5",
     "9c06fda6-7592-4b8c-85c0-4904bebaf102",
     "9c2740ff-14d2-4c2d-898e-1a0098b9127d",
+    "9cc63eb4-1cdd-41f9-b8ff-15c44a51769f",
     "9d3f1918-4a4e-476e-b3f2-4f612ff1c5a9",
     "9e5006c3-6aba-49a3-83a0-d7543aee0d21",
     "9e7e287e-8b33-4e24-b90d-fb5fa4ef4b34",
@@ -4364,20 +5710,27 @@
     "a21081fe-1225-4380-836e-aec10f389e53",
     "a3154af4-ec2e-4e8e-b6c2-dc1ca1c5e761",
     "a3255134-77cd-4ae3-a352-f26b6a98652e",
+    "a42f3aad-1f6b-416d-b458-e3ccdff55460",
     "a45b7bd1-0d7d-461b-b2bd-97442b877b90",
     "a4d13322-eee3-4abf-9b0e-c2a78f383db4",
     "a52e990d-33af-44c2-9ee5-52a040e3e940",
     "a56e1356-e632-409a-82b4-44b7c1ebc8f5",
+    "a591a6e1-40c0-43c1-bd14-0143297d98a6",
+    "a6b9e75b-5744-4780-be4f-13011658c654",
     "a72ff2dc-e248-48b8-a7c2-b7b137b8fd8b",
+    "a7ba8cfc-b3f5-4d19-8ac2-c7dc1d327478",
+    "a82797f1-3fc9-4002-ae4c-f0ab1f03c419",
     "a8909dbf-3e0c-4465-8f27-ab03414f308d",
     "a935cfd7-0849-4961-a711-087b26f3c1e2",
     "aab2a8e8-af0d-4c8e-9060-b8b0f0dff6c0",
     "ac254648-7938-43f0-9423-eff29693b982",
+    "ad54cdff-1e06-4214-898b-fb1bce0661cf",
     "ad78654a-621d-4265-94a0-580f8d977155",
     "ad78d301-c383-4bfc-9787-44a955e1ac62",
     "ad868636-326d-4511-a565-c754ee0be92c",
     "ae4a0a12-3c4e-400a-8eb1-5817ba8e425c",
     "ae83dbb4-d1ed-4581-bab2-06952d844621",
+    "af61d5d6-4794-4237-a5a6-57bd192fe375",
     "b0fff453-4357-4b4d-9f49-657429e39786",
     "b12710a8-d964-45b4-8206-f3ca12b0c671",
     "b2e31f8d-a8b5-4087-91f2-9ff51c5e1f3b",
@@ -4392,6 +5745,7 @@
     "b6f61334-d02d-4b8b-a55b-7e5622a19305",
     "b71068e1-cb39-4027-a9b5-f51cdf91e8fa",
     "b739638c-55d6-495a-a067-183f19bd1868",
+    "b784bd6a-a97d-44fd-8382-2920e9b97950",
     "b8a101d9-cef1-424f-8f0a-55c5dc85994e",
     "b8f70f5c-ce1c-48c7-ac07-c924c2bb1d21",
     "bb313468-e248-4600-9d89-2ac1757418f4",
@@ -4402,6 +5756,8 @@
     "bd7df4e2-5f85-45c0-b47d-f0feb68bb216",
     "beba857f-d153-4ef0-b42a-f2c4e93e8d40",
     "bfdacbb5-bba8-4053-915f-90a7d18fb631",
+    "c02e0a64-d509-4cd0-813f-b7be6dd69a12",
+    "c0ab3324-aff5-4797-91b2-3e3ec41eb75e",
     "c24f0303-d95c-4e4c-80c6-e8e2858d686f",
     "c26107f4-c823-4156-8dd2-26a54233d64f",
     "c26d7348-1b64-4ea3-bf79-cb7e3c990669",
@@ -4420,7 +5776,11 @@
     "cc2fd3a6-250c-48b9-b5c7-0096c64c167b",
     "cc7051f9-77aa-417f-bb99-86bf4030f20a",
     "cca189a5-7ea4-41e3-b5a2-644f2b53efe4",
+    "ccdbc013-7b9c-43d6-a355-637630250dfa",
+    "cd51e9de-de33-4c17-93b1-4495e5d67112",
+    "cd80be71-42d4-491d-b21f-a177e7e23290",
     "ce4c6b9f-872b-4b3a-92d7-32b4fec79961",
+    "ce958209-1361-46f4-b1cd-ef76bf66717a",
     "cf01e182-9509-4ffa-8c06-6e183c4903d4",
     "d01648ef-a5ce-4666-b05a-9dbf515c6d3e",
     "d0b8163b-23b0-4181-9cda-7a95a8dfdfd3",
@@ -4430,6 +5790,7 @@
     "d33fb8c9-4c97-42c3-8bb3-c93719e6d353",
     "d3771218-92f2-4487-8c6d-88a83b9f989b",
     "d37ca34a-87f8-4fe8-b366-b8c1125024c0",
+    "d48466ea-1d56-4545-acf4-da791aac6bc0",
     "d4a52be7-76cd-43e0-97d5-ed08a9820615",
     "d522c4d0-253e-4dc7-b40d-d0ae40fc07a6",
     "d532e784-253d-432e-96e5-26ab331b01c6",
@@ -4438,28 +5799,36 @@
     "d74040b6-d16f-4769-8a2a-dd7dd4beaef0",
     "d78f8f2e-675b-44ca-baa0-81665890d15b",
     "d8740090-a7f7-477c-92a4-83d69b5e36f4",
+    "d90c37db-2d28-42be-9198-5f7d57052142",
     "d9535211-c2ce-4c20-ad15-a84af081870b",
     "d993aec6-82d1-459d-9e11-2e000dabf93c",
     "dad56da3-97d7-4075-9e8a-1862b6903c2c",
     "dad64ab8-2676-4f52-9d3c-7a12dc49d646",
     "dae9f508-0a19-4407-a295-b4c4461ea41b",
+    "db189e22-5d78-4070-b42a-2bd852617bf0",
     "db27cfcc-d346-463e-842e-988da5c59033",
     "dbbfc27f-9fa3-4a21-a34d-a5306de45cfe",
     "dbfe7fa1-b2e7-4704-be0e-7351fb4da2f5",
+    "dc14734b-d6d2-4322-b47b-8cc391175064",
     "dd2a60ed-3216-4881-94fe-9a0b6bd4bd62",
     "dd8ec45d-de8f-4420-a290-a6edf14b62ca",
     "dd9a7cba-8fea-4327-916a-9bb8b2c88547",
     "de1ddb7f-b311-4e95-9e59-132ee3f72193",
+    "e1189b07-e079-45b0-a91b-99c237c60c3d",
+    "e3323339-1f6b-434e-b4df-4016e4267771",
     "e46ad216-ea66-40a5-9cf7-628fca4a2182",
     "e48a796c-e94c-4029-a96f-fa4661d8c2ad",
     "e54989cb-d1bc-4c5f-914d-ed42ce738adb",
+    "e5e8770e-b703-41ab-89b0-55a721a71ffc",
     "e6904e76-2294-42e6-8dc9-901c78f5dbeb",
     "e6d2c48e-b9d0-40d5-baed-01602105f49c",
+    "e73131a1-e761-4b9b-935a-5fe1de441571",
     "e764a14c-ebfc-4e15-bfa9-5db181ea4001",
     "e84b8cf6-b483-4992-a437-c1c1f6cfa9f8",
     "e86865cf-ba01-4cef-8ac4-bb5c889c83ca",
     "e8d0a142-9c29-4eac-b5d1-335ade482252",
     "e9be53b0-01be-4e6d-b7a7-2a1ff3f74983",
+    "ea0a7c24-187d-42b8-9c88-dc515a765375",
     "ea210c65-dab1-46ab-819a-5e0fff34d0d7",
     "ea853749-ae63-4cf0-84e2-0d2c6a24c548",
     "eb0ed32f-fe68-4958-91de-dd2c31e4a675",
@@ -4470,9 +5839,11 @@
     "ed67029e-e420-4a26-beba-bfacb2ed85f8",
     "ed6cdab0-87c4-4bbc-b0a5-04482af93785",
     "ee738f40-0cd9-4369-835f-e3c899f9de77",
+    "eea0acac-bd88-487a-be3e-740e4c0741cf",
     "f06011f7-e5e6-4747-aeea-18b6768e3769",
     "f0852d30-32a0-4c7e-afd3-091d5d0a5d4a",
     "f0fe0a8e-838b-418f-acac-227ea04ceffb",
+    "f22e44e0-830a-45a6-951c-e3fb842e68c3",
     "f29ca83d-cf50-4bc2-bf07-e86e682bd8ce",
     "f4c793c0-8324-4d8a-b5d6-b9d59b45212f",
     "f4d859e5-6882-44c8-8f58-6cca4d65cb11",
@@ -4494,7 +5865,7 @@
     "fdc3e3d8-e71f-4e03-a8ca-c5a420e686b6",
     "fe687dc4-89de-4b83-a5c5-e59d1581a68d"
    ],
-   "lastEmailAt": "2026-12-19T19:18:12+06:00"
+   "lastEmailAt": "2026-12-20T00:28:31+06:00"
   },
   "dune": {
    "pushedIds": [
@@ -4503,6 +5874,8 @@
     "040dc0d4-cac0-4f51-beda-3306aee602b3",
     "0925ac25-e1bb-452e-ac01-8bd90d660b4a",
     "0bc58212-700f-4ea1-8b04-0ba4dc278c0a",
+    "0be314ca-6004-4a62-8520-4dd6968e9341",
+    "0c2c05a5-6ce2-4a3d-9614-caa8a721e1de",
     "0e39b3e5-26d2-42a2-bec8-d59cb7741b16",
     "0e861289-bf1d-431c-bfa3-4509f91e740c",
     "0f28d459-93d2-42d8-8207-8773c86d6790",
@@ -4518,6 +5891,7 @@
     "1bc214fc-0a02-4db8-a47f-483f95096fab",
     "1c415b22-6e68-41af-8ffd-4928499f0cdf",
     "1dc70b41-e099-45fc-9186-aca521fbf4cb",
+    "23003dfa-557c-4c21-8dca-07fa9cd6aa10",
     "241b38d6-2045-471e-bc69-0a453a26f148",
     "258075ab-8f62-4bfe-a105-0926d79b0a97",
     "25a7e586-96b6-4b43-855a-ea33e84875df",
@@ -4533,6 +5907,7 @@
     "2f5b9f4b-588c-45c9-a3b0-0e5bbe3ea238",
     "2ff74b4d-1fbf-4522-a245-bf3511558e42",
     "308f7a74-d1f3-4080-a59a-15125860d78f",
+    "31b40c10-8da9-4fe0-999a-2033db7f12c6",
     "31d232ad-953e-48ba-aaed-72282975cd23",
     "32b123a4-6a2e-46bb-9650-c0a99be7f94c",
     "368516e6-5d2a-44c8-b18d-a62656903039",
@@ -4545,13 +5920,16 @@
     "48f70feb-a041-4235-a8f9-8c9e28cb198e",
     "49d09859-ddaa-4eaa-87ea-1ea55c40d1cd",
     "4d0acb32-59df-4718-a774-44d88f1d12ba",
+    "4ff3d9ec-975b-4e08-b1cb-9f0cd5a13b57",
     "52f3a91c-e15e-43a6-af04-975492bb4754",
     "537cbef2-309f-4d88-b0db-de262088bb94",
+    "5488ca4f-c14f-4b57-a51c-685c160bea5e",
     "54d5949f-9b14-44a8-bea1-ad9506bd8f9f",
     "5b27a239-cabd-4934-bf30-cd5c74f21d69",
     "5ba7f32c-73e9-4a0a-aba8-ec7ff3314fe5",
     "5bc4989a-d9a9-4844-adf8-1a68eadea035",
     "5d437216-0e7e-401c-8976-fe2b35478867",
+    "5f59ec52-e455-452d-b78b-740db37162f3",
     "60f6cbd2-c302-4edb-9f7a-5fea55d0b8fc",
     "616c3b00-4f80-4af5-b881-3bb238d4ce30",
     "61ae2b3d-48bf-4039-b667-3bbf44ba89d1",
@@ -4566,13 +5944,17 @@
     "6b2cbbee-78c1-45fa-bc41-0e6b9b79295e",
     "6ca035a5-089b-491e-a6d3-9fcf412c5305",
     "6e67a1ec-6a3a-4f12-b7dc-b620a8a419a1",
+    "70326cca-e85c-4a61-aa35-ea98b608e6d4",
     "78920067-b681-4ef2-b1fc-c459b900d88d",
     "794fb8ca-435a-4ebd-bc28-ddc9e668f372",
     "7a1e0f57-6e46-4771-ada4-7944129deea3",
     "7f676194-d67e-4d8e-9a7e-a374ffc4bda2",
+    "815b992e-2317-4929-ad28-01fb16b12ae2",
+    "82d6b79b-78b7-4386-8eec-647997ea867e",
     "83ea2b2e-c569-4474-ba2a-cf46d24cc284",
     "845b1ae2-2da4-477d-bb39-1a97ccddbb82",
     "85ec4c1d-a19c-4d47-b01c-a36353090335",
+    "861bf497-ce82-4e33-8531-3095cd2e7337",
     "87be25e4-f899-4b26-be16-07d8571eb877",
     "889cf571-5f4f-489a-b793-0f1f1dc7947e",
     "8925a678-d225-423c-af70-98bed2c34332",
@@ -4590,12 +5972,15 @@
     "9e988306-7f98-47e9-9b79-df1bcc7eadfd",
     "9ed3b4e7-65a3-4155-8a9d-5cd5ac0d4f8b",
     "a04a5d02-6b70-44ca-9a63-64a503936e98",
+    "a1c55148-536a-425e-afb6-71d9aa6bf6d7",
     "a1e8f407-c863-44c9-a647-c683f2148c3f",
     "a2f1349b-de73-4ab0-8b7a-027c6b3041c2",
+    "a43f04a9-1c1e-491d-a4d4-ab31b1e01efb",
     "a56e0057-bcdc-4a4c-9d0c-77ba6ab02a30",
     "a6955144-5b2a-47db-a97d-d94e8248f28e",
     "a86fd5d7-878a-4af0-b26e-bf12516ee575",
     "aa6680bf-134c-486f-ad72-4d5d7539cbc4",
+    "ac7558f9-7f24-498b-8612-bc9d33bd75a9",
     "b25ec6a6-5ab9-43cf-9c42-6387dc87064e",
     "b326f895-30c5-4eee-8464-c786e5957a32",
     "b356dfe1-05f1-4456-8339-82975dd7b76e",
@@ -4630,6 +6015,7 @@
     "d820ac4a-9d39-4f78-b86f-4b396029a801",
     "d8796f66-2483-4099-938d-4d497ae9a0c0",
     "d8b2bd34-94c2-4de5-b266-53608d3a6cf1",
+    "da1f0340-3435-40c0-88b4-0536873cdcf5",
     "de8dd711-0376-4cfe-8663-68b4c98ad066",
     "e0b6e479-290c-4482-88ca-83fa47789baf",
     "e111a96c-4fdd-43e1-b885-14cf9c3beb90",
@@ -4638,8 +6024,10 @@
     "e3191528-cca9-464a-8c5a-eab79785c0c4",
     "e3bca528-0b42-45fb-93f9-2131ede8cb78",
     "e630d6fc-d5a5-41b8-bf3e-8414336c0e8e",
+    "e82cd9db-32e6-4c89-a9c5-88164b00368d",
     "e8994481-28af-40f8-89f3-06a32ace0055",
     "ec5a11b3-9d87-44bb-934e-01f0f8945053",
+    "eca7f739-957d-45b9-8ba3-8e1cbd5879cd",
     "ed537424-9389-4438-abea-f91efce27fd5",
     "ed8a7c3d-8c3d-44bb-bde5-1073c3230491",
     "ee129b68-bb27-4b23-84f8-e3fe816c3bed",
@@ -4655,6 +6043,8 @@
     "040dc0d4-cac0-4f51-beda-3306aee602b3",
     "0925ac25-e1bb-452e-ac01-8bd90d660b4a",
     "0bc58212-700f-4ea1-8b04-0ba4dc278c0a",
+    "0be314ca-6004-4a62-8520-4dd6968e9341",
+    "0c2c05a5-6ce2-4a3d-9614-caa8a721e1de",
     "0e39b3e5-26d2-42a2-bec8-d59cb7741b16",
     "0e861289-bf1d-431c-bfa3-4509f91e740c",
     "0f28d459-93d2-42d8-8207-8773c86d6790",
@@ -4670,6 +6060,7 @@
     "1bc214fc-0a02-4db8-a47f-483f95096fab",
     "1c415b22-6e68-41af-8ffd-4928499f0cdf",
     "1dc70b41-e099-45fc-9186-aca521fbf4cb",
+    "23003dfa-557c-4c21-8dca-07fa9cd6aa10",
     "241b38d6-2045-471e-bc69-0a453a26f148",
     "258075ab-8f62-4bfe-a105-0926d79b0a97",
     "25a7e586-96b6-4b43-855a-ea33e84875df",
@@ -4685,6 +6076,7 @@
     "2f5b9f4b-588c-45c9-a3b0-0e5bbe3ea238",
     "2ff74b4d-1fbf-4522-a245-bf3511558e42",
     "308f7a74-d1f3-4080-a59a-15125860d78f",
+    "31b40c10-8da9-4fe0-999a-2033db7f12c6",
     "31d232ad-953e-48ba-aaed-72282975cd23",
     "32b123a4-6a2e-46bb-9650-c0a99be7f94c",
     "368516e6-5d2a-44c8-b18d-a62656903039",
@@ -4697,13 +6089,16 @@
     "48f70feb-a041-4235-a8f9-8c9e28cb198e",
     "49d09859-ddaa-4eaa-87ea-1ea55c40d1cd",
     "4d0acb32-59df-4718-a774-44d88f1d12ba",
+    "4ff3d9ec-975b-4e08-b1cb-9f0cd5a13b57",
     "52f3a91c-e15e-43a6-af04-975492bb4754",
     "537cbef2-309f-4d88-b0db-de262088bb94",
+    "5488ca4f-c14f-4b57-a51c-685c160bea5e",
     "54d5949f-9b14-44a8-bea1-ad9506bd8f9f",
     "5b27a239-cabd-4934-bf30-cd5c74f21d69",
     "5ba7f32c-73e9-4a0a-aba8-ec7ff3314fe5",
     "5bc4989a-d9a9-4844-adf8-1a68eadea035",
     "5d437216-0e7e-401c-8976-fe2b35478867",
+    "5f59ec52-e455-452d-b78b-740db37162f3",
     "60f6cbd2-c302-4edb-9f7a-5fea55d0b8fc",
     "616c3b00-4f80-4af5-b881-3bb238d4ce30",
     "61ae2b3d-48bf-4039-b667-3bbf44ba89d1",
@@ -4718,13 +6113,17 @@
     "6b2cbbee-78c1-45fa-bc41-0e6b9b79295e",
     "6ca035a5-089b-491e-a6d3-9fcf412c5305",
     "6e67a1ec-6a3a-4f12-b7dc-b620a8a419a1",
+    "70326cca-e85c-4a61-aa35-ea98b608e6d4",
     "78920067-b681-4ef2-b1fc-c459b900d88d",
     "794fb8ca-435a-4ebd-bc28-ddc9e668f372",
     "7a1e0f57-6e46-4771-ada4-7944129deea3",
     "7f676194-d67e-4d8e-9a7e-a374ffc4bda2",
+    "815b992e-2317-4929-ad28-01fb16b12ae2",
+    "82d6b79b-78b7-4386-8eec-647997ea867e",
     "83ea2b2e-c569-4474-ba2a-cf46d24cc284",
     "845b1ae2-2da4-477d-bb39-1a97ccddbb82",
     "85ec4c1d-a19c-4d47-b01c-a36353090335",
+    "861bf497-ce82-4e33-8531-3095cd2e7337",
     "87be25e4-f899-4b26-be16-07d8571eb877",
     "889cf571-5f4f-489a-b793-0f1f1dc7947e",
     "8925a678-d225-423c-af70-98bed2c34332",
@@ -4742,12 +6141,15 @@
     "9e988306-7f98-47e9-9b79-df1bcc7eadfd",
     "9ed3b4e7-65a3-4155-8a9d-5cd5ac0d4f8b",
     "a04a5d02-6b70-44ca-9a63-64a503936e98",
+    "a1c55148-536a-425e-afb6-71d9aa6bf6d7",
     "a1e8f407-c863-44c9-a647-c683f2148c3f",
     "a2f1349b-de73-4ab0-8b7a-027c6b3041c2",
+    "a43f04a9-1c1e-491d-a4d4-ab31b1e01efb",
     "a56e0057-bcdc-4a4c-9d0c-77ba6ab02a30",
     "a6955144-5b2a-47db-a97d-d94e8248f28e",
     "a86fd5d7-878a-4af0-b26e-bf12516ee575",
     "aa6680bf-134c-486f-ad72-4d5d7539cbc4",
+    "ac7558f9-7f24-498b-8612-bc9d33bd75a9",
     "b25ec6a6-5ab9-43cf-9c42-6387dc87064e",
     "b326f895-30c5-4eee-8464-c786e5957a32",
     "b356dfe1-05f1-4456-8339-82975dd7b76e",
@@ -4782,6 +6184,7 @@
     "d820ac4a-9d39-4f78-b86f-4b396029a801",
     "d8796f66-2483-4099-938d-4d497ae9a0c0",
     "d8b2bd34-94c2-4de5-b266-53608d3a6cf1",
+    "da1f0340-3435-40c0-88b4-0536873cdcf5",
     "de8dd711-0376-4cfe-8663-68b4c98ad066",
     "e0b6e479-290c-4482-88ca-83fa47789baf",
     "e111a96c-4fdd-43e1-b885-14cf9c3beb90",
@@ -4790,8 +6193,10 @@
     "e3191528-cca9-464a-8c5a-eab79785c0c4",
     "e3bca528-0b42-45fb-93f9-2131ede8cb78",
     "e630d6fc-d5a5-41b8-bf3e-8414336c0e8e",
+    "e82cd9db-32e6-4c89-a9c5-88164b00368d",
     "e8994481-28af-40f8-89f3-06a32ace0055",
     "ec5a11b3-9d87-44bb-934e-01f0f8945053",
+    "eca7f739-957d-45b9-8ba3-8e1cbd5879cd",
     "ed537424-9389-4438-abea-f91efce27fd5",
     "ed8a7c3d-8c3d-44bb-bde5-1073c3230491",
     "ee129b68-bb27-4b23-84f8-e3fe816c3bed",
@@ -4801,7 +6206,7 @@
     "f6c57a51-0f68-474c-bba8-dddf8cf983bc",
     "fcbf7208-29c1-402e-8899-acbe1ddcf967"
    ],
-   "lastEmailAt": "2026-12-19T13:57:05+06:00"
+   "lastEmailAt": "2026-12-20T00:28:31+06:00"
   }
  }
 }
