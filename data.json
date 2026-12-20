@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:32:52+06:00",
+ "updated": "2026-12-20T11:10:34+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -17,233 +17,6 @@
    "publicTopic": "doomsday-dhaka-q4tv5",
    "emailTag": "doomsday",
    "shows": [
-    {
-     "id": "17204cef-62c6-43a3-9a88-f400d77c39d0",
-     "branch": "Centrepoint, Uttara",
-     "branchSlug": "centrepoint-uttara",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:40",
-     "format": "3D",
-     "status": "Selling",
-     "available": 2,
-     "total": 332,
-     "prices": [
-      550,
-      650
-     ],
-     "url": "https://starcineplex.com/shows/17204cef-62c6-43a3-9a88-f400d77c39d0/seats"
-    },
-    {
-     "id": "e86865cf-ba01-4cef-8ac4-bb5c889c83ca",
-     "branch": "Shimanto Shambhar, Dhanmondi 2",
-     "branchSlug": "shimanto-shambhar",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:40",
-     "format": "2D",
-     "status": "Selling",
-     "available": 9,
-     "total": 263,
-     "prices": [
-      400,
-      450
-     ],
-     "url": "https://starcineplex.com/shows/e86865cf-ba01-4cef-8ac4-bb5c889c83ca/seats"
-    },
-    {
-     "id": "cae19199-5755-4e84-a9c0-6b0e715da6bb",
-     "branch": "Shimanto Tower, Narayanganj",
-     "branchSlug": "shimanto-tower-narayanganj",
-     "city": "Narayanganj",
-     "date": "2026-12-20",
-     "time": "10:40",
-     "format": "3D",
-     "status": "Selling",
-     "available": 10,
-     "total": 177,
-     "prices": [
-      300
-     ],
-     "url": "https://starcineplex.com/shows/cae19199-5755-4e84-a9c0-6b0e715da6bb/seats"
-    },
-    {
-     "id": "8002cf9d-88a6-4cfc-a270-953b726d6015",
-     "branch": "Bali Arcade, Chattogram",
-     "branchSlug": "bali-arcade",
-     "city": "Chittagong",
-     "date": "2026-12-20",
-     "time": "10:50",
-     "format": "3D",
-     "status": "Selling",
-     "available": 4,
-     "total": 196,
-     "prices": [
-      400
-     ],
-     "url": "https://starcineplex.com/shows/8002cf9d-88a6-4cfc-a270-953b726d6015/seats"
-    },
-    {
-     "id": "565990b6-9d1b-48e0-b085-0d7678b07dd3",
-     "branch": "Bangladesh Military Museum, Bijoy Shoroni",
-     "branchSlug": "bangladesh-military-museum",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:50",
-     "format": "2D",
-     "status": "Selling",
-     "available": 0,
-     "total": 183,
-     "prices": [
-      350
-     ],
-     "url": "https://starcineplex.com/shows/565990b6-9d1b-48e0-b085-0d7678b07dd3/seats"
-    },
-    {
-     "id": "8f61f170-9261-4040-a7a4-0904cac8c44c",
-     "branch": "Centrepoint, Uttara",
-     "branchSlug": "centrepoint-uttara",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:50",
-     "format": "3D",
-     "status": "Selling",
-     "available": 0,
-     "total": 175,
-     "prices": [
-      550
-     ],
-     "url": "https://starcineplex.com/shows/8f61f170-9261-4040-a7a4-0904cac8c44c/seats"
-    },
-    {
-     "id": "6253a1f0-e925-45e5-a08c-70f2783b502c",
-     "branch": "Finlay Square, Chattogram",
-     "branchSlug": "finlay-square-chattogram",
-     "city": "Chittagong",
-     "date": "2026-12-20",
-     "time": "10:50",
-     "format": "3D",
-     "status": "Selling",
-     "available": 1,
-     "total": 18,
-     "prices": [
-      1000
-     ],
-     "url": "https://starcineplex.com/shows/6253a1f0-e925-45e5-a08c-70f2783b502c/seats"
-    },
-    {
-     "id": "7e27fbd5-a76c-4e83-ac6c-b5e9d7c5f4b0",
-     "branch": "Shimanto Shambhar, Dhanmondi 2",
-     "branchSlug": "shimanto-shambhar",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:50",
-     "format": "3D",
-     "status": "Selling",
-     "available": 30,
-     "total": 253,
-     "prices": [
-      500
-     ],
-     "url": "https://starcineplex.com/shows/7e27fbd5-a76c-4e83-ac6c-b5e9d7c5f4b0/seats"
-    },
-    {
-     "id": "585e78c5-6fdf-4e8d-a104-dc1156187b7e",
-     "branch": "SKS Tower, Mohakhali",
-     "branchSlug": "sks-tower",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:55",
-     "format": "3D",
-     "status": "Selling",
-     "available": 8,
-     "total": 38,
-     "prices": [
-      1200
-     ],
-     "url": "https://starcineplex.com/shows/585e78c5-6fdf-4e8d-a104-dc1156187b7e/seats"
-    },
-    {
-     "id": "4352c53b-0a08-47e0-b0e6-a36c63566576",
-     "branch": "Finlay Square, Chattogram",
-     "branchSlug": "finlay-square-chattogram",
-     "city": "Chittagong",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "2D",
-     "status": "Selling",
-     "available": 12,
-     "total": 72,
-     "prices": [
-      350
-     ],
-     "url": "https://starcineplex.com/shows/4352c53b-0a08-47e0-b0e6-a36c63566576/seats"
-    },
-    {
-     "id": "bfdacbb5-bba8-4053-915f-90a7d18fb631",
-     "branch": "SKS Tower, Mohakhali",
-     "branchSlug": "sks-tower",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "3D",
-     "status": "Selling",
-     "available": 4,
-     "total": 264,
-     "prices": [
-      500,
-      600
-     ],
-     "url": "https://starcineplex.com/shows/bfdacbb5-bba8-4053-915f-90a7d18fb631/seats"
-    },
-    {
-     "id": "2060f5ca-0dd0-44bf-90bd-0518d572ebec",
-     "branch": "Sony Square, Mirpur",
-     "branchSlug": "sony-square",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "3D",
-     "status": "Selling",
-     "available": 55,
-     "total": 136,
-     "prices": [
-      450
-     ],
-     "url": "https://starcineplex.com/shows/2060f5ca-0dd0-44bf-90bd-0518d572ebec/seats"
-    },
-    {
-     "id": "90c0b558-cc86-4d55-9d17-54bcc88365e4",
-     "branch": "Bali Arcade, Chattogram",
-     "branchSlug": "bali-arcade",
-     "city": "Chittagong",
-     "date": "2026-12-20",
-     "time": "11:10",
-     "format": "2D",
-     "status": "Selling",
-     "available": 1,
-     "total": 125,
-     "prices": [
-      400
-     ],
-     "url": "https://starcineplex.com/shows/90c0b558-cc86-4d55-9d17-54bcc88365e4/seats"
-    },
-    {
-     "id": "309abd47-6c21-486f-877c-347d6cdecacb",
-     "branch": "Bashundhara City Shopping Mall, Panthapath",
-     "branchSlug": "bashundhara-city",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "11:10",
-     "format": "3D",
-     "status": "Selling",
-     "available": 2,
-     "total": 231,
-     "prices": [
-      600
-     ],
-     "url": "https://starcineplex.com/shows/309abd47-6c21-486f-877c-347d6cdecacb/seats"
-    },
     {
      "id": "83d3d8eb-6c90-400b-9c8d-641280d5cd66",
      "branch": "Bashundhara City Shopping Mall, Panthapath",
@@ -335,7 +108,7 @@
      "time": "13:45",
      "format": "3D",
      "status": "Selling",
-     "available": 3,
+     "available": 1,
      "total": 18,
      "prices": [
       1000
@@ -399,7 +172,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 6,
+     "available": 4,
      "total": 72,
      "prices": [
       350
@@ -432,7 +205,7 @@
      "time": "14:00",
      "format": "2D",
      "status": "Selling",
-     "available": 20,
+     "available": 19,
      "total": 75,
      "prices": [
       300
@@ -448,7 +221,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 7,
+     "available": 5,
      "total": 136,
      "prices": [
       450
@@ -480,7 +253,7 @@
      "time": "14:05",
      "format": "3D",
      "status": "Selling",
-     "available": 3,
+     "available": 2,
      "total": 231,
      "prices": [
       600
@@ -529,7 +302,7 @@
      "time": "16:40",
      "format": "2D",
      "status": "Selling",
-     "available": 1,
+     "available": 0,
      "total": 263,
      "prices": [
       550,
@@ -594,7 +367,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 125,
+     "available": 114,
      "total": 264,
      "prices": [
       600,
@@ -643,7 +416,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 3,
+     "available": 1,
      "total": 113,
      "prices": [
       900
@@ -933,7 +706,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 72,
+     "available": 60,
      "total": 332,
      "prices": [
       550,
@@ -967,7 +740,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 1,
+     "available": 2,
      "total": 196,
      "prices": [
       400
@@ -1031,7 +804,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 89,
+     "available": 86,
      "total": 177,
      "prices": [
       300
@@ -1047,7 +820,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 136,
+     "available": 135,
      "total": 225,
      "prices": [
       450
@@ -1387,7 +1160,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 40,
+     "available": 37,
      "total": 221,
      "prices": [
       400,
@@ -1436,7 +1209,7 @@
      "time": "15:45",
      "format": "3D",
      "status": "Selling",
-     "available": 65,
+     "available": 59,
      "total": 248,
      "prices": [
       600,
@@ -1518,7 +1291,7 @@
      "time": "16:45",
      "format": "3D",
      "status": "Selling",
-     "available": 27,
+     "available": 28,
      "total": 175,
      "prices": [
       700
@@ -1550,7 +1323,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 22,
+     "available": 20,
      "total": 196,
      "prices": [
       550
@@ -1777,7 +1550,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 59,
+     "available": 57,
      "total": 264,
      "prices": [
       600,
@@ -1892,7 +1665,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 90,
+     "available": 88,
      "total": 177,
      "prices": [
       300
@@ -1908,7 +1681,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 213,
+     "available": 209,
      "total": 408,
      "prices": [
       450
@@ -2020,7 +1793,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 99,
+     "available": 96,
      "total": 225,
      "prices": [
       450
@@ -2100,7 +1873,7 @@
      "time": "11:00",
      "format": "3D",
      "status": "Selling",
-     "available": 61,
+     "available": 56,
      "total": 264,
      "prices": [
       500,
@@ -2133,7 +1906,7 @@
      "time": "11:10",
      "format": "3D",
      "status": "Selling",
-     "available": 33,
+     "available": 29,
      "total": 231,
      "prices": [
       600
@@ -2149,7 +1922,7 @@
      "time": "11:30",
      "format": "2D",
      "status": "Selling",
-     "available": 45,
+     "available": 43,
      "total": 248,
      "prices": [
       400,
@@ -2199,7 +1972,7 @@
      "time": "13:40",
      "format": "3D",
      "status": "Selling",
-     "available": 76,
+     "available": 74,
      "total": 177,
      "prices": [
       300
@@ -2328,7 +2101,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 14,
+     "available": 12,
      "total": 113,
      "prices": [
       650
@@ -2360,7 +2133,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 105,
+     "available": 103,
      "total": 264,
      "prices": [
       500,
@@ -2475,7 +2248,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 85,
+     "available": 82,
      "total": 177,
      "prices": [
       450
@@ -2507,7 +2280,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 55,
+     "available": 49,
      "total": 183,
      "prices": [
       500
@@ -2572,7 +2345,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 40,
+     "available": 39,
      "total": 253,
      "prices": [
       700
@@ -2701,7 +2474,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 70,
+     "available": 66,
      "total": 183,
      "prices": [
       500
@@ -2733,7 +2506,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 95,
+     "available": 90,
      "total": 264,
      "prices": [
       600,
@@ -2847,7 +2620,7 @@
      "time": "20:00",
      "format": "2D",
      "status": "Selling",
-     "available": 35,
+     "available": 34,
      "total": 72,
      "prices": [
       450
@@ -2879,7 +2652,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 201,
+     "available": 187,
      "total": 332,
      "prices": [
       550,
@@ -2896,7 +2669,7 @@
      "time": "10:40",
      "format": "2D",
      "status": "Selling",
-     "available": 140,
+     "available": 136,
      "total": 263,
      "prices": [
       400,
@@ -2929,7 +2702,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 291,
+     "available": 290,
      "total": 408,
      "prices": [
       450
@@ -2945,7 +2718,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 130,
+     "available": 120,
      "total": 196,
      "prices": [
       400
@@ -2961,7 +2734,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 139,
+     "available": 137,
      "total": 183,
      "prices": [
       350
@@ -2977,7 +2750,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 137,
+     "available": 129,
      "total": 175,
      "prices": [
       550
@@ -2993,7 +2766,7 @@
      "time": "10:50",
      "format": "3D",
      "status": "Selling",
-     "available": 134,
+     "available": 130,
      "total": 253,
      "prices": [
       500
@@ -3009,7 +2782,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 139,
+     "available": 136,
      "total": 177,
      "prices": [
       300
@@ -3025,7 +2798,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 180,
+     "available": 168,
      "total": 225,
      "prices": [
       450
@@ -3057,7 +2830,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 59,
+     "available": 53,
      "total": 85,
      "prices": [
       400
@@ -3106,7 +2879,7 @@
      "time": "11:10",
      "format": "2D",
      "status": "Selling",
-     "available": 76,
+     "available": 85,
      "total": 125,
      "prices": [
       400
@@ -3122,7 +2895,7 @@
      "time": "12:00",
      "format": "2D",
      "status": "Selling",
-     "available": 13,
+     "available": 8,
      "total": 48,
      "prices": [
       1400
@@ -3138,7 +2911,7 @@
      "time": "13:40",
      "format": "2D",
      "status": "Selling",
-     "available": 108,
+     "available": 93,
      "total": 263,
      "prices": [
       400,
@@ -3155,7 +2928,7 @@
      "time": "13:40",
      "format": "3D",
      "status": "Selling",
-     "available": 142,
+     "available": 133,
      "total": 177,
      "prices": [
       300
@@ -3171,7 +2944,7 @@
      "time": "13:45",
      "format": "2D",
      "status": "Selling",
-     "available": 117,
+     "available": 115,
      "total": 183,
      "prices": [
       350
@@ -3187,7 +2960,7 @@
      "time": "13:45",
      "format": "3D",
      "status": "Selling",
-     "available": 123,
+     "available": 124,
      "total": 332,
      "prices": [
       550,
@@ -3220,7 +2993,7 @@
      "time": "13:45",
      "format": "2D",
      "status": "Selling",
-     "available": 118,
+     "available": 116,
      "total": 264,
      "prices": [
       400,
@@ -3253,7 +3026,7 @@
      "time": "13:50",
      "format": "3D",
      "status": "Selling",
-     "available": 100,
+     "available": 96,
      "total": 196,
      "prices": [
       400
@@ -3301,7 +3074,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 36,
+     "available": 33,
      "total": 113,
      "prices": [
       650
@@ -3349,7 +3122,7 @@
      "time": "14:05",
      "format": "2D",
      "status": "Selling",
-     "available": 58,
+     "available": 52,
      "total": 125,
      "prices": [
       400
@@ -3365,7 +3138,7 @@
      "time": "14:05",
      "format": "3D",
      "status": "Selling",
-     "available": 72,
+     "available": 55,
      "total": 231,
      "prices": [
       600
@@ -3381,7 +3154,7 @@
      "time": "15:00",
      "format": "2D",
      "status": "Selling",
-     "available": 102,
+     "available": 100,
      "total": 248,
      "prices": [
       600,
@@ -3398,7 +3171,7 @@
      "time": "16:00",
      "format": "2D",
      "status": "Selling",
-     "available": 20,
+     "available": 13,
      "total": 48,
      "prices": [
       1800
@@ -3431,7 +3204,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 131,
+     "available": 127,
      "total": 177,
      "prices": [
       450
@@ -3463,7 +3236,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 154,
+     "available": 152,
      "total": 183,
      "prices": [
       500
@@ -3479,7 +3252,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 60,
+     "available": 56,
      "total": 113,
      "prices": [
       900
@@ -3495,7 +3268,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 127,
+     "available": 115,
      "total": 332,
      "prices": [
       700,
@@ -3528,7 +3301,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 117,
+     "available": 111,
      "total": 253,
      "prices": [
       700
@@ -3576,7 +3349,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 64,
+     "available": 62,
      "total": 125,
      "prices": [
       550
@@ -3625,7 +3398,7 @@
      "time": "18:45",
      "format": "2D",
      "status": "Selling",
-     "available": 113,
+     "available": 92,
      "total": 248,
      "prices": [
       600,
@@ -3642,7 +3415,7 @@
      "time": "19:15",
      "format": "2D",
      "status": "Selling",
-     "available": 17,
+     "available": 9,
      "total": 48,
      "prices": [
       1800
@@ -3658,7 +3431,7 @@
      "time": "19:40",
      "format": "3D",
      "status": "Selling",
-     "available": 131,
+     "available": 117,
      "total": 177,
      "prices": [
       450
@@ -3674,7 +3447,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 136,
+     "available": 134,
      "total": 183,
      "prices": [
       500
@@ -3690,7 +3463,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 50,
+     "available": 48,
      "total": 113,
      "prices": [
       900
@@ -3706,7 +3479,7 @@
      "time": "19:50",
      "format": "3D",
      "status": "Selling",
-     "available": 65,
+     "available": 66,
      "total": 196,
      "prices": [
       550
@@ -3770,7 +3543,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 107,
+     "available": 109,
      "total": 231,
      "prices": [
       800
@@ -3786,7 +3559,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 126,
+     "available": 122,
      "total": 332,
      "prices": [
       700,
@@ -3819,7 +3592,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 139,
+     "available": 137,
      "total": 264,
      "prices": [
       700,
@@ -3836,7 +3609,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 281,
+     "available": 279,
      "total": 408,
      "prices": [
       600
@@ -3859,72 +3632,6 @@
    "emailTag": "dune",
    "shows": [
     {
-     "id": "845b1ae2-2da4-477d-bb39-1a97ccddbb82",
-     "branch": "SKS Tower, Mohakhali",
-     "branchSlug": "sks-tower",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "10:45",
-     "format": "2D",
-     "status": "Selling",
-     "available": 161,
-     "total": 264,
-     "prices": [
-      400,
-      500
-     ],
-     "url": "https://starcineplex.com/shows/845b1ae2-2da4-477d-bb39-1a97ccddbb82/seats"
-    },
-    {
-     "id": "1bc214fc-0a02-4db8-a47f-483f95096fab",
-     "branch": "Centrepoint, Uttara",
-     "branchSlug": "centrepoint-uttara",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "2D",
-     "status": "Selling",
-     "available": 49,
-     "total": 83,
-     "prices": [
-      900
-     ],
-     "url": "https://starcineplex.com/shows/1bc214fc-0a02-4db8-a47f-483f95096fab/seats"
-    },
-    {
-     "id": "f43b235f-f351-4041-ac7e-6197f8bf6c2e",
-     "branch": "Shimanto Shambhar, Dhanmondi 2",
-     "branchSlug": "shimanto-shambhar",
-     "city": "Dhaka",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "2D",
-     "status": "Selling",
-     "available": 97,
-     "total": 221,
-     "prices": [
-      400,
-      450
-     ],
-     "url": "https://starcineplex.com/shows/f43b235f-f351-4041-ac7e-6197f8bf6c2e/seats"
-    },
-    {
-     "id": "9918c55a-5b82-4df8-a298-0292642d2499",
-     "branch": "Shimanto Tower, Narayanganj",
-     "branchSlug": "shimanto-tower-narayanganj",
-     "city": "Narayanganj",
-     "date": "2026-12-20",
-     "time": "11:00",
-     "format": "2D",
-     "status": "Selling",
-     "available": 38,
-     "total": 75,
-     "prices": [
-      300
-     ],
-     "url": "https://starcineplex.com/shows/9918c55a-5b82-4df8-a298-0292642d2499/seats"
-    },
-    {
      "id": "e630d6fc-d5a5-41b8-bf3e-8414336c0e8e",
      "branch": "Bashundhara City Shopping Mall, Panthapath",
      "branchSlug": "bashundhara-city",
@@ -3933,7 +3640,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 57,
+     "available": 54,
      "total": 248,
      "prices": [
       400,
@@ -3966,7 +3673,7 @@
      "time": "13:55",
      "format": "2D",
      "status": "Selling",
-     "available": 14,
+     "available": 12,
      "total": 85,
      "prices": [
       400
@@ -3998,7 +3705,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 120,
+     "available": 115,
      "total": 248,
      "prices": [
       600,
@@ -4047,7 +3754,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 110,
+     "available": 107,
      "total": 221,
      "prices": [
       550,
@@ -4096,7 +3803,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 141,
+     "available": 137,
      "total": 248,
      "prices": [
       600,
@@ -4145,7 +3852,7 @@
      "time": "19:50",
      "format": "2D",
      "status": "Selling",
-     "available": 74,
+     "available": 72,
      "total": 136,
      "prices": [
       600
@@ -4161,7 +3868,7 @@
      "time": "19:55",
      "format": "2D",
      "status": "Selling",
-     "available": 120,
+     "available": 118,
      "total": 221,
      "prices": [
       550,
@@ -4211,7 +3918,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 138,
+     "available": 136,
      "total": 221,
      "prices": [
       400,
@@ -4244,7 +3951,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 203,
+     "available": 199,
      "total": 248,
      "prices": [
       400,
@@ -4391,7 +4098,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 216,
+     "available": 213,
      "total": 248,
      "prices": [
       600,
@@ -4539,7 +4246,7 @@
      "time": "11:20",
      "format": "2D",
      "status": "Selling",
-     "available": 205,
+     "available": 207,
      "total": 248,
      "prices": [
       400,
@@ -4556,7 +4263,7 @@
      "time": "13:50",
      "format": "2D",
      "status": "Selling",
-     "available": 16,
+     "available": 15,
      "total": 38,
      "prices": [
       1200
@@ -4588,7 +4295,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 223,
+     "available": 222,
      "total": 248,
      "prices": [
       600,
@@ -4637,7 +4344,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 183,
+     "available": 182,
      "total": 221,
      "prices": [
       550,
@@ -4964,7 +4671,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 246,
+     "available": 247,
      "total": 248,
      "prices": [
       600,
@@ -5029,7 +4736,7 @@
      "time": "19:55",
      "format": "2D",
      "status": "Selling",
-     "available": 209,
+     "available": 207,
      "total": 221,
      "prices": [
       550,
