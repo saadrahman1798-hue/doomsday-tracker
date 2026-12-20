@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:20:09+06:00",
+ "updated": "2026-12-21T05:56:48+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -43,7 +43,7 @@
      "time": "10:40",
      "format": "2D",
      "status": "Selling",
-     "available": 13,
+     "available": 15,
      "total": 263,
      "prices": [
       400,
@@ -594,7 +594,7 @@
      "time": "15:45",
      "format": "3D",
      "status": "Selling",
-     "available": 29,
+     "available": 31,
      "total": 248,
      "prices": [
       600,
@@ -821,7 +821,7 @@
      "time": "17:00",
      "format": "3D",
      "status": "Selling",
-     "available": 20,
+     "available": 18,
      "total": 264,
      "prices": [
       700,
@@ -936,7 +936,7 @@
      "time": "19:45",
      "format": "2D",
      "status": "Selling",
-     "available": 38,
+     "available": 37,
      "total": 264,
      "prices": [
       600,
@@ -1100,7 +1100,7 @@
      "time": "10:50",
      "format": "2D",
      "status": "Selling",
-     "available": 59,
+     "available": 57,
      "total": 183,
      "prices": [
       350
@@ -1260,7 +1260,7 @@
      "time": "11:00",
      "format": "3D",
      "status": "Selling",
-     "available": 44,
+     "available": 46,
      "total": 264,
      "prices": [
       500,
@@ -1715,7 +1715,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 51,
+     "available": 52,
      "total": 196,
      "prices": [
       550
@@ -1828,7 +1828,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 29,
+     "available": 26,
      "total": 125,
      "prices": [
       550
@@ -2137,7 +2137,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 245,
+     "available": 243,
      "total": 408,
      "prices": [
       450
@@ -2589,7 +2589,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 76,
+     "available": 74,
      "total": 136,
      "prices": [
       450
