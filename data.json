@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:02:11+06:00",
+ "updated": "2026-12-23T04:37:54+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -43,7 +43,7 @@
      "time": "10:40",
      "format": "2D",
      "status": "Selling",
-     "available": 76,
+     "available": 74,
      "total": 263,
      "prices": [
       400,
@@ -350,7 +350,7 @@
      "time": "13:45",
      "format": "2D",
      "status": "Selling",
-     "available": 22,
+     "available": 20,
      "total": 183,
      "prices": [
       350
@@ -399,7 +399,7 @@
      "time": "13:45",
      "format": "3D",
      "status": "Selling",
-     "available": 175,
+     "available": 173,
      "total": 408,
      "prices": [
       450
@@ -625,7 +625,7 @@
      "time": "15:45",
      "format": "3D",
      "status": "Selling",
-     "available": 129,
+     "available": 128,
      "total": 248,
      "prices": [
       600,
@@ -788,7 +788,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 65,
+     "available": 67,
      "total": 113,
      "prices": [
       900
@@ -852,7 +852,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 197,
+     "available": 196,
      "total": 408,
      "prices": [
       600
@@ -1549,7 +1549,7 @@
      "time": "13:40",
      "format": "2D",
      "status": "Selling",
-     "available": 40,
+     "available": 42,
      "total": 263,
      "prices": [
       400,
@@ -1825,7 +1825,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 114,
+     "available": 112,
      "total": 177,
      "prices": [
       450
@@ -2442,7 +2442,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 163,
+     "available": 162,
      "total": 221,
      "prices": [
       550,
