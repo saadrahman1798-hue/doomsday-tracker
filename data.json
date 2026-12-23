@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:41:47+06:00",
+ "updated": "2026-12-23T06:12:11+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -317,7 +317,7 @@
      "time": "13:40",
      "format": "2D",
      "status": "Selling",
-     "available": 50,
+     "available": 51,
      "total": 263,
      "prices": [
       400,
@@ -608,7 +608,7 @@
      "time": "15:00",
      "format": "2D",
      "status": "Selling",
-     "available": 76,
+     "available": 74,
      "total": 248,
      "prices": [
       600,
@@ -852,7 +852,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 194,
+     "available": 196,
      "total": 408,
      "prices": [
       600
@@ -966,7 +966,7 @@
      "time": "19:30",
      "format": "3D",
      "status": "Selling",
-     "available": 130,
+     "available": 129,
      "total": 248,
      "prices": [
       600,
@@ -1663,7 +1663,7 @@
      "time": "13:50",
      "format": "3D",
      "status": "Selling",
-     "available": 113,
+     "available": 114,
      "total": 175,
      "prices": [
       550
@@ -1825,7 +1825,7 @@
      "time": "16:40",
      "format": "3D",
      "status": "Selling",
-     "available": 114,
+     "available": 112,
      "total": 177,
      "prices": [
       450
@@ -2198,7 +2198,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 83,
+     "available": 80,
      "total": 231,
      "prices": [
       800
@@ -2214,7 +2214,7 @@
      "time": "20:00",
      "format": "3D",
      "status": "Selling",
-     "available": 36,
+     "available": 35,
      "total": 332,
      "prices": [
       700,
@@ -2295,7 +2295,7 @@
      "time": "10:45",
      "format": "2D",
      "status": "Selling",
-     "available": 225,
+     "available": 224,
      "total": 264,
      "prices": [
       400,
@@ -2573,7 +2573,7 @@
      "time": "10:45",
      "format": "2D",
      "status": "Selling",
-     "available": 220,
+     "available": 219,
      "total": 264,
      "prices": [
       400,
