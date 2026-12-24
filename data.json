@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:59:13+06:00",
+ "updated": "2026-12-24T06:40:45+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -449,7 +449,7 @@
      "time": "13:45",
      "format": "3D",
      "status": "Selling",
-     "available": 113,
+     "available": 112,
      "total": 408,
      "prices": [
       450
@@ -822,7 +822,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 45,
+     "available": 43,
      "total": 248,
      "prices": [
       600,
@@ -1228,7 +1228,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 201,
+     "available": 195,
      "total": 332,
      "prices": [
       700,
@@ -1603,7 +1603,7 @@
      "time": "13:45",
      "format": "3D",
      "status": "Selling",
-     "available": 291,
+     "available": 289,
      "total": 408,
      "prices": [
       600
@@ -1896,7 +1896,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 78,
+     "available": 77,
      "total": 264,
      "prices": [
       700,
@@ -2092,7 +2092,7 @@
      "time": "19:40",
      "format": "2D",
      "status": "Selling",
-     "available": 178,
+     "available": 177,
      "total": 225,
      "prices": [
       600
@@ -2205,7 +2205,7 @@
      "time": "19:55",
      "format": "2D",
      "status": "Selling",
-     "available": 21,
+     "available": 17,
      "total": 48,
      "prices": [
       1800
@@ -3018,7 +3018,7 @@
      "time": "16:50",
      "format": "3D",
      "status": "Selling",
-     "available": 280,
+     "available": 278,
      "total": 408,
      "prices": [
       600
@@ -3132,7 +3132,7 @@
      "time": "19:30",
      "format": "3D",
      "status": "Selling",
-     "available": 130,
+     "available": 136,
      "total": 248,
      "prices": [
       600,
@@ -4126,7 +4126,7 @@
      "time": "16:30",
      "format": "2D",
      "status": "Selling",
-     "available": 159,
+     "available": 157,
      "total": 221,
      "prices": [
       550,
