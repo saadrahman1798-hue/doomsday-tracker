@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:11:19+06:00",
+ "updated": "2026-12-27T05:38:08+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -1485,7 +1485,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 84,
+     "available": 82,
      "total": 113,
      "prices": [
       900
@@ -3267,7 +3267,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 211,
+     "available": 214,
      "total": 221,
      "prices": [
       400,
