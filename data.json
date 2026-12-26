@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:47:33+06:00",
+ "updated": "2026-12-27T03:15:13+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -220,7 +220,7 @@
      "time": "11:10",
      "format": "2D",
      "status": "Selling",
-     "available": 30,
+     "available": 28,
      "total": 48,
      "prices": [
       1400
@@ -529,7 +529,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 177,
+     "available": 175,
      "total": 225,
      "prices": [
       600
@@ -951,7 +951,7 @@
      "time": "10:40",
      "format": "3D",
      "status": "Selling",
-     "available": 263,
+     "available": 261,
      "total": 332,
      "prices": [
       550,
@@ -1113,7 +1113,7 @@
      "time": "11:10",
      "format": "3D",
      "status": "Selling",
-     "available": 154,
+     "available": 153,
      "total": 231,
      "prices": [
       600
@@ -1404,7 +1404,7 @@
      "time": "16:30",
      "format": "3D",
      "status": "Selling",
-     "available": 77,
+     "available": 80,
      "total": 175,
      "prices": [
       700
@@ -2407,7 +2407,7 @@
      "time": "17:00",
      "format": "2D",
      "status": "Selling",
-     "available": 27,
+     "available": 23,
      "total": 48,
      "prices": [
       1800
@@ -2779,7 +2779,7 @@
      "time": "13:50",
      "format": "2D",
      "status": "Selling",
-     "available": 54,
+     "available": 49,
      "total": 83,
      "prices": [
       900
@@ -2844,7 +2844,7 @@
      "time": "16:30",
      "format": "2D",
      "status": "Selling",
-     "available": 137,
+     "available": 132,
      "total": 221,
      "prices": [
       550,
@@ -2877,7 +2877,7 @@
      "time": "16:45",
      "format": "2D",
      "status": "Selling",
-     "available": 63,
+     "available": 58,
      "total": 83,
      "prices": [
       1200
@@ -3186,7 +3186,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 238,
+     "available": 234,
      "total": 248,
      "prices": [
       600,
@@ -3381,7 +3381,7 @@
      "time": "15:15",
      "format": "2D",
      "status": "Selling",
-     "available": 245,
+     "available": 243,
      "total": 248,
      "prices": [
       600,
@@ -3463,7 +3463,7 @@
      "time": "19:00",
      "format": "2D",
      "status": "Selling",
-     "available": 245,
+     "available": 246,
      "total": 248,
      "prices": [
       600,
