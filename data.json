@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:33:43+06:00",
+ "updated": "2026-12-31T21:20:48+06:00",
  "buttondownUser": "dhakaticketwatch",
  "emailReady": true,
  "movies": [
@@ -26,7 +26,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 120,
+     "available": 119,
      "total": 125,
      "prices": [
       550
@@ -124,7 +124,7 @@
      "time": "11:20",
      "format": "3D",
      "status": "Selling",
-     "available": 155,
+     "available": 150,
      "total": 248,
      "prices": [
       600,
@@ -141,7 +141,7 @@
      "time": "11:30",
      "format": "3D",
      "status": "Selling",
-     "available": 396,
+     "available": 392,
      "total": 408,
      "prices": [
       600
@@ -157,7 +157,7 @@
      "time": "11:45",
      "format": "3D",
      "status": "Selling",
-     "available": 277,
+     "available": 275,
      "total": 332,
      "prices": [
       700,
@@ -190,7 +190,7 @@
      "time": "13:15",
      "format": "3D",
      "status": "Selling",
-     "available": 216,
+     "available": 215,
      "total": 264,
      "prices": [
       700,
@@ -207,7 +207,7 @@
      "time": "13:15",
      "format": "3D",
      "status": "Selling",
-     "available": 186,
+     "available": 182,
      "total": 253,
      "prices": [
       700
@@ -271,7 +271,7 @@
      "time": "14:00",
      "format": "3D",
      "status": "Selling",
-     "available": 143,
+     "available": 139,
      "total": 231,
      "prices": [
       800
@@ -303,7 +303,7 @@
      "time": "15:30",
      "format": "3D",
      "status": "Selling",
-     "available": 123,
+     "available": 121,
      "total": 332,
      "prices": [
       700,
@@ -368,7 +368,7 @@
      "time": "16:15",
      "format": "3D",
      "status": "Selling",
-     "available": 131,
+     "available": 130,
      "total": 196,
      "prices": [
       550
@@ -384,7 +384,7 @@
      "time": "16:15",
      "format": "3D",
      "status": "Selling",
-     "available": 132,
+     "available": 125,
      "total": 264,
      "prices": [
       700,
@@ -401,7 +401,7 @@
      "time": "16:15",
      "format": "3D",
      "status": "Selling",
-     "available": 118,
+     "available": 110,
      "total": 253,
      "prices": [
       700
@@ -417,7 +417,7 @@
      "time": "16:30",
      "format": "2D",
      "status": "Selling",
-     "available": 101,
+     "available": 99,
      "total": 125,
      "prices": [
       550
@@ -433,7 +433,7 @@
      "time": "16:30",
      "format": "2D",
      "status": "Selling",
-     "available": 160,
+     "available": 162,
      "total": 225,
      "prices": [
       600
@@ -449,7 +449,7 @@
      "time": "16:40",
      "format": "2D",
      "status": "Selling",
-     "available": 140,
+     "available": 132,
      "total": 248,
      "prices": [
       600,
@@ -482,7 +482,7 @@
      "time": "16:50",
      "format": "2D",
      "status": "Selling",
-     "available": 57,
+     "available": 53,
      "total": 113,
      "prices": [
       900
@@ -532,7 +532,7 @@
      "time": "19:00",
      "format": "3D",
      "status": "Selling",
-     "available": 308,
+     "available": 302,
      "total": 408,
      "prices": [
       600
@@ -564,7 +564,7 @@
      "time": "19:10",
      "format": "3D",
      "status": "Selling",
-     "available": 140,
+     "available": 142,
      "total": 264,
      "prices": [
       700,
@@ -613,7 +613,7 @@
      "time": "19:15",
      "format": "3D",
      "status": "Selling",
-     "available": 155,
+     "available": 154,
      "total": 177,
      "prices": [
       550
@@ -629,7 +629,7 @@
      "time": "19:20",
      "format": "2D",
      "status": "Selling",
-     "available": 160,
+     "available": 162,
      "total": 183,
      "prices": [
       500
@@ -725,7 +725,7 @@
      "time": "11:00",
      "format": "2D",
      "status": "Selling",
-     "available": 214,
+     "available": 213,
      "total": 264,
      "prices": [
       600,
@@ -792,7 +792,7 @@
      "time": "11:30",
      "format": "3D",
      "status": "Selling",
-     "available": 402,
+     "available": 399,
      "total": 408,
      "prices": [
       600
@@ -857,7 +857,7 @@
      "time": "13:15",
      "format": "3D",
      "status": "Selling",
-     "available": 224,
+     "available": 223,
      "total": 264,
      "prices": [
       700,
@@ -890,7 +890,7 @@
      "time": "13:50",
      "format": "2D",
      "status": "Selling",
-     "available": 177,
+     "available": 174,
      "total": 183,
      "prices": [
       500
@@ -970,7 +970,7 @@
      "time": "15:20",
      "format": "3D",
      "status": "Selling",
-     "available": 164,
+     "available": 150,
      "total": 248,
      "prices": [
       600,
@@ -987,7 +987,7 @@
      "time": "15:30",
      "format": "3D",
      "status": "Selling",
-     "available": 227,
+     "available": 225,
      "total": 332,
      "prices": [
       700,
@@ -1036,7 +1036,7 @@
      "time": "15:45",
      "format": "3D",
      "status": "Selling",
-     "available": 172,
+     "available": 169,
      "total": 177,
      "prices": [
       550
@@ -1052,7 +1052,7 @@
      "time": "16:15",
      "format": "3D",
      "status": "Selling",
-     "available": 173,
+     "available": 169,
      "total": 196,
      "prices": [
       550
@@ -1068,7 +1068,7 @@
      "time": "16:15",
      "format": "3D",
      "status": "Selling",
-     "available": 140,
+     "available": 136,
      "total": 264,
      "prices": [
       700,
@@ -1149,7 +1149,7 @@
      "time": "19:00",
      "format": "3D",
      "status": "Selling",
-     "available": 185,
+     "available": 181,
      "total": 248,
      "prices": [
       600,
@@ -1232,7 +1232,7 @@
      "time": "19:10",
      "format": "3D",
      "status": "Selling",
-     "available": 193,
+     "available": 191,
      "total": 253,
      "prices": [
       700
@@ -1375,7 +1375,7 @@
      "time": "11:10",
      "format": "2D",
      "status": "Selling",
-     "available": 248,
+     "available": 246,
      "total": 263,
      "prices": [
       550,
@@ -1489,7 +1489,7 @@
      "time": "14:05",
      "format": "2D",
      "status": "Selling",
-     "available": 85,
+     "available": 83,
      "total": 85,
      "prices": [
       550
@@ -1521,7 +1521,7 @@
      "time": "14:05",
      "format": "2D",
      "status": "Selling",
-     "available": 213,
+     "available": 211,
      "total": 263,
      "prices": [
       550,
@@ -1555,7 +1555,7 @@
      "time": "19:12",
      "format": "2D",
      "status": "Selling",
-     "available": 108,
+     "available": 109,
      "total": 136,
      "prices": [
       600
@@ -1571,7 +1571,7 @@
      "time": "19:15",
      "format": "2D",
      "status": "Selling",
-     "available": 190,
+     "available": 182,
      "total": 248,
      "prices": [
       600,
@@ -1621,7 +1621,7 @@
      "time": "19:30",
      "format": "2D",
      "status": "Selling",
-     "available": 61,
+     "available": 60,
      "total": 83,
      "prices": [
       1200
@@ -1702,7 +1702,7 @@
      "time": "11:15",
      "format": "2D",
      "status": "Selling",
-     "available": 145,
+     "available": 142,
      "total": 175,
      "prices": [
       700
@@ -1735,7 +1735,7 @@
      "time": "13:45",
      "format": "2D",
      "status": "Selling",
-     "available": 127,
+     "available": 129,
      "total": 136,
      "prices": [
       600
@@ -1848,7 +1848,7 @@
      "time": "15:30",
      "format": "2D",
      "status": "Selling",
-     "available": 207,
+     "available": 205,
      "total": 248,
      "prices": [
       600,
@@ -1865,7 +1865,7 @@
      "time": "19:12",
      "format": "2D",
      "status": "Selling",
-     "available": 133,
+     "available": 134,
      "total": 136,
      "prices": [
       600
